@@ -1072,10 +1072,18 @@
 			<p>
 				At the model's new Moon of 12 August 2026, at 17:28 TT, the Moon's
 				argument of latitude is $F = 169.7^\circ$; the model puts the Moon at
-				367·195 km and the Sun at 1.027 au. With $i = 5.00^\circ$, find the Moon's ecliptic latitude. Is a solar eclipse seen somewhere on the Earth? Is it
-				central, and if so total or annular? Do the same for the next new Moon,
-				11 September, where $F = 199.7^\circ$ and the solar limit is 89.0′.
-				Check the first in Figure 5, with the Sun at +10.3°: the same angular distance from a node, with the Moon north of the ecliptic as on 12 August.
+				367·195 km and the Sun at 1.027 au. Take $i = 5.00^\circ$.
+			</p>
+			<p>
+				(a) Find the Moon's ecliptic latitude. (b) Is a solar eclipse seen
+				somewhere on the Earth? Is it central, and if so total or annular?
+				(c) Answer the same questions for the next new Moon, 11 September,
+				where $F = 199.7^\circ$ and the solar limit is 89.0′.
+			</p>
+			<p>
+				To check (b) in Figure 5, put the Sun at +10.3° from ☊ and the Moon
+				at 367·200 km: the Moon is then north of the ecliptic and 10.3° from
+				a node, as on 12 August.
 			</p>
 			<details class="hint">
 				<p>
@@ -1083,16 +1091,18 @@
 					at $d$ km; the Sun's $s_\odot$ is 959.63″ and $\pi_\odot$ 8.794″ at 1
 					au, inversely proportional to its distance. The shadow's axis passes
 					$\gamma = |\beta|/(\pi - \pi_\odot)$ Earth radii from the Earth's
-					center.
+					center, and meets the Earth's surface $6378\sqrt{1 - \gamma^2}$ km
+					nearer the Moon than the center: compare the Moon's radius seen
+					from there with the Sun's.
 				</p>
 			</details>
 			<details class="answer">
 				<p>
-					$\beta \approx 5.00^\circ \times \sin 169.7^\circ = 0.894^\circ =
+					(a) $\beta \approx 5.00^\circ \times \sin 169.7^\circ = 0.894^\circ =
 					53.6'$, north of the ecliptic, 10.3° before the descending node.
 				</p>
 				<p>
-					At 367·195 km the Moon has $s = 16.3'$ and $\pi = 59.7'$; at 1.027 au
+					(b) At 367·195 km the Moon has $s = 16.3'$ and $\pi = 59.7'$; at 1.027 au
 					the Sun has $s_\odot = 15.6'$ and $\pi_\odot = 8.6''$. The solar
 					limit is $\pi - \pi_\odot + s + s_\odot = 91.4'$, more than 53.6′, so
 					the eclipse is seen somewhere; the central limit $\pi - \pi_\odot =
@@ -1106,7 +1116,7 @@
 				</p>
 				<p>
 					It was: NASA puts its greatest eclipse at 17:47 TT, 19 minutes
-					after the model's new Moon. On 11 September, 19.7° past the node,
+					after the model's new Moon. (c) On 11 September, 19.7° past the node,
 					$\beta = -101.0'$, beyond the limit of 89.0′, and there is no eclipse.
 				</p>
 			</details>
@@ -1116,27 +1126,31 @@
 			<p>
 				An eclipse repeats when a whole number of synodic months, which
 				brings back the phase, is also a whole number of draconitic months,
-				which brings back the Moon's place relative to the node. From $P_s =
-				29.530586$ days and $P_d = 27.212221$ days, find the shortest such
-				periods with the continued fraction of $P_s/P_d$. Show that 223
-				synodic months are also very nearly a whole number of anomalistic
-				months ($P_a = 27.554562$ days) and of eclipse years, and say what
-				each agreement does to the repeated eclipse. Why did the ancient
-				astronomers triple the period? How long does a series of repeated
-				eclipses last? Hipparchus' relation of 5458 synodic months to 5923
-				returns in latitude (IV 2) is not among the convergents: how is it
-				built from them?
+				which brings back the Moon's place relative to the node. Take $P_s =
+				29.530586$ days and $P_d = 27.212221$ days.
+			</p>
+			<p>
+				(a) Find the shortest such periods with the continued fraction of
+				$P_s/P_d$. (b) Show that 223 synodic months are also very nearly a
+				whole number of anomalistic months ($P_a = 27.554562$ days) and of
+				eclipse years, and say what each agreement does to the repeated
+				eclipse. Why did the ancient astronomers triple the period? (c) How
+				long does a series of repeated eclipses last? (d) Hipparchus'
+				relation of 5458 synodic months to 5923 returns in latitude (IV 2)
+				is not among the convergents: how is it built from them?
 			</p>
 			<details class="hint">
 				<p>
-					$P_s/P_d = 1.0851958$. For the series, find how much $F$ changes in
-					one period, and compare with the solar limit at the mean distances,
-					17.2°.
+					(a) $P_s/P_d = 1.0851958$. (b) Look also at the fraction of a day
+					left over in 223 synodic months. (c) Find how much $F$ changes in
+					one period, and compare with the solar limit at the mean
+					distances, 17.2° on either side of the node. (d) Try sums of small
+					multiples of the last two convergents.
 				</p>
 			</details>
 			<details class="answer">
 				<p>
-					$P_s/P_d = 1.0851958 = [1; 11, 1, 2, 1, 4, 3, \dots]$, whose
+					(a) $P_s/P_d = 1.0851958 = [1; 11, 1, 2, 1, 4, 3, \dots]$, whose
 					convergents are 12/11, 13/12, 38/35, 51/47, 242/223, 777/716. The
 					fraction $p/q$ means $q$ synodic months against $p$ draconitic
 					months: 47 synodic months, 1387.94 days, miss 51 draconitic months by
@@ -1144,7 +1158,7 @@
 					draconitic months by only 0.88 hours.
 				</p>
 				<p>
-					The same 6585.321 days hold 238.992 anomalistic months, 5.3 hours
+					(b) The same 6585.321 days hold 238.992 anomalistic months, 5.3 hours
 					short of 239, so the Moon is back at the same distance and the
 					eclipse has nearly the same size and kind. They hold 18.999 eclipse
 					years, so the Sun is back near the same node, and the eclipse falls
@@ -1157,14 +1171,14 @@
 					2), after which an eclipse also comes back to nearly the same geographic longitude.
 				</p>
 				<p>
-					Over one period $F$ changes by $-0.485^\circ$, so the Sun's place at
+					(c) Over one period $F$ changes by $-0.485^\circ$, so the Sun's place at
 					the eclipse moves slowly across the limits. A series runs for about
 					$2 \times 17.2 / 0.485 = 71$ periods, some 1300 years: the total
 					eclipses of 1 August 2008 and 12 August 2026 and 23 August 2044
 					belong to one, and its eclipse of 3 September 2062 is only partial.
 				</p>
 				<p>
-					Hipparchus' 5458 months are $7 \times 716 + 2 \times 223$, and his
+					(d) Hipparchus' 5458 months are $7 \times 716 + 2 \times 223$, and his
 					5923 returns $7 \times 777 + 2 \times 242$: a combination of the last
 					two convergents, which misses by about an hour, as the Periodic
 					does. Which of the two is closer depends on fractions of a second in
@@ -1194,8 +1208,8 @@
 				<p>
 					With UT = TT, 23:17 plus 119.7 minutes of geographic longitude is 01:17 local
 					mean time, and with the equation of time 01:30 apparent time, an hour
-					and a half after midnight: two and a half hours later than Ptolemy
-					saw it.
+					and a half after midnight: two and a half hours later than
+					Ptolemy's time.
 				</p>
 				<p>
 					Backwards from Ptolemy's 23:00 apparent time, local mean time is

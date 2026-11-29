@@ -584,7 +584,7 @@
 			For Mars, $P_\lambda$ = 686.93 days, and $S$ = 779.9 days, the
 			long-run mean around which the intervals of section 1, from 764 to 810
 			days, scatter. Exercise 2 finds the
-			synodic period of every planet.
+			synodic period of Venus too.
 		</p>
 
 		<!-- =============================== 3. FIT ================================ -->
@@ -934,26 +934,32 @@
 
 		<div class="exercise" data-kind="derive">
 			<p>
-				Show Apollonius' form of the condition for a station (XII 1): at a
-				station, half the chord that the line of sight cuts from the epicycle,
-				divided by the distance from the Earth to the planet, equals $n/n_\mu$,
-				the speed of K over the speed of the planet on the epicycle. Then take
-				Ptolemy's Mars, $r = 39.5/60$ with his mean motions $n$ = 0.5240597°
-				and $n_\mu$ = 0.4615756° a day (IX 3). Find the stations from the formula
-				of section 2, how far Mars goes back and for how long, and compare with
-				Ptolemy's 16°18′44″ (16.312°) and about 73 days at mean distance (XII 4).
-				How small could the epicycle be before Mars stopped going back?
+				(a) Show Apollonius' form of the condition for a station (XII 1): at
+				a station, half the chord that the line of sight cuts from the
+				epicycle, divided by the distance from the Earth to the planet,
+				equals $n/n_\mu$, the speed of K over the speed of the planet on the
+				epicycle.
+			</p>
+			<p>
+				(b) Take Ptolemy's Mars, $r = 39.5/60$, with his mean motions $n$ =
+				0.5240597° and $n_\mu$ = 0.4615756° a day (IX 3). Find the stations
+				from the formula of section 2, how far Mars goes back and for how
+				long, and compare with Ptolemy's 16°18′44″ (16.312°) and about 73
+				days at mean distance (XII 4).
 			</p>
 			<details class="hint">
 				<p>
-					Work in a frame that turns with the line OK, at the rate $n$. There K
-					stands still and the planet goes round the epicycle at $n_\mu$. How
-					fast does the planet turn about O in that frame?
+					(a) Work in a frame that turns with the line OK, at the rate $n$.
+					There K stands still and the planet goes round the epicycle at
+					$n_\mu$. How fast does the planet turn about O in that frame? (b)
+					Section 2 gives $\cos\mu_s$ and the arc $\lambda_1 - \lambda_2$; the
+					time between the stations is the arc of anomaly between them
+					divided by $n_\mu$.
 				</p>
 			</details>
 			<details class="answer">
 				<p>
-					In the turning frame the planet moves at the speed $n_\mu r$,
+					(a) In the turning frame the planet moves at the speed $n_\mu r$,
 					perpendicular to KP. Let T be the foot of the perpendicular from K to
 					the line of sight, the midpoint of the chord. The component of the
 					velocity across the line of sight is $n_\mu r\cos\alpha$, where
@@ -965,7 +971,7 @@
 				</p>
 				$$\frac{\text{TP}}{\text{OP}} = \frac{n}{n_\mu}.$$
 				<p>
-					With Ptolemy's numbers $k = n_\mu/n$ = 0.88077 (his ratio is 0.88083,
+					(b) With Ptolemy's numbers $k = n_\mu/n$ = 0.88077 (his ratio is 0.88083,
 					XII 4), so $\cos\mu_s = -0.95709$ and $\mu_s$ = 163.15°, 16.85°
 					before the perigee. There $\eta(\mu_s)$ = 27.28°. Between the stations
 					the anomaly advances 33.69°, in 73.0 days, during which K advances
@@ -974,27 +980,24 @@
 					At the station OP = 0.4162 and TP = 0.4726, and TP/OP = 1.1354 =
 					$n/n_\mu$.
 				</p>
-				<p>
-					Mars stops going back when $r = n/(n + n_\mu)$ = 0.5317, 31.9 where the
-					deferent is 60. Ptolemy's Jupiter and Saturn, with epicycles of 11.5 and
-					6.5, are far above their thresholds, 0.0843 and 0.0340, and go back by
-					9.9° in 120 days and 7.2° in 138 days, against 9.9° in 120 days and
-					6.7° in 138 days on average in 1986–2025.
-				</p>
 			</details>
 		</div>
 
 		<div class="exercise" data-kind="compute">
 			<p>
-				Measured against the stars rather than from γ, the relation $n + n_\mu
-				= n_\odot$ holds with the periods of return to the same star. The mean
-				Sun comes back to the same star every 365.256 days, the mean ecliptic
-				longitude of Mars every 686.98 days, of Jupiter every 4332.59 days and
-				of Saturn every 10·759.22 days. For Venus and Mercury, whose K follows
-				the mean Sun, the radius KP of the epicycle comes back to the same star
-				every 224.70 and 87.97 days. Find the five synodic periods and compare
-				them with the intervals of section 1. Then take Ptolemy's relation for
-				Mars (IX 3; <em>HAMA</em> p. 151): 37 returns in anomaly in 79 years and
+				The relation $n + n_\mu = n_\odot$ holds just as well with the motions
+				measured against the stars rather than from γ, since precession adds
+				the same amount to $n$ and $n_\odot$, so it can be used with the
+				periods of return to the same star. The mean
+				Sun comes back to the same star every 365.256 days and the mean
+				ecliptic longitude of Mars every 686.98 days. For Venus, whose K
+				follows the mean Sun, the radius KP of the epicycle comes back to the
+				same star every 224.70 days. (a) Find the synodic periods of Mars and
+				Venus, and compare them with the intervals of section 1.
+			</p>
+			<p>
+				(b) Take Ptolemy's relation for Mars (IX 3; <em>HAMA</em> p. 151):
+				37 returns in anomaly in 79 years and
 				3.217 days, years of 365.24667 days, during which Mars goes 42 times
 				round the zodiac and 3°10′ (3.167°) more. Find the synodic period
 				and the period in ecliptic longitude, and compare them with those of the
@@ -1003,20 +1006,23 @@
 			</p>
 			<details class="hint">
 				<p>
-					For Venus and Mercury, KP turns at $n_\odot + n_\mu$.
+					(a) For an outer planet the anomaly turns at $n_\mu = n_\odot - n$,
+					and for Venus KP turns at $n_\odot + n_\mu$; the
+					synodic period is one turn of the anomaly. (b) Multiply $n + n_\mu
+					= n_\odot$ by the length of the period.
 				</p>
 			</details>
 			<details class="answer">
 				<p>
-					With $Y_\text{s}$ the sidereal year and $P_\lambda$ the period
+					(a) With $Y_\text{s}$ the sidereal year and $P_\lambda$ the period
 					against the stars, for an outer planet $1/S = 1/Y_\text{s} -
-					1/P_\lambda$, and for an inner one, whose KP turns at $n_\odot +
-					n_\mu$, $1/S = 1/P_\lambda - 1/Y_\text{s}$. Mercury: 115.88 days;
-					Venus: 583.92 days; Mars: 779.94 days; Jupiter: 398.88 days; Saturn:
-					378.09 days. Each lies within the intervals of section 1.
+					1/P_\lambda$, which gives 779.94 days for Mars, and for an inner
+					one, whose KP turns at $n_\odot + n_\mu$, $1/S = 1/P_\lambda -
+					1/Y_\text{s}$, which gives 583.92 days for Venus. Both lie within
+					the intervals of section 1.
 				</p>
 				<p>
-					Ptolemy's 79 years and 3.217 days are 28·857.70 days (he writes
+					(b) Ptolemy's 79 years and 3.217 days are 28·857.70 days (he writes
 					28·857.72), so his synodic
 					period is $28857.70 / 37 = 779.938$ days, 4.3 minutes from the 779.935
 					of section 3, and his period in ecliptic longitude $28857.70 / 42.0088 =
@@ -1033,7 +1039,8 @@
 		<div class="exercise" data-kind="break">
 			<p>
 				Use the model fitted to 2010–2025 ($L_0$ = 355.83° at J2000.0, $n$ =
-				0.524070° a day, $r$ = 0.660, and page 1.3's mean Sun) to predict the
+				0.524070° a day, $r$ = 0.660, and page 1.3's mean Sun, $\bar\lambda_\odot =
+				280.4614^\circ + 0.98564735^\circ\,d$) to predict the
 				oppositions of Mars of 1999 and of 2003, outside the years of the fit:
 				the moment when K is opposite the mean Sun, the ecliptic longitude
 				there, and the loop. Compare with the reference sky, where Mars was at
@@ -1044,7 +1051,10 @@
 			<details class="hint">
 				<p>
 					The model's opposition is where $\bar\lambda = \bar\lambda_\odot -
-					180^\circ$, and its loop is the same at every opposition.
+					180^\circ$, a linear equation in $d$, the days since J2000.0: choose
+					the whole number of turns that puts $d$ in the right year. At that
+					moment the planet is at the perigee of its epicycle, seen where K
+					is, and its loop is the same at every opposition.
 				</p>
 			</details>
 			<details class="answer">

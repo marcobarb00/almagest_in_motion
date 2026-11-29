@@ -864,9 +864,10 @@
 			<p>
 				Show that, for $\varphi > 0$, a star never sets exactly when $\delta >
 				90^\circ - \varphi$, and never rises exactly when $\delta < \varphi -
-				90^\circ$. Then, with Figure 2, sort Dubhe, Capella, Deneb, Vega and
-				Canopus at Rhodes ($36^\circ$), Rome ($41.9^\circ$) and London
-				($51.5^\circ$).
+				90^\circ$. Then decide whether Capella ($\delta = 46.00^\circ$) and
+				Canopus ($\delta = -52.70^\circ$) rise and set at Rome ($41.9^\circ$),
+				and find the geographic latitudes north of which Capella never sets
+				and south of which Canopus can be seen. Check with Figure 2.
 			</p>
 			<details class="hint">
 				<p>
@@ -889,22 +890,15 @@
 					so $\delta < \varphi - 90^\circ$.
 				</p>
 				<p>
-					With the J2000 declinations (Dubhe $61.75^\circ$, Capella
-					$46.00^\circ$, Deneb $45.28^\circ$, Vega $38.78^\circ$, Canopus
-					$-52.70^\circ$):
+					At Rome, Capella's lowest point is $a_\text{min} = 41.9^\circ +
+					46.00^\circ - 90^\circ = -2.10^\circ$: it just dips below the
+					horizon, so it rises and sets. Canopus never rises: $a_\text{max} =
+					90^\circ - |41.9^\circ + 52.70^\circ| = -4.60^\circ$.
 				</p>
-				<ul>
-					<li>Rhodes: only Dubhe never sets (lowest point $7.75^\circ$); Canopus
-						rises, but climbs only $1.30^\circ$.</li>
-					<li>Rome: only Dubhe never sets ($13.65^\circ$); Capella just dips
-						below ($-2.10^\circ$); Canopus never rises ($a_\text{max} =
-						-4.60^\circ$).</li>
-					<li>London: Dubhe, Capella, Deneb and Vega all never set, Vega only
-						just (its lowest point is $0.28^\circ$ up); Canopus never rises.</li>
-				</ul>
 				<p>
-					Capella never sets north of $44.00^\circ$, Vega north of
-					$51.22^\circ$. Canopus can be seen only south of $37.30^\circ$.
+					Capella never sets north of $90^\circ - 46.00^\circ = 44.00^\circ$.
+					Canopus rises where $\varphi < 90^\circ - 52.70^\circ$, so it can be
+					seen only south of $37.30^\circ$.
 				</p>
 			</details>
 		</div>
@@ -912,7 +906,8 @@
 		<div class="exercise" data-kind="compute">
 			<p>
 				(a) For what fraction of the day is Sirius ($\delta = -16.72^\circ$)
-				above the horizon at Alexandria ($31.2^\circ$), Rome and London?
+				above the horizon at Alexandria ($31.2^\circ$) and in London
+				($51.5^\circ$)?
 				(b) Ptolemy takes Rhodes at $\varphi = 36^\circ$ with the obliquity
 				$\varepsilon = 23^\circ 51' 20''$ ($23.856^\circ$), the Sun's declination
 				at the summer solstice. Find the longest day (<em>Almagest</em> II 2–3).
@@ -926,11 +921,10 @@
 			</details>
 			<details class="answer">
 				<p>
-					(a) $-\tan\varphi\tan\delta$ is $0.1819$ at Alexandria, $0.2695$ at
-					Rome and $0.3776$ in London. So $H_0 = 79.52^\circ$, $74.37^\circ$ and
-					$67.82^\circ$, and $f = 0.442$, $0.413$ and $0.377$. On a clock
-					(one turn takes 23 h 56 min) that is 10 h 34 min, 9 h 53 min and
-					9 h 01 min.
+					(a) $-\tan\varphi\tan\delta$ is $0.1819$ at Alexandria and $0.3776$
+					in London. So $H_0 = 79.52^\circ$ and $67.82^\circ$, and $f = 0.442$
+					and $0.377$. On a clock (one turn takes 23 h 56 min) that is 10 h
+					34 min and 9 h 01 min.
 				</p>
 				<p>
 					(b) $-\tan 36^\circ \tan 23^\circ 51' 20'' = -0.3213$, so $H_0 =

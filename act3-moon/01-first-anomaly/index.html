@@ -963,7 +963,8 @@
 				<p>
 					Only the ratio matters, so two models with different ratios describe
 					two different Moons. The greatest equation of 6.25 in 60 is $\arcsin
-					0.10417 = 5^\circ 58' 45''$, and that of 4.77 in 60 is $\arcsin 0.07944
+					0.10417 = 5^\circ 58' 45''$, and that of 4.77 in 60, more
+					exactly $4\tfrac{46}{60}$, is $\arcsin 0.07944
 					= 4^\circ 33' 24''$, against $5^\circ 01' 11''$ for Ptolemy's 5.25.
 					Ptolemy writes 5°49′ and 4°34′, where Toomer notes that the correct
 					values are 5°59′ and 4°33′. Ptolemy blames the discrepancy not on the
@@ -1007,41 +1008,37 @@
 
 		<div class="exercise" data-kind="compute">
 			<p>
-				Start from the intervals between Ptolemy's Babylonian eclipses
-				as recorded, 354 days 2½ hours and 176 days 20½ hours, and his
-				daily motions, $n = 13.1763822^\circ$ and $n_M =
-				13.0649829^\circ$. Find the mean motion and the arc of anomaly
-				over each interval, and compare them with his values, 345°51′
-				and 170°07′ in ecliptic longitude, 306°25′ and 150°26′ in anomaly
-				(IV 6). Then, with his values, the true motions of
-				the Sun, 349°15′ and 169°30′, give $d_{12}$ and $d_{23}$ (IV 6).
-				Solve the first-order equations of section 3 for $X$ and $Y$,
-				then find $e$ and $M_2$, and compare with the exact solution of
-				Figure 4 ("Babylon, 721 BC") and with Ptolemy's 5.22 and 12°24′.
-				The Moon's true ecliptic longitude at the second eclipse was
-				Virgo 13°45′ (163.75°): where was the mean Moon?
+				Redo Ptolemy's computation from his three Babylonian eclipses (IV
+				6). From the first eclipse to the second, and from the second to
+				the third, his values are: the mean motion in ecliptic longitude,
+				345°51′ and 170°07′; the arcs of anomaly, $a_{12}$ = 306°25′ and
+				$a_{23}$ = 150°26′; the true motion of the Sun, 349°15′ and 169°30′.
+			</p>
+			<p>
+				(a) Find $d_{12}$ and $d_{23}$. (b) Solve the first-order equations
+				of section 3 for $X$ and $Y$, find $e$ and $M_2$, and compare them
+				with the exact solution of Figure 4 ("Babylon, 721 BC") and with
+				Ptolemy's 5.22 where the radius is 60 and 12°24′. (c) The Moon's
+				true ecliptic longitude at the second eclipse was 163.75°: where was
+				the mean Moon?
 			</p>
 			<details class="hint">
 				<p>
-					Multiply each interval, in days, by the daily motion and drop the
-					whole turns. For the equations use Ptolemy's values, $a_{12} =
-					306.4167^\circ$, $a_{23} = 150.4333^\circ$, with $d_{12}$ and $d_{23}$
-					in radians.
+					$d$ is the true motion less the mean one, and the Moon's true
+					motion between two lunar eclipses is the Sun's. In the equations
+					use $a_{12} = 306.4167^\circ$ and $a_{23} = 150.4333^\circ$, with
+					$d_{12}$ and $d_{23}$ in radians. For (c), $\lambda = \bar\lambda +
+					q$, with $q(M_2)$ from the exact $e$ and $M_2$.
 				</p>
 			</details>
 			<details class="answer">
 				<p>
-					From the recorded intervals the mean motions are 345°48.7′ and
-					170°17.9′, and the arcs of anomaly 306°21.9′ and 150°35.8′, within
-					11′ of Ptolemy's 345°51′, 170°07′, 306°25′ and 150°26′: he reckons
-					the intervals in mean solar days, and his mean motions correspond to
-					intervals 4 minutes longer and 20 minutes shorter. With his values, $d_{12} = 349^\circ 15' - 345^\circ
-					51' = +3^\circ 24'$ and $d_{23} = 169^\circ 30' - 170^\circ 07' =
-					-0^\circ 37'$.
+					(a) $d_{12} = 349^\circ 15' - 345^\circ 51' = +3^\circ 24'$ and
+					$d_{23} = 169^\circ 30' - 170^\circ 07' = -0^\circ 37'$.
 				</p>
 				<p>
-					In radians $d_{12} = 0.05934$ and $d_{23} = -0.01076$, and the two
-					equations are
+					(b) In radians $d_{12} = 0.05934$ and $d_{23} = -0.01076$, and the
+					two equations are
 				</p>
 				$$\begin{aligned} 0.8047\,X - 0.4063\,Y &= 0.05934, \\ -0.4934\,X + 1.8698\,Y &= -0.01076, \end{aligned}$$
 				<p>
@@ -1053,7 +1050,7 @@
 					which is only 0.62°.
 				</p>
 				<p>
-					The equation at the second eclipse is $q(M_2) = -0^\circ 59' 10''$,
+					(c) The equation at the second eclipse is $q(M_2) = -0^\circ 59' 10''$,
 					Ptolemy's $-0^\circ 59'$, so the mean Moon was at $163.75^\circ + 0.986^\circ =
 					164.736^\circ$, Virgo 14°44′, as he finds.
 				</p>

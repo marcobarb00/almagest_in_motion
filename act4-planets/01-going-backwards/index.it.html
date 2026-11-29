@@ -584,8 +584,8 @@
 		<p>
 			Per Marte, $P_\lambda$ = 686,93 giorni, e $S$ = 779,9 giorni, la media a
 			lungo termine attorno alla quale si disperdono gli intervalli della sezione
-			1, da 764 a 810 giorni. L&#8217;Esercizio 2 trova il periodo sinodico di ogni
-			pianeta.
+			1, da 764 a 810 giorni. L&#8217;Esercizio 2 trova anche il periodo sinodico
+			di Venere.
 		</p>
 
 		<!-- =============================== 3. FIT ================================ -->
@@ -941,27 +941,30 @@
 
 		<div class="exercise" data-kind="derive">
 			<p>
-				Mostra la forma di Apollonio della condizione per una stazione (XII 1): a
-				una stazione, metà della corda che la linea di vista taglia
+				(a) Mostra la forma di Apollonio della condizione per una stazione (XII
+				1): a una stazione, metà della corda che la linea di vista taglia
 				dall&#8217;epiciclo, divisa per la distanza dalla Terra al pianeta, è uguale a
 				$n/n_\mu$, la velocità di K diviso la velocità del pianeta sull&#8217;epiciclo.
-				Poi prendi il Marte di Tolomeo, $r = 39{,}5/60$ con i suoi moti medi $n$ =
-				0,5240597° e $n_\mu$ = 0,4615756° al giorno (IX 3). Trova le stazioni con
-				la formula della sezione 2, di quanto torna indietro Marte e per quanto
-				tempo, e confronta con i 16°18′44″ (16,312°) e i circa 73 giorni di
-				Tolomeo alla distanza media (XII 4). Quanto piccolo potrebbe essere
-				l&#8217;epiciclo prima che Marte smetta di tornare indietro?
+			</p>
+			<p>
+				(b) Prendi il Marte di Tolomeo, $r = 39{,}5/60$, con i suoi moti medi $n$
+				= 0,5240597° e $n_\mu$ = 0,4615756° al giorno (IX 3). Trova le stazioni
+				con la formula della sezione 2, di quanto torna indietro Marte e per
+				quanto tempo, e confronta con i 16°18′44″ (16,312°) e i circa 73 giorni
+				di Tolomeo alla distanza media (XII 4).
 			</p>
 			<details class="hint">
 				<p>
-					Lavora in un sistema che ruota con la retta OK, con velocità $n$. Lì K
-					sta fermo e il pianeta gira sull&#8217;epiciclo con $n_\mu$. Quanto in
-					fretta ruota il pianeta attorno a O in quel sistema?
+					(a) Lavora in un sistema che ruota con la retta OK, con velocità $n$.
+					Lì K sta fermo e il pianeta gira sull&#8217;epiciclo con $n_\mu$. Quanto in
+					fretta ruota il pianeta attorno a O in quel sistema? (b) La sezione 2
+					dà $\cos\mu_s$ e l&#8217;arco $\lambda_1 - \lambda_2$; il tempo fra le
+					stazioni è l&#8217;arco di anomalia fra di esse diviso per $n_\mu$.
 				</p>
 			</details>
 			<details class="answer">
 				<p>
-					Nel sistema rotante il pianeta si muove con velocità $n_\mu r$,
+					(a) Nel sistema rotante il pianeta si muove con velocità $n_\mu r$,
 					perpendicolare a KP. Sia T il piede della perpendicolare da K alla linea
 					di vista, il punto medio della corda. La componente della velocità
 					trasversale alla linea di vista è $n_\mu r\cos\alpha$, dove $\alpha$ è
@@ -973,7 +976,7 @@
 				</p>
 				$$\frac{\text{TP}}{\text{OP}} = \frac{n}{n_\mu}.$$
 				<p>
-					Con i numeri di Tolomeo $k = n_\mu/n$ = 0,88077 (il suo rapporto è
+					(b) Con i numeri di Tolomeo $k = n_\mu/n$ = 0,88077 (il suo rapporto è
 					0,88083, XII 4), quindi $\cos\mu_s = -0{,}95709$ e $\mu_s$ = 163,15°,
 					16,85° prima del perigeo. Lì $\eta(\mu_s)$ = 27,28°. Fra le stazioni
 					l&#8217;anomalia avanza di 33,69°, in 73,0 giorni, durante i quali K avanza
@@ -982,28 +985,24 @@
 					circa 73 giorni di Tolomeo. Alla stazione OP = 0,4162 e TP = 0,4726, e
 					TP/OP = 1,1354 = $n/n_\mu$.
 				</p>
-				<p>
-					Marte smette di tornare indietro quando $r = n/(n + n_\mu)$ = 0,5317,
-					31,9 dove il deferente è 60. Il Giove e il Saturno di Tolomeo, con
-					epicicli di 11,5 e 6,5, sono molto sopra le loro soglie, 0,0843 e
-					0,0340, e tornano indietro di 9,9° in 120 giorni e di 7,2° in 138
-					giorni, contro 9,9° in 120 giorni e 6,7° in 138 giorni in media nel
-					1986–2025.
-				</p>
 			</details>
 		</div>
 
 		<div class="exercise" data-kind="compute">
 			<p>
-				Misurata rispetto alle stelle invece che da γ, la relazione $n + n_\mu =
-				n_\odot$ vale con i periodi di ritorno alla stessa stella. Il Sole medio
-				torna alla stessa stella ogni 365,256 giorni, la longitudine eclittica
-				media di Marte ogni 686,98 giorni, di Giove ogni 4332,59 giorni e di
-				Saturno ogni 10·759,22 giorni. Per Venere e Mercurio, il cui K segue il
-				Sole medio, il raggio KP dell&#8217;epiciclo torna alla stessa stella ogni
-				224,70 e 87,97 giorni. Trova i cinque periodi sinodici e confrontali con
-				gli intervalli della sezione 1. Poi prendi la relazione di Tolomeo per
-				Marte (IX 3; <em>HAMA</em> p. 151): 37 ritorni in anomalia in 79 anni e
+				La relazione $n + n_\mu = n_\odot$ vale ugualmente con i moti misurati
+				rispetto alle stelle invece che da γ, perché la precessione aggiunge la
+				stessa quantità a $n$ e a $n_\odot$, quindi si può usare con i periodi di
+				ritorno alla stessa stella. Il Sole medio
+				torna alla stessa stella ogni 365,256 giorni e la longitudine eclittica
+				media di Marte ogni 686,98 giorni. Per Venere, il cui K segue il Sole
+				medio, il raggio KP dell&#8217;epiciclo torna alla stessa stella ogni 224,70
+				giorni. (a) Trova i periodi sinodici di Marte e di Venere, e confrontali
+				con gli intervalli della sezione 1.
+			</p>
+			<p>
+				(b) Prendi la relazione di Tolomeo per Marte (IX 3; <em>HAMA</em> p.
+				151): 37 ritorni in anomalia in 79 anni e
 				3,217 giorni, anni di 365,24667 giorni, durante i quali Marte fa 42 volte
 				il giro dello zodiaco e 3°10′ (3,167°) in più. Trova il periodo sinodico e
 				il periodo in longitudine eclittica, e confrontali con quelli
@@ -1012,20 +1011,22 @@
 			</p>
 			<details class="hint">
 				<p>
-					Per Venere e Mercurio, KP ruota con $n_\odot + n_\mu$.
+					(a) Per un pianeta esterno l&#8217;anomalia ruota con $n_\mu = n_\odot -
+					n$, e per Venere KP ruota con $n_\odot + n_\mu$; il periodo
+					sinodico è un giro dell&#8217;anomalia. (b) Moltiplica $n + n_\mu =
+					n_\odot$ per la durata del periodo.
 				</p>
 			</details>
 			<details class="answer">
 				<p>
-					Con $Y_\text{s}$ l&#8217;anno sidereo e $P_\lambda$ il periodo rispetto
-					alle stelle, per un pianeta esterno $1/S = 1/Y_\text{s} - 1/P_\lambda$, e
-					per uno interno, il cui KP ruota con $n_\odot + n_\mu$, $1/S = 1/P_\lambda
-					- 1/Y_\text{s}$. Mercurio: 115,88 giorni; Venere: 583,92 giorni; Marte:
-					779,94 giorni; Giove: 398,88 giorni; Saturno: 378,09 giorni. Ciascuno cade
-					dentro gli intervalli della sezione 1.
+					(a) Con $Y_\text{s}$ l&#8217;anno sidereo e $P_\lambda$ il periodo rispetto
+					alle stelle, per un pianeta esterno $1/S = 1/Y_\text{s} - 1/P_\lambda$,
+					che dà 779,94 giorni per Marte, e per uno interno, il cui KP ruota con
+					$n_\odot + n_\mu$, $1/S = 1/P_\lambda - 1/Y_\text{s}$, che dà 583,92
+					giorni per Venere. Entrambi cadono dentro gli intervalli della sezione 1.
 				</p>
 				<p>
-					I 79 anni e 3,217 giorni di Tolomeo sono 28·857,70 giorni (egli scrive
+					(b) I 79 anni e 3,217 giorni di Tolomeo sono 28·857,70 giorni (egli scrive
 					28·857,72), quindi il suo periodo sinodico è $28857{,}70 / 37 =
 					779{,}938$ giorni, 4,3 minuti dai 779,935 della sezione 3, e il suo
 					periodo in longitudine eclittica $28857{,}70 / 42{,}0088 = 686{,}944$
@@ -1042,7 +1043,8 @@
 		<div class="exercise" data-kind="break">
 			<p>
 				Usa il modello adattato al 2010–2025 ($L_0$ = 355,83° a J2000.0, $n$ =
-				0,524070° al giorno, $r$ = 0,660, e il Sole medio della pagina 1.3) per
+				0,524070° al giorno, $r$ = 0,660, e il Sole medio della pagina 1.3,
+				$\bar\lambda_\odot = 280{,}4614^\circ + 0{,}98564735^\circ\,d$) per
 				prevedere le opposizioni di Marte del 1999 e del 2003, fuori dagli anni
 				dell&#8217;adattamento: l&#8217;istante in cui K è opposto al Sole medio, la
 				longitudine eclittica lì, e il cappio. Confronta con il cielo di
@@ -1054,8 +1056,10 @@
 			<details class="hint">
 				<p>
 					L&#8217;opposizione del modello si ha quando $\bar\lambda =
-					\bar\lambda_\odot - 180^\circ$, e il suo cappio è lo stesso a ogni
-					opposizione.
+					\bar\lambda_\odot - 180^\circ$, un&#8217;equazione lineare in $d$, i giorni
+					da J2000.0: scegli il numero intero di giri che porta $d$ nell&#8217;anno
+					giusto. In quell&#8217;istante il pianeta è al perigeo del suo epiciclo,
+					visto dove si trova K, e il suo cappio è lo stesso a ogni opposizione.
 				</p>
 			</details>
 			<details class="answer">

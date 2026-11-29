@@ -986,40 +986,39 @@
 
 		<div class="exercise" data-kind="compute">
 			<p>
-				In Ptolemy's order, with page 4.3's epicycle $r$ = 0.7226 and OK = 1,
-				find the greatest illuminated fraction of Venus, first with the Sun
-				very far away, then with the Sun at 1.797 OK, as in the nested
-				spheres. Where is Venus when it is fullest? Check the second in
-				Figure 3, below the Sun. Then, with K at the Sun, find the phase of
-				Venus 10.05° from the Sun beyond it, as the real Venus was on 26
-				November 2025.
+				Take Ptolemy's order, with page 4.3's epicycle $r$ = 0.7226 and OK =
+				1. (a) With the Sun very far away, find the greatest illuminated
+				fraction of Venus, and where Venus is when it is fullest. (b) Figure
+				3 puts the Sun at 1.797 OK for the order below the Sun, as in the
+				nested spheres. Play it and watch that disk: near what elongation
+				is it fullest, and does it ever reach half lit?
+				(c) With K at the Sun, find the phase of Venus 10.05° from the Sun
+				beyond it, as the real Venus was on 26 November 2025.
 			</p>
 			<details class="hint">
 				<p>
-					With the Sun very far, the direction from P to the Sun is that of
-					OK, and $\cos\chi = -\cos(\lambda - \bar\lambda_\odot)$, minus
-					the elongation's cosine. With the Sun nearer, write $\cos\chi$ as
-					a function of $\mu$ and look for its largest value numerically.
-					With K at the Sun, solve the triangle O☉P, with O☉ = 1, ☉P = $r$ and
-					the elongation at O.
+					(a) With the Sun very far, the direction from P to the Sun is that
+					of OK, and $\cos\chi = -\cos(\lambda - \bar\lambda_\odot)$, minus
+					the elongation's cosine. (c) Solve the triangle O☉P, with O☉ = 1,
+					☉P = $r$ and the elongation at O.
 				</p>
 			</details>
 			<details class="answer">
 				<p>
-					With the Sun very far, $k = (1 - \cos(\lambda - \bar\lambda_\odot))/2$,
+					(a) With the Sun very far, $k = (1 - \cos(\lambda - \bar\lambda_\odot))/2$,
 					largest at greatest elongation, where the cosine is $\sqrt{1 - r^2}$:
 					$k = (1 - \sqrt{1 - r^2})/2$ = 0.154, at 46.3° from the Sun. Venus is never
 					more than a crescent.
 				</p>
 				<p>
-					With the Sun at 1.797 OK, just beyond the epicycle, the Sun lights
+					(b) With the Sun at 1.797 OK, just beyond the epicycle, the Sun lights
 					Venus a little more from the side. The fullest phase is $k$ = 0.412,
 					when Venus is beyond K and 23.8° from the Sun, and at greatest
 					elongation $k$ = 0.305. Ptolemy's own epicycle, 43.17 where the
 					deferent is 60 (X 3), gives 0.411 at 23.6° and 0.304.
 				</p>
 				<p>
-					With K at the Sun, OP = $\cos 10.05^\circ + \sqrt{r^2 - \sin^2
+					(c) With K at the Sun, OP = $\cos 10.05^\circ + \sqrt{r^2 - \sin^2
 					10.05^\circ}$ = 1.686 OK, and the law of cosines in the triangle
 					gives $\cos\chi = (\text{OP}^2 + r^2 - 1)/(2r\,\text{OP})$ =
 					0.9704, so $k$ = 0.985. The real Venus was 0.986 lit, nearly full,
@@ -1030,7 +1029,7 @@
 
 		<div class="exercise" data-kind="compute">
 			<p>
-				The parallax of 61 Cygni is 0.28599″ and its ecliptic latitude 51.9°.
+				The parallax of 61 Cygni is 0.285995″ and its ecliptic latitude 51.9°.
 				How far is it, in astronomical units and in light years (63·241 au)?
 				When in 2026 is it shifted farthest east and west along the ecliptic,
 				given that its ecliptic longitude is 337.4°? Could Tycho, who fixed a

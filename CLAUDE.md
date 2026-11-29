@@ -195,4 +195,4 @@ parameters, definitions and short attributed quotations.
 
 ## Git
 - Never add Co-Authored-By, Claude-Session, or "Generated with Claude Code" lines to commits or PRs.
-- Commits must be authored by the repo's configured git user, never a Claude identity.
+- Commits are authored by the repo's configured git user.

@@ -822,39 +822,43 @@
 
 		<div class="exercise" data-kind="compute">
 			<p>
-				Solve Kepler's equation for Mars, $e$ = 0.0934, at $M = 30^\circ$,
-				first by repeating $E \leftarrow M - e\sin E$, then by Newton's
-				method, both from $E = M$, and count the steps until $E$ changes by
-				less than $10^{-8}$ degrees. Find the true anomaly $M + q$ and $r$.
-				Then do the same for the view $e$ = 0.6 of Figure 3 at $M =
-				90^\circ$, checking $E$ in the read-out, and for Halley's comet, $e$
-				= 0.967, at $M = 30^\circ$. Why does the first method slow down?
+				(a) Solve Kepler's equation for Mars, $e$ = 0.0934, at $M =
+				30^\circ$, first by repeating $E \leftarrow M - e\sin E$, then by
+				Newton's method, both from $E = M$, and count the steps until $E$
+				changes by less than $10^{-8}$ degrees. Find the true anomaly $M +
+				q$ and $r$.
+			</p>
+			<p>
+				(b) With a few lines of code or a spreadsheet, do the same for
+				Halley's comet, $e$ = 0.967, at $M = 30^\circ$. Why does the first
+				method slow down?
 			</p>
 			<details class="hint">
 				<p>
 					Keep $e\sin E$ in radians, multiplied by $180^\circ/\pi$, when $E$ is
-					in degrees. For the first method, compare the error before and after
-					a step: $E_{k+1} - E = -e(\sin E_k - \sin E)$.
+					in degrees. Newton's step for $f(E) = E + e\sin E - M$ is $E
+					\leftarrow E - f(E)/(1 + e\cos E)$, with $E$ in radians. For the
+					first method, compare the error before and after a step: $E_{k+1} -
+					E = -e(\sin E_k - \sin E)$.
 				</p>
 			</details>
 			<details class="answer">
 				<p>
-					For Mars, $E$ = 27.526769°: the first method takes 9 steps
+					(a) For Mars, $E$ = 27.526769°: the first method takes 9 steps
 					(27.3243°, 27.5436°, 27.5254°, 27.5269°, …), Newton's 3 (27.52452063°,
 					27.52676909°, 27.52676909°). The point is at $(e + \cos E,\
 					\sqrt{1 - e^2}\sin E)$ = (0.9802, 0.4601) in units of $a$, so $M + q$
 					= 25.1472°, $q$ = −4.8528°, and $r = 1 + e\cos E$ = 1.08283 $a$.
 				</p>
 				<p>
-					For $e$ = 0.6 at $M = 90^\circ$, $E$ = 60.175677°: 19 steps against
-					Newton's 5. For Halley's comet, $E$ = 15.341451°: the first method
+					(b) For Halley's comet, $E$ = 15.341451°: the first method
 					jumps between 2.30°, 27.78°, 4.18°, 25.96°, … and takes 312 steps,
 					Newton's method 4.
 				</p>
 				<p>
 					Near the root, $E_{k+1} - E \approx -e\cos E\,(E_k - E)$: each step
-					multiplies the error by $e|\cos E|$, 0.083 for Mars, 0.298 for $e$ =
-					0.6 and 0.933 for the comet. Newton's method squares the error at each
+					multiplies the error by $e|\cos E|$, 0.083 for Mars and 0.933 for
+					the comet. Newton's method squares the error at each
 					step, once it is small: for Mars the errors are $2.2 \times 10^{-3}$
 					degrees, then $1.8 \times 10^{-9}$.
 				</p>
@@ -867,7 +871,8 @@
 				Earth's): Mercury 88 and 388, Venus 225 and 724, the Earth 365 and
 				1000, Mars 687 and 1524, Jupiter 4333 and 5200, Saturn 10·759 and
 				9510 (Voelkel ch. 4). Compute $P/a$ and $P^2/a^3$, in years and
-				astronomical units, for each. Then find Mars' distance from page
+				astronomical units, for the nearest and the farthest, Mercury and
+				Saturn. Then find Mars' distance from page
 				4.1's sidereal period of 686.981 days and the sidereal year of
 				365.2564 days, and compare it with the fit.
 			</p>
@@ -878,9 +883,10 @@
 			</details>
 			<details class="answer">
 				<p>
-					$P/a$ runs from 0.621 (Mercury) to 3.100 (Saturn): the period grows
-					faster than the distance. $P^2/a^3$ is 0.995, 1.001, 1.000, 1.001,
-					1.002 and 1.010 from Mercury to Saturn, the same within 1%.
+					$P/a$ is 0.621 for Mercury and 3.100 for Saturn: the period grows
+					faster than the distance. $P^2/a^3$ is 0.995 and 1.010, the same
+					within 1%, and the four planets between give 1.001, 1.000, 1.001
+					and 1.002.
 				</p>
 				<p>
 					Mars: $P$ = 686.981/365.2564 = 1.88082 years, and $a = P^{2/3}$ =

@@ -838,39 +838,42 @@
 
 		<div class="exercise" data-kind="compute">
 			<p>
-				Risolvi l&#8217;equazione di Keplero per Marte, $e$ = 0,0934, in $M =
+				(a) Risolvi l&#8217;equazione di Keplero per Marte, $e$ = 0,0934, in $M =
 				30^\circ$, prima ripetendo $E \leftarrow M - e\sin E$, poi con il metodo
 				di Newton, entrambi partendo da $E = M$, e conta i passi finché $E$
 				cambia di meno di $10^{-8}$ gradi. Trova l&#8217;anomalia vera $M + q$ e $r$.
-				Poi fai lo stesso per la vista $e$ = 0,6 della Figura 3 in $M =
-				90^\circ$, verificando $E$ nella lettura, e per la cometa di Halley, $e$
-				= 0,967, in $M = 30^\circ$. Perché il primo metodo rallenta?
+			</p>
+			<p>
+				(b) Con poche righe di codice o un foglio di calcolo, fai lo stesso per
+				la cometa di Halley, $e$ = 0,967, in $M = 30^\circ$. Perché il primo
+				metodo rallenta?
 			</p>
 			<details class="hint">
 				<p>
 					Tieni $e\sin E$ in radianti, moltiplicato per $180^\circ/\pi$, quando
-					$E$ è in gradi. Per il primo metodo, confronta l&#8217;errore prima e dopo
-					un passo: $E_{k+1} - E = -e(\sin E_k - \sin E)$.
+					$E$ è in gradi. Il passo di Newton per $f(E) = E + e\sin E - M$ è $E
+					\leftarrow E - f(E)/(1 + e\cos E)$, con $E$ in radianti. Per il primo
+					metodo, confronta l&#8217;errore prima e dopo un passo: $E_{k+1} - E =
+					-e(\sin E_k - \sin E)$.
 				</p>
 			</details>
 			<details class="answer">
 				<p>
-					Per Marte, $E$ = 27,526769°: il primo metodo richiede 9 passi
+					(a) Per Marte, $E$ = 27,526769°: il primo metodo richiede 9 passi
 					(27,3243°, 27,5436°, 27,5254°, 27,5269°, …), quello di Newton 3
 					(27,52452063°, 27,52676909°, 27,52676909°). Il punto è in $(e + \cos
 					E,\ \sqrt{1 - e^2}\sin E)$ = (0,9802; 0,4601) in unità di $a$, quindi
 					$M + q$ = 25,1472°, $q$ = −4,8528°, e $r = 1 + e\cos E$ = 1,08283 $a$.
 				</p>
 				<p>
-					Per $e$ = 0,6 in $M = 90^\circ$, $E$ = 60,175677°: 19 passi contro i 5
-					di Newton. Per la cometa di Halley, $E$ = 15,341451°: il primo metodo
+					(b) Per la cometa di Halley, $E$ = 15,341451°: il primo metodo
 					salta fra 2,30°, 27,78°, 4,18°, 25,96°, … e richiede 312 passi, il
 					metodo di Newton 4.
 				</p>
 				<p>
 					Vicino alla radice, $E_{k+1} - E \approx -e\cos E\,(E_k - E)$: ogni
-					passo moltiplica l&#8217;errore per $e|\cos E|$, 0,083 per Marte, 0,298
-					per $e$ = 0,6 e 0,933 per la cometa. Il metodo di Newton eleva al
+					passo moltiplica l&#8217;errore per $e|\cos E|$, 0,083 per Marte e 0,933
+					per la cometa. Il metodo di Newton eleva al
 					quadrato l&#8217;errore a ogni passo, una volta che è piccolo: per Marte gli
 					errori sono $2{,}2 \times 10^{-3}$ gradi, poi $1{,}8 \times 10^{-9}$.
 				</p>
@@ -883,7 +886,7 @@
 				quella della Terra): Mercurio 88 e 388, Venere 225 e 724, la Terra 365
 				e 1000, Marte 687 e 1524, Giove 4333 e 5200, Saturno 10·759 e 9510
 				(Voelkel cap. 4). Calcola $P/a$ e $P^2/a^3$, in anni e unità
-				astronomiche, per ciascuno. Poi trova la distanza di Marte dal periodo
+				astronomiche, per il più vicino e il più lontano, Mercurio e Saturno. Poi trova la distanza di Marte dal periodo
 				sidereo della pagina 4.1, 686,981 giorni, e dall&#8217;anno sidereo di
 				365,2564 giorni, e confrontala con l&#8217;adattamento.
 			</p>
@@ -894,9 +897,10 @@
 			</details>
 			<details class="answer">
 				<p>
-					$P/a$ va da 0,621 (Mercurio) a 3,100 (Saturno): il periodo cresce più
-					in fretta della distanza. $P^2/a^3$ è 0,995, 1,001, 1,000, 1,001, 1,002
-					e 1,010 da Mercurio a Saturno, lo stesso entro l&#8217;1%.
+					$P/a$ è 0,621 per Mercurio e 3,100 per Saturno: il periodo cresce più
+					in fretta della distanza. $P^2/a^3$ è 0,995 e 1,010, lo stesso entro
+					l&#8217;1%, e i quattro pianeti intermedi danno 1,001, 1,000, 1,001 e
+					1,002.
 				</p>
 				<p>
 					Marte: $P$ = 686,981/365,2564 = 1,88082 anni, e $a = P^{2/3}$ =

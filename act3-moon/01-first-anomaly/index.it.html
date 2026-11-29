@@ -970,7 +970,8 @@
 				<p>
 					Conta solo il rapporto, quindi due modelli con rapporti diversi
 					descrivono due Lune diverse. La massima equazione di 6,25 su 60 è
-					$\arcsin 0{,}10417 = 5^\circ 58' 45''$, e quella di 4,77 su 60 è
+					$\arcsin 0{,}10417 = 5^\circ 58' 45''$, e quella di 4,77 su 60, più
+					esattamente $4\tfrac{46}{60}$, è
 					$\arcsin 0{,}07944 = 4^\circ 33' 24''$, contro $5^\circ 01' 11''$ per i
 					5,25 di Tolomeo. Tolomeo scrive 5°49′ e 4°34′, dove Toomer nota che i
 					valori corretti sono 5°59′ e 4°33′. Tolomeo attribuisce la discrepanza
@@ -1013,40 +1014,37 @@
 
 		<div class="exercise" data-kind="compute">
 			<p>
-				Parti dagli intervalli fra le eclissi babilonesi di Tolomeo come
-				registrati, 354 giorni 2½ ore e 176 giorni 20½ ore, e dai suoi moti
-				giornalieri, $n = 13{,}1763822^\circ$ e $n_M = 13{,}0649829^\circ$. Trova
-				il moto medio e l&#8217;arco di anomalia su ciascun intervallo, e confrontali
-				con i suoi valori, 345°51′ e 170°07′ in longitudine eclittica, 306°25′ e
-				150°26′ in anomalia (IV 6). Poi, con i suoi valori, i moti veri del Sole,
-				349°15′ e 169°30′, danno $d_{12}$ e $d_{23}$ (IV 6). Risolvi le equazioni
-				al primo ordine della sezione 3 per $X$ e $Y$, poi trova $e$ e $M_2$, e
-				confronta con la soluzione esatta della Figura 4 («Babilonia, 721 a.C.»)
-				e con i 5,22 e i 12°24′ di Tolomeo. La longitudine eclittica vera della
-				Luna alla seconda eclissi era Vergine 13°45′ (163,75°): dov&#8217;era la
-				Luna media?
+				Rifai il calcolo di Tolomeo dalle sue tre eclissi babilonesi (IV 6).
+				Dalla prima eclissi alla seconda, e dalla seconda alla terza, i suoi
+				valori sono: il moto medio in longitudine eclittica, 345°51′ e
+				170°07′; gli archi di anomalia, $a_{12}$ = 306°25′ e $a_{23}$ =
+				150°26′; il moto vero del Sole, 349°15′ e 169°30′.
+			</p>
+			<p>
+				(a) Trova $d_{12}$ e $d_{23}$. (b) Risolvi le equazioni al primo
+				ordine della sezione 3 per $X$ e $Y$, trova $e$ e $M_2$, e confrontali
+				con la soluzione esatta della Figura 4 («Babilonia, 721 a.C.») e con i
+				5,22 di Tolomeo, dove il raggio è 60, e i suoi 12°24′. (c) La
+				longitudine eclittica vera della Luna alla seconda eclissi era
+				163,75°: dov&#8217;era la Luna media?
 			</p>
 			<details class="hint">
 				<p>
-					Moltiplica ogni intervallo, in giorni, per il moto giornaliero e togli i
-					giri interi. Per le equazioni usa i valori di Tolomeo, $a_{12} =
-					306{,}4167^\circ$, $a_{23} = 150{,}4333^\circ$, con $d_{12}$ e $d_{23}$
-					in radianti.
+					$d$ è il moto vero meno quello medio, e il moto vero della Luna fra
+					due eclissi di Luna è quello del Sole. Nelle equazioni usa $a_{12} =
+					306{,}4167^\circ$ e $a_{23} = 150{,}4333^\circ$, con $d_{12}$ e $d_{23}$
+					in radianti. Per (c), $\lambda = \bar\lambda + q$, con $q(M_2)$ dagli
+					$e$ e $M_2$ esatti.
 				</p>
 			</details>
 			<details class="answer">
 				<p>
-					Dagli intervalli registrati i moti medi sono 345°48,7′ e 170°17,9′, e
-					gli archi di anomalia 306°21,9′ e 150°35,8′, entro 11′ dai 345°51′,
-					170°07′, 306°25′ e 150°26′ di Tolomeo: egli conta gli intervalli in
-					giorni solari medi, e i suoi moti medi corrispondono a intervalli più
-					lunghi di 4 minuti e più corti di 20 minuti. Con i suoi valori, $d_{12} =
-					349^\circ 15' - 345^\circ 51' = +3^\circ 24'$ e $d_{23} = 169^\circ 30'
-					- 170^\circ 07' = -0^\circ 37'$.
+					(a) $d_{12} = 349^\circ 15' - 345^\circ 51' = +3^\circ 24'$ e $d_{23}
+					= 169^\circ 30' - 170^\circ 07' = -0^\circ 37'$.
 				</p>
 				<p>
-					In radianti $d_{12} = 0{,}05934$ e $d_{23} = -0{,}01076$, e le due
-					equazioni sono
+					(b) In radianti $d_{12} = 0{,}05934$ e $d_{23} = -0{,}01076$, e le
+					due equazioni sono
 				</p>
 				$$\begin{aligned} 0{,}8047\,X - 0{,}4063\,Y &= 0{,}05934, \\ -0{,}4934\,X + 1{,}8698\,Y &= -0{,}01076, \end{aligned}$$
 				<p>
@@ -1058,7 +1056,7 @@
 					a $d_{23}$, che è solo 0,62°.
 				</p>
 				<p>
-					L&#8217;equazione alla seconda eclissi è $q(M_2) = -0^\circ 59' 10''$, i
+					(c) L&#8217;equazione alla seconda eclissi è $q(M_2) = -0^\circ 59' 10''$, i
 					$-0^\circ 59'$ di Tolomeo, quindi la Luna media era a $163{,}75^\circ +
 					0{,}986^\circ = 164{,}736^\circ$, Vergine 14°44′, come egli trova.
 				</p>

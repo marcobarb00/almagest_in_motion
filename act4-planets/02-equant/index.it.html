@@ -966,27 +966,31 @@
 
 		<div class="exercise" data-kind="derive">
 			<p>
-				Sviluppa l&#8217;equante e l&#8217;ellisse di Keplero al secondo ordine in
-				$e$ e confrontali termine per termine. Per l&#8217;ellisse, con $M$ e
-				l&#8217;anomalia eccentrica $E$ (non l&#8217;equazione del tempo della
-				pagina 2.2) contate dall&#8217;apogeo, il punto si trova in $(e + \cos E,\
-				\sqrt{1 - e^2}\,\sin E)$ rispetto al fuoco O, la sua distanza è $1 + e\cos
-				E$, e la legge delle aree dà l&#8217;equazione di Keplero $M = E + e\sin
-				E$. Poi trova le massime differenze per Marte, $e$ = 0,1005, e per il
-				Sole, $e$ = 0,0167, e confronta con l&#8217;eccentrico della pagina 2.1.
+				Ricava le righe dell&#8217;equante e dell&#8217;ellisse di Keplero nella tabella
+				della sezione 2, gli sviluppi delle loro direzioni e distanze al secondo
+				ordine in $e$. Per l&#8217;ellisse, con $M$ e l&#8217;anomalia eccentrica $E$
+				(non l&#8217;equazione del tempo della pagina 2.2) contate dall&#8217;apogeo, il
+				punto si trova in $(e + \cos E,\ \sqrt{1 - e^2}\,\sin E)$ rispetto al
+				fuoco O, la sua distanza è $1 + e\cos E$, e la legge delle aree dà
+				l&#8217;equazione di Keplero $M = E + e\sin E$.
+			</p>
+			<p>
+				(a) Sviluppa l&#8217;equante. (b) Sviluppa l&#8217;ellisse. (c) Trova le massime
+				differenze fra i due per Marte, $e$ = 0,1005, e per il Sole, $e$ =
+				0,0167, e confronta con l&#8217;eccentrico della pagina 2.1.
 			</p>
 			<details class="hint">
 				<p>
-					Inverti l&#8217;equazione di Keplero in $E \approx M - e\sin M + \tfrac12
-					e^2\sin 2M$. La direzione del punto da O è $E - e\sin E + \tfrac14
-					e^2\sin 2E$ al secondo ordine (Fitzpatrick (4.21), contata lì dal
-					perigeo). Per l&#8217;equante, sviluppa prima QK, poi usa $\arctan x \approx
-					x$, che basta al secondo ordine.
+					(a) Sviluppa prima il QK della sezione 2, con CQ = $e$, poi usa
+					$\arctan x \approx x$, che basta al secondo ordine. (b) Inverti
+					l&#8217;equazione di Keplero in $E \approx M - e\sin M + \tfrac12 e^2\sin
+					2M$. La direzione del punto da O è $E - e\sin E + \tfrac14 e^2\sin 2E$
+					al secondo ordine (Fitzpatrick (4.21), contata lì dal perigeo).
 				</p>
 			</details>
 			<details class="answer">
 				<p>
-					Equante: $\text{QK} = 1 - e\cos M - \tfrac12 e^2\sin^2 M$. Allora $q =
+					(a) Equante: $\text{QK} = 1 - e\cos M - \tfrac12 e^2\sin^2 M$. Allora $q =
 					-\arctan\big(2e\sin M/(\text{QK} + 2e\cos M)\big)$ con $\text{QK} +
 					2e\cos M \approx 1 + e\cos M$ dà $q \approx -2e\sin M\,(1 - e\cos M) =
 					-2e\sin M + e^2\sin 2M$. Per la distanza, il triangolo rettangolo OGK
@@ -996,7 +1000,7 @@
 					cui radice è $1 + e\cos M + \tfrac32 e^2\sin^2 M$.
 				</p>
 				<p>
-					Ellisse: $E \approx M - e\sin M + \tfrac12 e^2\sin 2M$. La direzione da
+					(b) Ellisse: $E \approx M - e\sin M + \tfrac12 e^2\sin 2M$. La direzione da
 					O, $\operatorname{atan2}\big(\sqrt{1 - e^2}\sin E,\ e + \cos E\big)$, è al
 					secondo ordine $E - e\sin E + \tfrac14 e^2\sin 2E$. Con $\sin E \approx
 					\sin M - \tfrac12 e\sin 2M$ questo è $M - 2e\sin M + \tfrac54 e^2\sin
@@ -1004,7 +1008,7 @@
 					+ e\cos E$ è $1 + e\cos M + e^2\sin^2 M$.
 				</p>
 				<p>
-					L&#8217;equante meno l&#8217;ellisse è $-\tfrac14 e^2\sin 2M$ in direzione e
+					(c) L&#8217;equante meno l&#8217;ellisse è $-\tfrac14 e^2\sin 2M$ in direzione e
 					$\tfrac12 e^2\sin^2 M$ in distanza. Per Marte, $e^2/4$ è 8,7′ e la massima
 					differenza esatta 10,5′; la distanza differisce al massimo di 0,0050.
 					L&#8217;eccentrico della pagina 2.1, $q = -2e\sin M + 2e^2\sin 2M$, differisce
@@ -1017,19 +1021,24 @@
 
 		<div class="exercise" data-kind="compute">
 			<p>
-				Rifai il calcolo di Tolomeo di X 7. Le sue tre opposizioni di Marte
-				furono a Gemelli 21° (81°), Leone 28° 50′ (148,833°) e Sagittario 2° 34′
-				(242,567°), e fra esse la longitudine media avanzò di 81° 44′ (81,733°) e
-				di 95° 28′ (95,467°). Con OC = $e$ e OQ = $2e$, trova $2e$ e l&#8217;apogeo,
-				prima al primo ordine, poi esattamente.
+				Rifai il primo passo del calcolo di Tolomeo di X 7. Le sue tre
+				opposizioni di Marte furono a Gemelli 21° (81°), Leone 28° 50′
+				(148,833°) e Sagittario 2° 34′ (242,567°), e fra esse la longitudine
+				eclittica media avanzò di 81° 44′ (81,733°) e di 95° 28′ (95,467°). Con
+				OC = $e$ e OQ = $2e$, trova $2e$ e l&#8217;apogeo al primo ordine, e
+				confrontali con i valori finali di Tolomeo, 12 dove il deferente è 60 e
+				Cancro 25° 30′ (115,5°). Perché il primo ordine li manca? Con un
+				computer a portata di mano, puoi poi risolvere le tre equazioni esatte
+				con il metodo di Newton.
 			</p>
 			<details class="hint">
 				<p>
 					Al primo ordine la direzione di K è $\bar\lambda - X\sin\bar\lambda +
 					Y\cos\bar\lambda$ (in radianti), con $X = 2e\cos\lambda_A$ e $Y =
 					2e\sin\lambda_A$. Sottrai le equazioni di opposizioni vicine, e inserisci
-					le longitudini osservate nei seni e nei coseni. Per la soluzione esatta
-					usa il metodo di Newton sulle tre equazioni.
+					le longitudini osservate nei seni e nei coseni. Per vedere perché il
+					primo ordine li manca, confronta le longitudini osservate con quelle
+					medie, a distanza $q$.
 				</p>
 			</details>
 			<details class="answer">
@@ -1042,7 +1051,8 @@
 				<p>
 					Il primo ordine mette le longitudini osservate dove andrebbero quelle
 					medie, e alle tre opposizioni di Tolomeo le due differiscono di $q$, fino
-					a 8,6°: troppo per un&#8217;eccentricità di 0,2. Il metodo di Newton sulle tre
+					a 8,6°: troppo per un&#8217;eccentricità di 0,2. Tolomeo quindi corresse le
+					longitudini e ripeté il calcolo. Il metodo di Newton sulle tre
 					equazioni esatte, con incognite $e$, $\lambda_A$ e $\bar\lambda$ alla
 					terza opposizione, converge a $2e$ = 0,20001, 12,000 dove il deferente è
 					60, e all&#8217;apogeo a 115,49°, Cancro 25° 30′, i valori di Tolomeo.

@@ -952,26 +952,32 @@
 
 		<div class="exercise" data-kind="derive">
 			<p>
-				Expand the equant and Kepler's ellipse to second order in $e$ and
-				compare them term by term. For the ellipse, with $M$ and the eccentric
-				anomaly $E$ (not page 2.2's equation of time) counted from the apogee, the point is at $(e + \cos E,\
-				\sqrt{1 - e^2}\,\sin E)$ from the focus O, its distance is $1 + e\cos
-				E$, and the area law gives Kepler's equation $M = E + e\sin E$. Then
-				find the greatest differences for Mars, $e$ = 0.1005, and for the Sun,
+				Derive the rows of the equant and of Kepler's ellipse in the table
+				of section 2, the expansions of their directions and distances to
+				second order in $e$. For the ellipse, with $M$ and the eccentric
+				anomaly $E$ (not page 2.2's equation of time) counted from the
+				apogee, the point is at $(e + \cos E,\ \sqrt{1 - e^2}\,\sin E)$ from
+				the focus O, its distance is $1 + e\cos E$, and the area law gives
+				Kepler's equation $M = E + e\sin E$.
+			</p>
+			<p>
+				(a) Expand the equant. (b) Expand the ellipse. (c) Find the greatest
+				differences between the two for Mars, $e$ = 0.1005, and for the Sun,
 				$e$ = 0.0167, and compare page 2.1's eccentric.
 			</p>
 			<details class="hint">
 				<p>
-					Invert Kepler's equation to $E \approx M - e\sin M + \tfrac12
-					e^2\sin 2M$. The direction of the point from O is $E - e\sin E +
-					\tfrac14 e^2\sin 2E$ to second order (Fitzpatrick (4.21), counted
-					there from the perigee). For the equant, expand QK first, then use
-					$\arctan x \approx x$, which is enough to second order.
+					(a) Expand QK of section 2 first, with CQ = $e$, then use $\arctan x
+					\approx x$, which is enough to second order. (b) Invert Kepler's
+					equation to $E \approx M - e\sin M + \tfrac12 e^2\sin 2M$. The
+					direction of the point from O is $E - e\sin E + \tfrac14 e^2\sin
+					2E$ to second order (Fitzpatrick (4.21), counted there from the
+					perigee).
 				</p>
 			</details>
 			<details class="answer">
 				<p>
-					Equant: $\text{QK} = 1 - e\cos M - \tfrac12 e^2\sin^2 M$. Then
+					(a) Equant: $\text{QK} = 1 - e\cos M - \tfrac12 e^2\sin^2 M$. Then
 					$q = -\arctan\big(2e\sin M/(\text{QK} + 2e\cos M)\big)$ with
 					$\text{QK} + 2e\cos M \approx 1 + e\cos M$ gives $q \approx -2e\sin
 					M\,(1 - e\cos M) = -2e\sin M + e^2\sin 2M$. For the distance, the
@@ -982,7 +988,7 @@
 					e^2\sin^2 M$.
 				</p>
 				<p>
-					Ellipse: $E \approx M - e\sin M + \tfrac12 e^2\sin 2M$. The direction
+					(b) Ellipse: $E \approx M - e\sin M + \tfrac12 e^2\sin 2M$. The direction
 					from O, $\operatorname{atan2}\big(\sqrt{1 - e^2}\sin E,\ e + \cos
 					E\big)$, is to
 					second order $E - e\sin E + \tfrac14 e^2\sin 2E$. With $\sin E
@@ -991,7 +997,7 @@
 					distance $1 + e\cos E$ is $1 + e\cos M + e^2\sin^2 M$.
 				</p>
 				<p>
-					The equant less the ellipse is $-\tfrac14 e^2\sin 2M$ in direction
+					(c) The equant less the ellipse is $-\tfrac14 e^2\sin 2M$ in direction
 					and $\tfrac12 e^2\sin^2 M$ in distance. For Mars, $e^2/4$ is 8.7′ and
 					the exact greatest difference 10.5′; the distance differs by at most
 					0.0050. Page 2.1's eccentric, $q = -2e\sin M + 2e^2\sin 2M$, differs
@@ -1004,19 +1010,23 @@
 
 		<div class="exercise" data-kind="compute">
 			<p>
-				Redo Ptolemy's computation of X 7. His three oppositions of Mars were
-				at Gemini 21° (81°), Leo 28° 50′ (148.833°) and Sagittarius 2° 34′
-				(242.567°), and between them the mean longitude advanced 81° 44′
-				(81.733°) and 95° 28′ (95.467°). With OC = $e$ and OQ = $2e$, find $2e$
-				and the apogee, first to first order, then exactly.
+				Redo the first step of Ptolemy's computation of X 7. His three
+				oppositions of Mars were at Gemini 21° (81°), Leo 28° 50′ (148.833°)
+				and Sagittarius 2° 34′ (242.567°), and between them the mean ecliptic
+				longitude advanced 81° 44′ (81.733°) and 95° 28′ (95.467°). With OC
+				= $e$ and OQ = $2e$, find $2e$ and the apogee to first order, and compare them with Ptolemy's final
+				values, 12 where the deferent is 60 and Cancer 25° 30′ (115.5°). Why
+				does the first order miss them? With a computer at hand, you can
+				then solve the three exact equations by Newton's method.
 			</p>
 			<details class="hint">
 				<p>
 					To first order the direction of K is $\bar\lambda - X\sin\bar\lambda
 					+ Y\cos\bar\lambda$ (in radians), with $X = 2e\cos\lambda_A$ and $Y =
 					2e\sin\lambda_A$. Subtract the equations of neighbouring oppositions,
-					and put the observed longitudes in the sines and cosines. For the
-					exact solution use Newton's method on the three equations.
+					and put the observed longitudes in the sines and cosines. To see
+					why the first order misses, compare the observed longitudes with
+					the mean ones, $q$ apart.
 				</p>
 			</details>
 			<details class="answer">
@@ -1029,7 +1039,9 @@
 				<p>
 					The first order puts the observed longitudes where the mean ones
 					belong, and at Ptolemy's three oppositions the two differ by $q$, up
-					to 8.6°: too much for an eccentricity of 0.2. Newton's method on the
+					to 8.6°: too much for an eccentricity of 0.2. Ptolemy therefore
+					corrected the longitudes and repeated the computation.
+					Newton's method on the
 					three exact equations, unknowns $e$, $\lambda_A$ and $\bar\lambda$ at
 					the third opposition, converges to $2e$ = 0.20001, 12.000 where the
 					deferent is 60, and the apogee at 115.49°, Cancer 25° 30′, Ptolemy's

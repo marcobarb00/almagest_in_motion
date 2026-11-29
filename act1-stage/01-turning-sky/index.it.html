@@ -879,9 +879,11 @@
 			<p>
 				Mostra che, per $\varphi > 0$, una stella non tramonta mai esattamente
 				quando $\delta > 90^\circ - \varphi$, e non sorge mai esattamente
-				quando $\delta < \varphi - 90^\circ$. Poi, con la Figura 2, classifica
-				Dubhe, Capella, Deneb, Vega e Canopo a Rodi ($36^\circ$), Roma
-				($41{,}9^\circ$) e Londra ($51{,}5^\circ$).
+				quando $\delta < \varphi - 90^\circ$. Poi stabilisci se Capella ($\delta
+				= 46{,}00^\circ$) e Canopo ($\delta = -52{,}70^\circ$) sorgono e
+				tramontano a Roma ($41{,}9^\circ$), e trova le latitudini geografiche a
+				nord delle quali Capella non tramonta mai e a sud delle quali Canopo si
+				vede. Verifica con la Figura 2.
 			</p>
 			<details class="hint">
 				<p>
@@ -904,23 +906,16 @@
 					quindi $\delta < \varphi - 90^\circ$.
 				</p>
 				<p>
-					Con le declinazioni J2000 (Dubhe $61{,}75^\circ$, Capella
-					$46{,}00^\circ$, Deneb $45{,}28^\circ$, Vega $38{,}78^\circ$, Canopo
-					$-52{,}70^\circ$):
+					A Roma il punto più basso di Capella è $a_\text{min} = 41{,}9^\circ +
+					46{,}00^\circ - 90^\circ = -2{,}10^\circ$: scende appena sotto
+					l&#8217;orizzonte, quindi sorge e tramonta. Canopo non sorge mai:
+					$a_\text{max} = 90^\circ - |41{,}9^\circ + 52{,}70^\circ| =
+					-4{,}60^\circ$.
 				</p>
-				<ul>
-					<li>Rodi: solo Dubhe non tramonta mai (punto più basso $7{,}75^\circ$);
-						Canopo sorge, ma sale solo di $1{,}30^\circ$.</li>
-					<li>Roma: solo Dubhe non tramonta mai ($13{,}65^\circ$); Capella scende
-						appena sotto ($-2{,}10^\circ$); Canopo non sorge mai ($a_\text{max}
-						= -4{,}60^\circ$).</li>
-					<li>Londra: Dubhe, Capella, Deneb e Vega non tramontano mai, Vega per
-						poco (il suo punto più basso è a $0{,}28^\circ$); Canopo non sorge
-						mai.</li>
-				</ul>
 				<p>
-					Capella non tramonta mai a nord di $44{,}00^\circ$, Vega a nord di
-					$51{,}22^\circ$. Canopo si vede solo a sud di $37{,}30^\circ$.
+					Capella non tramonta mai a nord di $90^\circ - 46{,}00^\circ =
+					44{,}00^\circ$. Canopo sorge dove $\varphi < 90^\circ - 52{,}70^\circ$,
+					quindi si vede solo a sud di $37{,}30^\circ$.
 				</p>
 			</details>
 		</div>
@@ -928,8 +923,8 @@
 		<div class="exercise" data-kind="compute">
 			<p>
 				(a) Per quale frazione del giorno Sirio ($\delta = -16{,}72^\circ$) è
-				sopra l&#8217;orizzonte ad Alessandria ($31{,}2^\circ$), a Roma e a
-				Londra? (b) Tolomeo prende Rodi a $\varphi = 36^\circ$ con
+				sopra l&#8217;orizzonte ad Alessandria ($31{,}2^\circ$) e a Londra
+				($51{,}5^\circ$)? (b) Tolomeo prende Rodi a $\varphi = 36^\circ$ con
 				l&#8217;obliquità $\varepsilon = 23^\circ 51' 20''$ ($23{,}856^\circ$), la
 				declinazione del Sole al solstizio d&#8217;estate. Trova il giorno più
 				lungo (<em>Almagesto</em> II 2–3). Verifica entrambi nella Figura 4.
@@ -943,11 +938,10 @@
 			</details>
 			<details class="answer">
 				<p>
-					(a) $-\tan\varphi\tan\delta$ vale $0{,}1819$ ad Alessandria,
-					$0{,}2695$ a Roma e $0{,}3776$ a Londra. Quindi $H_0 = 79{,}52^\circ$,
-					$74{,}37^\circ$ e $67{,}82^\circ$, e $f = 0{,}442$, $0{,}413$ e
-					$0{,}377$. Su un orologio (un giro dura 23 h 56 min) sono 10 h 34
-					min, 9 h 53 min e 9 h 01 min.
+					(a) $-\tan\varphi\tan\delta$ vale $0{,}1819$ ad Alessandria e
+					$0{,}3776$ a Londra. Quindi $H_0 = 79{,}52^\circ$ e $67{,}82^\circ$, e
+					$f = 0{,}442$ e $0{,}377$. Su un orologio (un giro dura 23 h 56 min)
+					sono 10 h 34 min e 9 h 01 min.
 				</p>
 				<p>
 					(b) $-\tan 36^\circ \tan 23^\circ 51' 20'' = -0{,}3213$, quindi $H_0 =

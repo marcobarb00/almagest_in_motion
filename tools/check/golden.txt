@@ -4909,7 +4909,7 @@ the real Venus: k = 0.986 on 26 Nov 2025, 10.05° from the Sun
 around the Sun at 10.05°: OP = 1.686 OK, cos chi = 0.9704, k = 0.985
 
 === Exercise 3: the parallax of 61 Cygni ===
-distance 1 / 0.28599″ = 721218 au = 11.40 light years
+distance 1 / 0.285995″ = 721218 au = 11.40 light years
 greatest shifts along the ecliptic: east on 28 May 2026, west on 29 Nov 2026
 aberration's: on 25 Feb 2026 and 30 Aug 2026
 the whole yearly shift 0.572″; 1′ is 105 times as much

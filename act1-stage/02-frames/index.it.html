@@ -79,7 +79,7 @@
 			$\delta$ e il suo angolo orario $H$, che cresce mentre il cielo ruota.
 			Questo basta per le stelle fisse, ma il Sole, la Luna e i pianeti si
 			muovono fra esse, e per seguirli ci servono due coordinate per ogni
-			punto della sfera celeste, e un modo di passare da uno all&#8217;altro dei
+			punto della sfera celeste e un modo di passare da uno all&#8217;altro dei
 			sistemi di coordinate che usano gli astronomi.
 		</p>
 
@@ -189,7 +189,7 @@
 			<p>
 				Per fissare delle coordinate sulla sfera celeste, cioè un <strong>sistema
 				di riferimento</strong>, facciamo tre scelte: un cerchio massimo (il
-				<strong>cerchio fondamentale</strong>), uno dei suoi due poli, e
+				<strong>cerchio fondamentale</strong>), uno dei suoi due poli e
 				un&#8217;origine sul cerchio. La longitudine del sistema si conta allora
 				lungo il cerchio a partire dall&#8217;origine, e la sua latitudine dal
 				cerchio verso il polo. Nel sistema eclittico sono la longitudine e la
@@ -353,9 +353,9 @@
 		<div class="row">
 			<p>
 				L&#8217;<strong>eclittica</strong> è il percorso del Sole fra le stelle
-				nel corso di un anno. Giorno dopo giorno il Sole si sposta verso est
+				nel corso di un anno. Il Sole si sposta verso est
 				lungo di essa, in media di $360^\circ / 365{,}2422 = 0{,}9856^\circ$ al
-				giorno, e torna in γ dopo un anno. Questo moto annuo è distinto dalla
+				giorno e torna in γ dopo un anno. Questo moto annuo è distinto dalla
 				rotazione diurna della pagina 1.1, che trascina insieme il Sole e le
 				stelle e non cambia nessuna delle loro coordinate $\alpha, \delta,
 				\lambda, \beta$. La Figura 2 mostra il solo moto annuo.
@@ -411,7 +411,7 @@
 			Dividere le due righe per ottenere $\tan\alpha$ e prenderne
 			l&#8217;arcotangente farebbe perdere il quadrante, perché $(x, y)$ e $(-x,
 			-y)$ hanno lo stesso rapporto $y/x$. La funzione $\operatorname{atan2}$
-			usa i segni di entrambi, e mette $\alpha$ nel quadrante giusto.
+			usa i segni di entrambi e mette $\alpha$ nel quadrante giusto.
 		</p>
 
 		<p>
@@ -476,7 +476,7 @@
 		<p>
 			Per collocare una stella nel cielo dell&#8217;osservatore, colleghiamo il
 			sistema equatoriale al sistema del cielo della pagina 1.1. I due hanno
-			in comune l&#8217;equatore e il polo, e differiscono solo per la direzione
+			in comune l&#8217;equatore e il polo e differiscono solo per la direzione
 			di $x$: nel sistema del cielo verso il meridiano, nel sistema
 			equatoriale verso γ, un punto dell&#8217;equatore che ruota con il cielo.
 		</p>
@@ -624,7 +624,7 @@
 			<p>
 				Tolomeo non aveva né vettori né seni. Otteneva gli stessi numeri dal
 				teorema di Menelao sugli archi di cerchio massimo e da una tavola delle
-				corde (<em>Almagesto</em> I 13–14), e pubblicava i risultati come tavole
+				corde (<em>Almagesto</em> I 13–14) e pubblicava i risultati come tavole
 				(I 15–16), che verifichiamo nella sezione 4.
 			</p>
 			<aside>
@@ -636,7 +636,7 @@
 
 		<p>
 			In un polo di un sistema la longitudine del sistema non è definita,
-			perché P non ha ascensione retta, Z non ha azimut, e
+			perché P non ha ascensione retta, Z non ha azimut e
 			$\operatorname{atan2}(0, 0)$ non ha valore. Vicino a un polo, un piccolo
 			cambiamento nella posizione della stella produce un grande cambiamento
 			della sua longitudine in quel sistema. Il versore non ha questa
@@ -723,7 +723,7 @@
 			<div class="row">
 				<p>
 					Tolomeo leggeva la distanza dallo zenit del Sole di mezzogiorno su un
-					anello di bronzo posto nel meridiano, e su una lastra di pietra o di legno
+					anello di bronzo posto nel meridiano e su una lastra di pietra o di legno
 					con un quadrante disegnato sopra, gli strumenti della pagina 1.1. Letture
 					fatte vicino ai solstizi nel corso di vari anni davano, a ciascun
 					solstizio, la stessa distanza (<em>Almagesto</em> I 12).
@@ -736,7 +736,7 @@
 			<div class="row">
 				<p>
 					Trovò l&#8217;arco fra i solstizi «sempre maggiore di 47⅔° e minore di
-					47¾°», e adottò $\varepsilon = 23^\circ 51' 20''$. Dice che questo
+					47¾°» e adottò $\varepsilon = 23^\circ 51' 20''$. Dice che questo
 					concorda con Eratostene e Ipparco, ma non è chiaro se il valore fosse il
 					loro, o suo e solo vicino ai 24° che essi usavano (nota di Toomer a I 12).
 					L&#8217;obliquità reale del suo tempo era al di sotto perfino del suo
@@ -753,7 +753,7 @@
 					dell&#8217;equatore: l&#8217;equinozio è il giorno in cui la faccia
 					interna dell&#8217;anello, prima illuminata da un lato, comincia a essere
 					illuminata dall&#8217;altro (<em>Almagesto</em> III 1). Ipparco osservò i
-					suoi equinozi a Rodi, e ne cita altri osservati su un anello simile ad
+					suoi equinozi a Rodi e ne cita altri osservati su un anello simile ad
 					Alessandria.
 				</p>
 				<aside>
@@ -779,8 +779,8 @@
 			<p>
 				L&#8217;unico effetto che questi sistemi trascurano è la
 				<strong>nutazione</strong>, una piccola oscillazione dell&#8217;asse
-				terrestre causata soprattutto dalla Luna. Il suo periodo principale è
-				di 18,6 anni, e cambia l&#8217;obliquità di qualche secondo d&#8217;arco:
+				terrestre causata soprattutto dalla Luna. Ha un periodo principale di
+				18,6 anni e cambia l&#8217;obliquità di qualche secondo d&#8217;arco:
 				$\varepsilon_\text{vera} = \varepsilon_\text{media} +
 				\Delta\varepsilon$.
 			</p>
@@ -917,7 +917,7 @@
 		<div class="exercise" data-kind="derive">
 			<p>
 				Mostra che la trasformazione dal sistema equatoriale a quello eclittico
-				è $R_x(-\varepsilon)$, e scrivi $\lambda$ e $\beta$ in funzione di
+				è $R_x(-\varepsilon)$ e scrivi $\lambda$ e $\beta$ in funzione di
 				$\alpha$ e $\delta$. Poi trova $\lambda$ e $\beta$ di Aldebaran da
 				$\alpha = 69{,}3539^\circ$, $\delta = 16{,}5594^\circ$ (2026,0), con
 				$\varepsilon = 23{,}4359^\circ$. Verifica nella Figura 2.

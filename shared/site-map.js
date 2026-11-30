@@ -47,7 +47,7 @@ const SITE_MAP = (function () {
 			title: tr('The Moon', 'La Luna'),
 			blurb: tr(
 				'Four kinds of month, two anomalies, and the eclipses that test them.',
-				'Quattro tipi di mese, due anomalie, e le eclissi che le mettono alla prova.'
+				'Quattro tipi di mese, due anomalie e le eclissi che le mettono alla prova.'
 			)
 		},
 		{
@@ -56,7 +56,7 @@ const SITE_MAP = (function () {
 			title: tr('The planets', 'I pianeti'),
 			blurb: tr(
 				'Loops, the equant, a new center, what the observations can decide, and the ellipse that removes the last error.',
-				"I cappi, l'equante, un nuovo centro, ciò che le osservazioni possono decidere, e l'ellisse che elimina l'ultimo errore."
+				"I cappi, l'equante, un nuovo centro, ciò che le osservazioni possono decidere e l'ellisse che elimina l'ultimo errore."
 			)
 		},
 		{
@@ -90,7 +90,7 @@ const SITE_MAP = (function () {
 			act: 1,
 			ready: true,
 			title: tr('The turning sky', 'La rotazione del cielo'),
-			question: tr('What moves, and around what?', 'Che cosa si muove, e attorno a che cosa?'),
+			question: tr('What moves, and around what?', 'Che cosa si muove e attorno a che cosa?'),
 			path: 'act1-stage/01-turning-sky/index.html',
 			italian: true
 		},
@@ -152,7 +152,7 @@ const SITE_MAP = (function () {
 			title: tr('The first anomaly', 'La prima anomalia'),
 			question: tr(
 				"Why does the Moon's speed vary, and with what period?",
-				'Perché la velocità della Luna varia, e con quale periodo?'
+				'Perché la velocità della Luna varia e con quale periodo?'
 			),
 			path: 'act3-moon/01-first-anomaly/index.html',
 			italian: true
@@ -422,7 +422,7 @@ const SITE_MAP = (function () {
 			title: tr('instruments', 'strumenti'),
 			sentence: tr(
 				'armillary spheres, quadrants and how the old numbers were measured',
-				'sfere armillari, quadranti, e come furono misurati i numeri antichi'
+				'sfere armillari, quadranti e come furono misurati i numeri antichi'
 			),
 			path: null,
 			ready: false

@@ -350,7 +350,7 @@ const SITE_MAP = (function () {
 			title: tr('measuring stellar parallax', 'la misura della parallasse stellare'),
 			sentence: tr(
 				"how the stars' annual shift was first measured, in the late 1830s, and the distances it gives",
-				"come lo spostamento annuo delle stelle fu misurato per la prima volta, alla fine degli anni Trenta dell'Ottocento, e le distanze che ne risultano"
+				"come lo spostamento annuo delle stelle fu misurato per la prima volta, alla fine degli anni Trenta dell'Ottocento, e le distanze che se ne ricavano"
 			),
 			path: null,
 			ready: false

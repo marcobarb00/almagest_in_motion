@@ -60,14 +60,14 @@ page in English first, then its Italian translation in the same commit.
   "precede / segue", not "corre avanti", for a body ahead of its mean
   place; "osserva", not "nota", in captions; "passa il puntatore sul grafico",
   not "punta il grafico"; "osservazione", not "avvistamento"; never
-  "disuguale" or "disuniforme" for "unequal" or "uneven" (Marco,
-  2026-11-24 and 2026-12-01), nor "variabilità" for the unevenness of a
-  motion ("irregolarità"): "di durata
-  diversa", "diversi fra loro", "non uniforme", "irregolare" as the
-  sentence needs (page 2.1 is "L'anno irregolare"). The technical
-  term is "ineguaglianza" (la seconda ineguaglianza della Luna, la grande
-  ineguaglianza di Giove e Saturno); "disuguaglianza" is only the
-  mathematical one, with < or > (Marco, 2026-12-01).
+  "disuguale" or "disuniforme" for "unequal" or "uneven", nor
+  "variabilità" for the unevenness of a motion (Marco, 2026-11-24 and
+  2026-12-01): "di durata diversa", "diversi fra loro", "non uniforme",
+  "irregolare", "irregolarità" as the sentence needs (page 2.1 is "L'anno
+  irregolare"). The technical terms are Ptolemy's "anomalia" for the Moon
+  (la prima e la seconda anomalia) and "la grande ineguaglianza" of
+  Jupiter and Saturn; "disuguaglianza" is only the mathematical one, with
+  < or > (Marco, 2026-12-01).
 - The voice is the one of WRITING.md: "noi" for the work done together,
   "tu" for what the reader does with the page.
 - Every longitude and latitude names its kind, as in English:
@@ -130,7 +130,7 @@ page in English first, then its Italian translation in the same commit.
 | crank (Ptolemy's lunar model) | manovella |
 | prosneusis | prosneusi |
 | evection, variation, annual equation | evezione, variazione, equazione annua |
-| inequality (second inequality, great inequality) | ineguaglianza (seconda ineguaglianza, grande ineguaglianza) |
+| inequality: the Moon's second, the great one of Jupiter and Saturn | seconda anomalia, grande ineguaglianza |
 | unevenness (of a motion) | irregolarità |
 | synodic / anomalistic / draconic month | mese sinodico / anomalistico / draconitico |
 | synodic period | periodo sinodico |

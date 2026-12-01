@@ -60,7 +60,9 @@ page in English first, then its Italian translation in the same commit.
   "precede / segue", not "corre avanti", for a body ahead of its mean
   place; "osserva", not "nota", in captions; "passa il puntatore sul grafico",
   not "punta il grafico"; "osservazione", not "avvistamento"; never
-  "disuguale" for "unequal" or "uneven" (Marco, 2026-11-24): "di durata
+  "disuguale" or "disuniforme" for "unequal" or "uneven" (Marco,
+  2026-11-24 and 2026-12-01), nor "variabilità" for the unevenness of a
+  motion ("irregolarità"): "di durata
   diversa", "diversi fra loro", "non uniforme", "irregolare" as the
   sentence needs (page 2.1 is "L'anno irregolare"). "Disuguaglianza"
   stays, as the technical term (la seconda disuguaglianza della Luna).

@@ -204,7 +204,7 @@ const SITE_MAP = (function () {
 			act: 4,
 			ready: true,
 			title: tr('Same geometry, new center', 'Stessa geometria, nuovo centro'),
-			question: tr('What changes when the Sun is fixed?', 'Che cosa cambia quando si fissa il Sole?'),
+			question: tr('What changes when the Sun is fixed?', 'Che cosa cambia tenendo fermo il Sole?'),
 			path: 'act4-planets/03-new-center/index.html',
 			italian: true
 		},

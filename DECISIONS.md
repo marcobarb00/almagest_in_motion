@@ -642,6 +642,11 @@ section.
 - **The simulator's button sits beside the hub's filled link**, above the
   plate of tonight's sky, as tall and outlined in `--accent`; it is the
   only way to the simulator (Marco, 2026-11-20). → STYLE.md §4.9, index.html
+- **The hub links to Instrumentarium after the chapters**, in a section
+  of its own above the sources: a sentence and a button outlined like the
+  simulator's (Marco, 2026-12-03). The row under the opening leads into
+  this course only, so the outside site does not compete there with the
+  first page and the simulator. → STYLE.md §4.9, index.html, theme.css §14
 - **The hub's filled link leads to the first ready page**: the intro
   (0.1) once it is published, page 1.1 until then. Marco asked for the
   intro on 2026-11-20; it was published on 2026-11-22, and index.html

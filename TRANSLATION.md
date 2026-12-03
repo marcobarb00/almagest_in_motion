@@ -112,6 +112,13 @@ page in English first, then its Italian translation in the same commit.
   "Tavola" for a historical table of astronomy (le tavole di Tolomeo, le
   *Tavole rudolfine*) and for a plate of an atlas (le tavole blu);
   "tabella" for a table of data (the tables of this site, NASA's).
+- **"Guadagna un giro rispetto al Sole medio"**, not "sul Sole medio"; in
+  English "gains … relative to", not "gains … on" (Marco, 2026-12-03).
+- **"Andare" + participle means "must be"**: "tre numeri vanno
+  determinati" is right, but negated it forbids, so "non va mai
+  misurata" says "must never be measured". For "is never" or "need
+  not", write "non viene mai misurata", "non è necessario"
+  (Marco, 2026-12-03).
 - The voice is the one of WRITING.md: "noi" for the work done together,
   "tu" for what the reader does with the page.
 - Every longitude and latitude names its kind, as in English:

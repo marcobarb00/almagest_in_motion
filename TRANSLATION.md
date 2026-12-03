@@ -75,6 +75,12 @@ page in English first, then its Italian translation in the same commit.
   "in quel punto" for a point of a curve or a value of a variable, "in
   quegli istanti", "allora", "ai quarti" for a time or a phase, "in quella
   pagina", "in quell'opera" for a page or a book.
+- **"Qui" only for the text itself**: "qui sotto", "qui sopra", "anche
+  qui" for this page, "da qui in poi" (Marco, 2026-12-03). Never as a
+  calque of the English "here" for a case, a value, a figure or a
+  notation: "anche in questo caso", "pari a 12°", "come in questa foto",
+  "in questa figura", "Nella formula, $d$ è…", "che qui indichiamo con
+  K" (not "(qui K)"). "Là" is not used.
 - The voice is the one of WRITING.md: "noi" for the work done together,
   "tu" for what the reader does with the page.
 - Every longitude and latitude names its kind, as in English:

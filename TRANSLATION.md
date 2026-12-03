@@ -119,6 +119,12 @@ page in English first, then its Italian translation in the same commit.
   misurata" says "must never be measured". For "is never" or "need
   not", write "non viene mai misurata", "non è necessario"
   (Marco, 2026-12-03).
+- **"Rispetto a" for a relation** (la posizione rispetto al Sole,
+  derivare rispetto al tempo, simmetrici rispetto al mezzogiorno, indietro
+  rispetto alle stelle), never for the English "against" of a comparison:
+  a heading "L'eccentrico a confronto con il Sole reale", not "rispetto
+  al Sole reale"; "lo confrontiamo con il cielo", not "lo verifichiamo
+  rispetto al cielo" (Marco, 2026-12-03).
 - The voice is the one of WRITING.md: "noi" for the work done together,
   "tu" for what the reader does with the page.
 - Every longitude and latitude names its kind, as in English:

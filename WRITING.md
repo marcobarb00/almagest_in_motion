@@ -113,6 +113,13 @@ give it where it's needed.
   "equation" and "the greatest equation" are Ptolemy's and Neugebauer's
   words, kept only where the text reports their own values ("Ptolemy
   takes 7⅔° as the greatest equation at the quarters") or quotes them.
+- **A page shows; we find.** A page or a section may show, give,
+  explain, list or take up something, as a book does ("Page 1.2 shows how
+  to choose them", "page 3.1 ended with an epicycle…"). The work itself is
+  ours: "on page 2.1 we saw", "the value we found on page 1.3", "as we
+  fitted the eccentric on page 2.1", not "page 2.1 noted", "page 1.3
+  found", "page 2.1 fitted" (Marco, 2026-12-03). Use the "we" form where
+  it reads better, not everywhere.
 - **Cross-references sparingly.** "(page 1.2)" after every term makes the
   text read like an index. Refer back when the reader genuinely needs to
   look something up, and then say what they'll find: "the conversion

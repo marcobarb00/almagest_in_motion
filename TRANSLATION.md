@@ -106,6 +106,12 @@ page in English first, then its Italian translation in the same commit.
   vale +1°26′"; "la massima equazione" only for Ptolemy's and
   Hipparchus' own values (Marco, 2026-12-03). "Dunque" for a conclusion
   drawn from the sentence before is correct and stays.
+- **"Nella pagina 2.1 abbiamo visto"**, not "La pagina 2.1 ha notato",
+  as in English (WRITING.md §5): a page "mostra", "dà", "si è chiusa
+  con"; we "troviamo", "adattiamo", "misuriamo" (Marco, 2026-12-03).
+  "Tavola" for a historical table of astronomy (le tavole di Tolomeo, le
+  *Tavole rudolfine*) and for a plate of an atlas (le tavole blu);
+  "tabella" for a table of data (the tables of this site, NASA's).
 - The voice is the one of WRITING.md: "noi" for the work done together,
   "tu" for what the reader does with the page.
 - Every longitude and latitude names its kind, as in English:

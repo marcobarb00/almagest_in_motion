@@ -81,6 +81,13 @@ page in English first, then its Italian translation in the same commit.
   notation: "anche in questo caso", "pari a 12°", "come in questa foto",
   "in questa figura", "Nella formula, $d$ è…", "che qui indichiamo con
   K" (not "(qui K)"). "Là" is not used.
+- **"Ora" as an adverb only for a step of the reasoning**: "Ora che
+  conosciamo…", "Possiamo ora controllare…" (Marco, 2026-12-03). Never
+  as a calque of the English "now" for a new setting set against the
+  previous one: "questa volta in gradi", "questa volta con l'anomalia",
+  "è invece il deferente", "diventa la distanza", "In questo modello $M$
+  è…", or no word at all where "mentre" or the context already marks
+  the contrast.
 - The voice is the one of WRITING.md: "noi" for the work done together,
   "tu" for what the reader does with the page.
 - Every longitude and latitude names its kind, as in English:

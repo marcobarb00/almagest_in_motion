@@ -88,6 +88,13 @@ page in English first, then its Italian translation in the same commit.
   "è invece il deferente", "diventa la distanza", "In questo modello $M$
   è…", or no word at all where "mentre" or the context already marks
   the contrast.
+- **"Allora" for a time, or for the consequence of a stated hypothesis**
+  (Marco, 2026-12-03): "a quel tempo", "da allora", "ed è allora che";
+  "Sia $H$…. Allora…", "Supponiamo…. Allora…". Never as a calque of the
+  English "then" placed after the verb ("è allora", "resta allora"):
+  "quindi", "così", "in questo caso", "con questa scelta", "in quel
+  momento", or "Si ottiene" before a result. "Adesso" is only the
+  simulator's button.
 - The voice is the one of WRITING.md: "noi" for the work done together,
   "tu" for what the reader does with the page.
 - Every longitude and latitude names its kind, as in English:

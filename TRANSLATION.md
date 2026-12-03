@@ -100,6 +100,12 @@ page in English first, then its Italian translation in the same commit.
   2026-12-03). Never for the English "then" that means "with this" or
   "in turn": "Con questi valori prevede…", "la stessa legge vale anche
   per…", or no word.
+- **"Equazione" with its full name**, as in English (WRITING.md
+  §5): "l'equazione del centro", "l'equazione dell'anomalia", "il valore
+  massimo dell'equazione del centro", "la sua equazione dell'anomalia
+  vale +1°26′"; "la massima equazione" only for Ptolemy's and
+  Hipparchus' own values (Marco, 2026-12-03). "Dunque" for a conclusion
+  drawn from the sentence before is correct and stays.
 - The voice is the one of WRITING.md: "noi" for the work done together,
   "tu" for what the reader does with the page.
 - Every longitude and latitude names its kind, as in English:

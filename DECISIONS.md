@@ -432,6 +432,15 @@ section.
   frame of page 1.2 has "the frame's longitude". A slider label such as
   "geographic latitude φ" wraps onto two lines, in a label column widened
   to 82 px on a phone so that "geographic" fits. → CLAUDE.md "Writing"
+- **"Equation" always with its full name, except in Ptolemy's own
+  values.** "The greatest equation" and the bare "equation" for $q$ are
+  the jargon of the *Almagest* and of Neugebauer; the modern reader
+  knows the full names (equation of center, of anomaly). So our own
+  computations say "the greatest value of the equation of center", "its
+  equation of anomaly", or $q_\text{max}$, and "the greatest equation"
+  stays only where the text reports what Ptolemy or Hipparchus found
+  (Marco, 2026-12-03, pages 2.1, 3.1 and 3.2, both languages). →
+  WRITING.md §5, TRANSLATION.md
 - **The voice of a good teacher writing a careful textbook.** "We" for the
   work done together, "you" for what the reader does with the page; why
   before what; no announced plans, verdict sentences or slogans. Adopted

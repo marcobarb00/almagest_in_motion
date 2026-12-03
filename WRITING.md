@@ -106,6 +106,13 @@ give it where it's needed.
 |---|---|
 | "Copernicus lists the other customs: the day began at sunrise for the Babylonians, at sunset for the Athenians, at midnight for the Romans and at noon for the Egyptians (*De Revolutionibus* III 26)." | "Noon was not an obvious choice. Every people started its day somewhere else: the Babylonians at sunrise, the Athenians at sunset, the Romans at midnight, as Copernicus recalls (*De Revolutionibus* III 26). Astronomers chose noon for Ptolemy's reason, and the Julian Date still does." (Or cut it.) |
 
+- **"Equation" always with its full name** in our own text: the
+  equation of center, of anomaly, of the epicycle, the zodiacal equation,
+  or $q$ and $q_\text{max}$ once they are defined; "the greatest value
+  of the equation of center", not "the greatest equation". The bare
+  "equation" and "the greatest equation" are Ptolemy's and Neugebauer's
+  words, kept only where the text reports their own values ("Ptolemy
+  takes 7⅔° as the greatest equation at the quarters") or quotes them.
 - **Cross-references sparingly.** "(page 1.2)" after every term makes the
   text read like an index. Refer back when the reader genuinely needs to
   look something up, and then say what they'll find: "the conversion

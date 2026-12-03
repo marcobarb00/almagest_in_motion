@@ -95,6 +95,11 @@ page in English first, then its Italian translation in the same commit.
   "quindi", "così", "in questo caso", "con questa scelta", "in quel
   momento", or "Si ottiene" before a result. "Adesso" is only the
   simulator's button.
+- **"Poi" only for the next step in time or in a sequence** ("Poi scegli
+  Venere", "prima K, poi il pianeta", "da allora in poi") (Marco,
+  2026-12-03). Never for the English "then" that means "with this" or
+  "in turn": "Con questi valori prevede…", "la stessa legge vale anche
+  per…", or no word.
 - The voice is the one of WRITING.md: "noi" for the work done together,
   "tu" for what the reader does with the page.
 - Every longitude and latitude names its kind, as in English:

@@ -68,6 +68,13 @@ page in English first, then its Italian translation in the same commit.
   (la prima e la seconda anomalia) and "la grande ineguaglianza" of
   Jupiter and Saturn; "disuguaglianza" is only the mathematical one, with
   < or > (Marco, 2026-12-01).
+- **"Lì" only for a place**, never as a calque of the English "there"
+  (Marco, 2026-12-03). It stays for a point in space one can look from
+  or put something at ("visto da lì", "posto lì", "da lì al perigeo").
+  Otherwise name the thing: "in questo sistema" for a frame of reference,
+  "in quel punto" for a point of a curve or a value of a variable, "in
+  quegli istanti", "allora", "ai quarti" for a time or a phase, "in quella
+  pagina", "in quell'opera" for a page or a book.
 - The voice is the one of WRITING.md: "noi" for the work done together,
   "tu" for what the reader does with the page.
 - Every longitude and latitude names its kind, as in English:

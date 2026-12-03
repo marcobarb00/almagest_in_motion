@@ -648,7 +648,7 @@ class ErrorCurve {
 		const reference = this.reference(jd);
 		const parts = [...this.ghosts, ...this.models].map(entry => {
 			const delta = norm180(entry.fn(jd) - reference);
-			// the decimal comma on the value only: a name may hold a page
+			// localNumbers on the value only: a name may hold a page
 			// number ("page 4.1's epicycle")
 			const value = localNumbers(this.inDegrees ? signed(delta, 2) + '°' : arcmin(delta));
 

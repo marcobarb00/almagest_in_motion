@@ -20,23 +20,24 @@ page in English first, then its Italian translation in the same commit.
   (common.js §9). The site map (`shared/site-map.js`) does the same for
   the titles, questions, topics and origins; a page with `italian: true`
   there is linked to its `index.it.html` from the Italian pages.
-- Numbers are computed identically in both languages. The decimal comma
-  is added where they reach the screen: read-outs (`renderTex`), slider
-  values, text on a canvas (`canvasText`). A canvas label that is not a
-  number but contains one (a page number, "4.2") is drawn with
-  `ctx.fillText` or marked `words: true` as a tick.
-- The `$...$` and `$$...$$` of the HTML are typeset as written, so an
-  Italian page writes its decimal commas there by hand (`0{,}5`).
+- Numbers are computed and written identically in both languages, with
+  the decimal point (Conventions). `localNumbers` and `localTexNumbers`
+  (common.js §9) are the one place where a language could format them
+  differently, and today return the text as it is.
 - A canvas or a column sized for English words may need more room for
   the Italian ones: `tr(100, 136)` (the row names of the error ladder).
 - HTML comments and code comments stay in English.
 
 ## Conventions
 
-- **Decimal comma** everywhere in Italian: 0,5°; 365,2422 giorni; in
-  KaTeX `0{,}5` (without braces KaTeX adds a space after the comma). The
-  raised dot between thousands stays as in English (126·007 giorni).
-- Page and section numbers keep the point: pagina 2.1, §4.2, Figura 3.
+- **Decimal point** in Italian too, so that the two languages read the
+  same: 0.5°; 365.2422 giorni; in KaTeX `0.5`. The raised dot between
+  thousands is also as in English (126·007 giorni).
+- **Quotation marks** are the straight double quotes "…", as in English,
+  never « » or “ ”; a quotation inside a quotation takes '…'.
+- **Apostrophe**: the straight ', never ’ or `&#8217;`: l'equante,
+  dell'eclittica, un'eclissi. Inside `$...$` a ' is a prime (arcminute),
+  as in English.
 - **Dates**: 21 marzo 2026, il 1º giugno; months in lower case; in the
   read-outs the short months gen, feb, mar, apr, mag, giu, lug, ago, set,
   ott, nov, dic. Eras: 585 a.C., 150 d.C.; "circa" is ca.

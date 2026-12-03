@@ -93,6 +93,9 @@ give it where it's needed.
   separator: $B = 13997.5 / 34$. The same holds for labels, buttons and
   read-outs ("2000 years"); the scripts in `tools/numbers/` may print
   what they like.
+- **The decimal point, in both languages**: 0.5°, also on the Italian
+  pages (TRANSLATION.md). Quotation marks are the straight "…" and the
+  apostrophe the straight ', in both languages.
 
 ## 5. Sources and history
 

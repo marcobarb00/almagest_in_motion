@@ -668,7 +668,7 @@ const OPPOSITION_NEAR = 2333;
    and for Mars, where O, C and Q are a few pixels apart, beyond O and the
    labels of O, C and Q, so that the arc and M stay clear of them. */
 const EQUANT_VIEWS = {
-	[tr('e = 0.2', 'e = 0,2')]: { e: 0.2, arc: 0.16 },
+	[tr('e = 0.2', 'e = 0.2')]: { e: 0.2, arc: 0.16 },
 	[bodyName('Mars')]: { e: EQUANT.e, arc: 0.4 }
 };
 
@@ -676,7 +676,7 @@ const planetFigure = {
 	state: null,
 	labels: new LabelPlacer(), // keeps the labels of one drawing inside the canvas
 
-	view: tr('e = 0.2', 'e = 0,2'),
+	view: tr('e = 0.2', 'e = 0.2'),
 	params: null,
 
 	init() {

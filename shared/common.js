@@ -14,7 +14,7 @@
 	 6. Drawing helpers       (four-pointed stars, canvas fonts)
 	 7. DOM and KaTeX helpers
 	 8. UI wiring helpers     (sliders, presets, choice buttons, play button)
-	 9. Language              (English or Italian, decimal commas)
+	 9. Language              (English or Italian)
    ========================================================================== */
 
 /* ==========================================================================
@@ -1609,10 +1609,11 @@ function showPlayState(button, playing, label) {
    language is English. TRANSLATION.md has the conventions and the glossary.
 
    The prose of an Italian page is written in its HTML. The scripts choose
-   their words with tr(english, italian), and their numbers get a decimal
-   comma where they reach the screen: the read-outs (renderTex), the slider
-   values (formatSliderValue) and the text drawn on a canvas (canvasText).
-   The numbers themselves are computed in the same way in both languages.
+   their words with tr(english, italian). Both languages write numbers in
+   the same way, with the decimal point (DECISIONS.md, Writing), so the
+   read-outs (renderTex), the slider values (formatSliderValue) and the
+   text drawn on a canvas (canvasText) pass their numbers through
+   localNumbers only to keep one place where that choice is made.
    ========================================================================== */
 
 /** The page's language: 'it' or 'en'. */
@@ -1626,20 +1627,16 @@ function tr(english, italian) {
 	return ITALIAN ? italian : english;
 }
 
-/* A digit, a point and a digit: the decimal point of a number. */
-const DECIMAL_POINT = /(\d)\.(\d)/g;
-
-/* Plain text with the decimal comma of the page's language: "0.5°" ->
-   "0,5°" in Italian. The raised dot between thousands (126·007) is the
-   same in both languages (WRITING.md §4). */
+/* Plain text with the numbers of the page's language. Both languages use
+   the decimal point, "0.5°", and the raised dot between thousands,
+   126·007 (WRITING.md §4), so the text is returned as it is. */
 function localNumbers(text) {
-	return ITALIAN ? String(text).replace(DECIMAL_POINT, '$1,$2') : text;
+	return text;
 }
 
-/* The same for TeX: the comma goes in braces, "0{,}5", or KaTeX would set
-   it as punctuation, with a space after it. */
+/* The same for TeX. */
 function localTexNumbers(tex) {
-	return ITALIAN ? tex.replace(DECIMAL_POINT, '$1{,}$2') : tex;
+	return tex;
 }
 
 /* Text for a canvas (labels, tick labels, axis titles): fillText through

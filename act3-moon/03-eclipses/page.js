@@ -1503,7 +1503,7 @@ const latitudeErrorFigure = {
 		curve.addMarks({
 			label: tr(
 				'the mean inclination, 5.145°, at the same new and full Moons (dots: spans of a year or less)',
-				"l'inclinazione media, 5,145°, alle stesse Lune nuove e piene (punti: intervalli di un anno o meno)"
+				"l'inclinazione media, 5.145°, alle stesse Lune nuove e piene (punti: intervalli di un anno o meno)"
 			),
 			color: COL.epicycle,
 			fn: meanInclination,

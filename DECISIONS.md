@@ -412,9 +412,9 @@ section.
 - **The site in Italian too: a twin page `index.it.html` beside each
   page, switched by a flag at the top right.** Asked by Marco on
   2026-11-21. The twins share the page's script, styles and images;
-  the scripts pick their words with `tr()`, and the decimal comma is
-  added where numbers reach the screen, so the computations are the
-  same in both languages. The intro (Act 0) is not translated while
+  the scripts pick their words with `tr()`, and the numbers are
+  computed and written in the same way in both languages (see
+  "Decimal point and straight quotes" under Writing). The intro (Act 0) is not translated while
   Marco is writing it. Technical terms follow the Italian textbooks
   (ascensione retta, not "destra"; tempo siderale but anno sidereo),
   collected in TRANSLATION.md with the other conventions. The flags
@@ -423,6 +423,15 @@ section.
 
 ## Writing
 
+- **Decimal point and straight quotes in both languages.** Asked by
+  Marco on 2026-12-03, so that the English and Italian pages read the
+  same. The Italian pages had the decimal comma (0,5°, `0{,}5` in
+  KaTeX), the guillemets « » and the typographic apostrophe ’; they now
+  write 0.5°, "…" and ', as the English pages do. The raised dot between
+  thousands (126·007) was already shared. The functions that added the
+  comma at render time (`localNumbers`, `localTexNumbers`, common.js §9)
+  stay as the one place where this choice is made. → TRANSLATION.md
+  "Conventions", WRITING.md §4
 - **Every longitude and latitude names its kind** (ecliptic, geographic,
   heliocentric), even where the context seems to make it clear. Marco
   asked for it on 2026-11-03, on page 3.3, where "the Sun's longitude"

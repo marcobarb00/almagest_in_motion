@@ -549,7 +549,7 @@ const PARAMETER_ROWS = [
 		],
 		fitted: tr(
 			'the shift of γ over 1926.0–2026.0; the seasons of 1826–2025',
-			'lo spostamento di γ nel 1926,0–2026,0; le stagioni del 1826–2025'
+			'lo spostamento di γ nel 1926.0–2026.0; le stagioni del 1826–2025'
 		)
 	},
 	{

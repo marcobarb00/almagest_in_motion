@@ -619,12 +619,12 @@ const orbitFigure = {
 
 /* ==========================================================================
    4. FIGURE 4: THE TWO SHADOWS, AND THE PARALLAX TRIANGLE
-   Two static drawings, not to scale, side by side (stacked on a phone).
-   (a) The Earth's shadow at the Moon's distance: the Sun, the Earth O and
+   Two static drawings, not to scale, one above the other.
+   (a) The Earth's shadow at the Moon's circle: the Sun, the Earth O and
    the ray that grazes both on the same side and closes the umbra. On the
-   Moon's distance the Earth's radius, seen from O under the angle pi, is
+   Moon's circle the Earth's radius, seen from O under the angle pi, is
    cut by the ray into the umbra's radius u and the part s_sun - pi_sun,
-   the angle of the ray to the axis (marked at the tip of the cone too).
+   which is also the angle of the ray to the axis.
    (b) The Moon's shadow on the Earth, from the side: the Moon beta north
    of the Sun as seen from O, and its shadow, whose axis meets the plane
    through O across the line of sight gamma Earth radii north of O.
@@ -632,8 +632,8 @@ const orbitFigure = {
 
 /* Each drawing is at most this wide, and this tall for its width (px):
    tall enough on a phone for the labels between its lines. */
-const SHADOW_PANEL_MAX = 460;
-const shadowPanelHeight = width => clamp(0.62 * width, 240, 290);
+const SHADOW_PANEL_MAX = 680;
+const shadowPanelHeight = width => clamp(0.5 * width, 240, 340);
 
 /* The width of a symbol with a subscript, as subscriptLabel draws it. */
 function subscriptWidth(ctx, base, sub) {
@@ -719,7 +719,7 @@ const shadowFigure = {
 
 		ctx.clearRect(0, 0, w, h);
 
-		// the axis, and the Moon's distance
+		// the axis, and the Moon's circle
 		segment(ctx, { x: 0, y: axisY }, { x: w, y: axisY }, { color: COL.muted, width: 1, dash: [2, 4] });
 		segment(
 			ctx,
@@ -749,12 +749,9 @@ const shadowFigure = {
 		segment(ctx, O, E, { color: COL.earth, width: 1.2 });
 		segment(ctx, O, U, { color: COL.ink, width: 1.2 });
 
-		// on the Moon's distance: u, then the part the cone has narrowed by
+		// on the Moon's circle: u, then the part the cone has narrowed by
 		segment(ctx, A, U, { color: COL.ink, width: 4 });
 		segment(ctx, U, E, { color: COL.sun, width: 4 });
-
-		// the angle of the ray to the axis, at the tip of the cone
-		screenArc(ctx, tip, 0.5 * (tip.x - moonX), 180, 180 + half, { color: COL.sun, width: 1.5 });
 
 		drawDot(ctx, O.x, O.y, 3.5, COL.earth);
 		drawDot(ctx, U.x, U.y, 3.5, COL.ink);
@@ -764,7 +761,7 @@ const shadowFigure = {
 	},
 
 	/* The labels of a static drawing: they never move. The angles are
-	   named on the Moon's distance, where their lines are farthest apart:
+	   named on the Moon's circle, where their lines are farthest apart:
 	   u and s_sun - pi_sun beside their parts, pi beside a bracket that
 	   spans both. */
 	drawLabels(at) {
@@ -776,7 +773,7 @@ const shadowFigure = {
 		putLabel(ctx, 'O', { x: O.x - 13, y: O.y - 12 }, COL.earth);
 		putLabel(ctx, tr('Earth', 'Terra'), { x: O.x, y: axisY + 0.56 * radius }, COL.earth);
 		putLabel(ctx, tr('Sun', 'Sole'), { x: 8, y: axisY - rayHeight(40) - 15 }, COL.sun, 'left');
-		putLabel(ctx, tr("Moon's distance", 'distanza della Luna'), { x: moonX, y: this.height - 12 }, COL.muted);
+		putLabel(ctx, tr("Moon's circle", 'cerchio della Luna'), { x: moonX, y: this.height - 12 }, COL.muted);
 
 		putLabel(ctx, 'u', { x: beside, y: (axisY + U.y) / 2 }, COL.ink, 'left');
 		sunDifferenceLabel(ctx, { x: beside, y: (U.y + E.y) / 2 });
@@ -786,9 +783,6 @@ const shadowFigure = {
 		segment(ctx, { x: bracketX - 4, y: axisY }, { x: bracketX + 4, y: axisY }, { color: COL.earth, width: 1.5 });
 		segment(ctx, { x: bracketX - 4, y: E.y }, { x: bracketX + 4, y: E.y }, { color: COL.earth, width: 1.5 });
 		putLabel(ctx, 'π', { x: bracketX + 7, y: axisY - 0.62 * radius }, COL.earth, 'left');
-
-		// the same angle at the tip, named under the lower ray
-		sunDifferenceLabel(ctx, { x: beside, y: axisY + rayHeight(beside) + 14 });
 	}
 };
 

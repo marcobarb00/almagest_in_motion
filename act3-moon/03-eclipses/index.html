@@ -819,12 +819,13 @@
 		<h3>The motion in latitude</h3>
 
 		<p>
-			A rate is fixed best by two observations far apart, since the error of
-			each is divided by the time between them, once an approximate rate has
-			given the number of whole turns in between. Eclipses are such
-			observations: each gives, through its magnitude, the Moon's distance
-			from a node at a recorded moment. One year is far too short for this, so
-			we take $n_F$ from the reference Moon (Meeus 47), as we did for the mean motions on page 3.1.
+			A rate is fixed best by observations far apart, since the error of
+			each is divided by the time between them. As for the mean motions of
+			page 3.1, we therefore use a century of observations. We fit $n_F$,
+			together with $i$ and the argument of latitude at J2000.0, by least
+			squares to the reference Moon's ecliptic latitude at the 2473 new and
+			full Moons of 1926 to 2025. The fit gives $n_F = 13.229350^\circ$ a
+			day, within 0.02° a century, and a draconitic month of 27.21222 days.
 		</p>
 
 		<h3>The inclination and the node</h3>
@@ -840,11 +841,9 @@
 
 		<p>
 			We therefore fit $i$ and the argument of latitude at J2000.0 by least
-			squares to the reference Moon's ecliptic latitude at the last 25
-			documented new and full Moons, from 5 November 2025 to 26 October
-			2026. The motion in latitude $n_F$ comes from the same kind of fit over
-			the 2473 new and full Moons of 1926 to 2025, which fixes it to 0.02° a
-			century. The fit gives $i = 5.00^\circ$, and puts the ascending node at
+			squares, with $n_F$ held at that value, to the reference Moon's
+			ecliptic latitude at the last 25 documented new and full Moons, from 5
+			November 2025 to 26 October 2026. The fit gives $i = 5.00^\circ$, and puts the ascending node at
 			the ecliptic longitude 125.05° at J2000.0, where Meeus' mean node is at
 			125.04°.
 		</p>

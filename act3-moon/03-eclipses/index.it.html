@@ -826,13 +826,14 @@
 		<h3>Il moto in latitudine</h3>
 
 		<p>
-			Una velocità si determina meglio con due osservazioni distanti, perché
-			l'errore di ciascuna viene diviso per il tempo fra esse, una volta che
-			una velocità approssimata ha dato il numero di giri interi in mezzo. Le
-			eclissi sono osservazioni di questo tipo: ciascuna dà, attraverso la sua
-			magnitudine, la distanza della Luna da un nodo in un istante registrato.
-			Un anno è decisamente troppo corto per questo, quindi prendiamo $n_F$ dalla
-			Luna di riferimento (Meeus 47), come abbiamo fatto per i moti medi nella pagina 3.1.
+			Una velocità si determina meglio con osservazioni distanti, perché
+			l'errore di ciascuna viene diviso per il tempo fra esse. Come per i moti
+			medi della pagina 3.1, usiamo quindi un secolo di osservazioni.
+			Adattiamo $n_F$, insieme a $i$ e all'argomento della latitudine a
+			J2000.0, ai minimi quadrati alla latitudine eclittica della Luna di
+			riferimento nelle 2473 Lune nuove e piene dal 1926 al 2025.
+			L'adattamento dà $n_F = 13.229350^\circ$ al giorno, entro 0.02° per
+			secolo, e un mese draconitico di 27.21222 giorni.
 		</p>
 
 		<h3>L'inclinazione e il nodo</h3>
@@ -848,11 +849,9 @@
 
 		<p>
 			Adattiamo quindi $i$ e l'argomento della latitudine a J2000.0 ai
-			minimi quadrati alla latitudine eclittica della Luna di riferimento nelle
-			ultime 25 Lune nuove e piene documentate, dal 5 novembre 2025 al 26
-			ottobre 2026. Il moto in latitudine $n_F$ si ricava dallo stesso tipo di
-			adattamento sulle 2473 Lune nuove e piene dal 1926 al 2025, che lo determina
-			entro 0.02° per secolo. L'adattamento dà $i = 5.00^\circ$ e pone
+			minimi quadrati, con $n_F$ tenuto fisso a quel valore, alla latitudine
+			eclittica della Luna di riferimento nelle ultime 25 Lune nuove e piene
+			documentate, dal 5 novembre 2025 al 26 ottobre 2026. L'adattamento dà $i = 5.00^\circ$ e pone
 			il nodo ascendente alla longitudine eclittica 125.05° a J2000.0, dove il
 			nodo medio di Meeus è a 125.04°.
 		</p>

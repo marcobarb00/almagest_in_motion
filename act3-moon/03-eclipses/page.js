@@ -624,7 +624,7 @@ const orbitFigure = {
    the ray that grazes both on the same side and closes the umbra. On the
    Moon's circle the Earth's radius, seen from O under the angle pi, is
    cut by the ray into the umbra's radius u and the part s_sun - pi_sun,
-   which is also the angle of the ray to the axis.
+   which is also the angle of the ray to the axis, marked at the tip.
    (b) The Moon's shadow on the Earth, from the side: the Moon beta north
    of the Sun as seen from O, and its shadow, whose axis meets the plane
    through O across the line of sight gamma Earth radii north of O.
@@ -701,6 +701,7 @@ const shadowFigure = {
 			sun: { x: sunX, y: axisY, r: (tip.x - sunX) * sin(half) },
 			moonX,
 			rayHeight,
+			tipArc: 0.35 * (tip.x - moonX), // the radius of the arc at the tip
 			A: { x: moonX, y: axisY }, // on the axis, at the Moon's distance
 			U: { x: moonX, y: axisY - rayHeight(moonX) }, // the umbra's edge there
 			E: { x: moonX, y: axisY - radius } // the Earth's radius carried there
@@ -712,7 +713,7 @@ const shadowFigure = {
 		const w = this.width;
 		const h = this.height;
 		const at = this.layout();
-		const { axisY, radius, O, tip, half, sun, moonX, A, U, E } = at;
+		const { axisY, radius, O, tip, half, sun, moonX, A, U, E, tipArc } = at;
 		// where the ray touches a circle, above ('side' 1) or below (-1)
 		// the axis: its radius there is square to the ray
 		const touch = (center, r, side) => ({ x: center.x + r * sin(half), y: center.y - side * r * cos(half) });
@@ -753,6 +754,9 @@ const shadowFigure = {
 		segment(ctx, A, U, { color: COL.ink, width: 4 });
 		segment(ctx, U, E, { color: COL.sun, width: 4 });
 
+		// the angle of the ray to the axis, at the tip of the cone
+		screenArc(ctx, tip, tipArc, 180, 180 + half, { color: COL.sun, width: 1.5 });
+
 		drawDot(ctx, O.x, O.y, 3.5, COL.earth);
 		drawDot(ctx, U.x, U.y, 3.5, COL.ink);
 		drawDot(ctx, E.x, E.y, 3.5, COL.earth);
@@ -766,7 +770,7 @@ const shadowFigure = {
 	   spans both. */
 	drawLabels(at) {
 		const ctx = this.ctx;
-		const { axisY, radius, O, moonX, rayHeight, U, E } = at;
+		const { axisY, radius, O, tip, moonX, rayHeight, U, E, tipArc } = at;
 		const beside = moonX + 9;
 		const bracketX = beside + sunDifferenceWidth(ctx) + 8;
 
@@ -783,6 +787,12 @@ const shadowFigure = {
 		segment(ctx, { x: bracketX - 4, y: axisY }, { x: bracketX + 4, y: axisY }, { color: COL.earth, width: 1.5 });
 		segment(ctx, { x: bracketX - 4, y: E.y }, { x: bracketX + 4, y: E.y }, { color: COL.earth, width: 1.5 });
 		putLabel(ctx, 'π', { x: bracketX + 7, y: axisY - 0.62 * radius }, COL.earth, 'left');
+
+		// the same angle at the tip, named just under its arc, below the
+		// lower ray
+		const arcX = tip.x - tipArc;
+
+		sunDifferenceLabel(ctx, { x: arcX - sunDifferenceWidth(ctx) / 2, y: axisY + rayHeight(arcX) + 16 });
 	}
 };
 

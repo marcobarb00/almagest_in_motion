@@ -620,11 +620,14 @@ const orbitFigure = {
 /* ==========================================================================
    4. FIGURE 4: THE TWO SHADOWS, AND THE PARALLAX TRIANGLE
    Two static drawings, not to scale, one above the other.
-   (a) The Earth's shadow at the Moon's circle: the Sun, the Earth O and
-   the ray that grazes both on the same side and closes the umbra. On the
-   Moon's circle the Earth's radius, seen from O under the angle pi, is
-   cut by the ray into the umbra's radius u and the part s_sun - pi_sun,
-   which is also the angle of the ray to the axis, marked at the tip.
+   (a) The Earth's shadow on the Moon's circle: the Sun, center S, the
+   Earth O and the ray that grazes both on the same side and closes the
+   umbra. The four angles of the text are drawn where they are seen
+   from: s_sun at O, towards the Sun's edge; pi_sun at S, towards the
+   Earth's edge; pi and u at O, towards the Earth's radius carried to the
+   Moon's circle and the umbra's edge there. Their difference,
+   s_sun - pi_sun, is marked between them and again at the tip, as the
+   angle of the ray to the axis.
    (b) The Moon's shadow on the Earth, from the side: the Moon beta north
    of the Sun as seen from O, and its shadow, whose axis meets the plane
    through O across the line of sight gamma Earth radii north of O.
@@ -635,36 +638,84 @@ const orbitFigure = {
 const SHADOW_PANEL_MAX = 680;
 const shadowPanelHeight = width => clamp(0.5 * width, 240, 340);
 
-/* The width of a symbol with a subscript, as subscriptLabel draws it. */
-function subscriptWidth(ctx, base, sub) {
-	ctx.font = FONT_SYMBOL;
+/* The fonts of the labels of Figure 4: the shared ones (common.js), and
+   smaller ones for panel (a) at phone width, where the drawing is
+   narrow. None is under the 13 px of the site's smallest canvas text. */
+const SHADOW_FONTS = {
+	symbol: FONT_SYMBOL,
+	sub: 'italic 500 15px "Cormorant Garamond", Georgia, serif',
+	name: FONT_NAME,
+	gap: 20 // the minus sign and the space round it, in s_sun - pi_sun
+};
+const SHADOW_FONTS_SMALL = {
+	symbol: 'italic 500 17px "Cormorant Garamond", Georgia, serif',
+	sub: 'italic 500 13px "Cormorant Garamond", Georgia, serif',
+	name: '600 14px "Cormorant SC", Georgia, serif',
+	gap: 16
+};
+
+/* A label in one of these fonts: 'kind' is 'symbol' or 'name'. */
+function fontLabel(ctx, text, point, color, fonts, kind, align = 'center') {
+	ctx.fillStyle = textColor(color);
+	ctx.font = fonts[kind];
+	ctx.textAlign = align;
+	ctx.textBaseline = 'middle';
+	ctx.fillText(text, point.x, point.y);
+}
+
+/* The width of a symbol with a subscript in these fonts. */
+function subscriptWidth(ctx, base, sub, fonts = SHADOW_FONTS) {
+	ctx.font = fonts.symbol;
 
 	const baseWidth = ctx.measureText(base).width;
 
-	ctx.font = 'italic 500 15px "Cormorant Garamond", Georgia, serif';
+	ctx.font = fonts.sub;
 
 	return baseWidth + ctx.measureText(sub).width;
 }
 
-/* The width of "s_sun − pi_sun" as sunDifferenceLabel draws it. */
-const SUN_DIFFERENCE_GAP = 20; // the minus sign and the space round it
+/* A symbol with a subscript, centered at 'point', in these fonts (as
+   subscriptLabel of common.js draws it in the shared ones). */
+function fontSubscript(ctx, base, sub, point, color, fonts = SHADOW_FONTS) {
+	ctx.font = fonts.symbol;
+	const baseWidth = ctx.measureText(base).width;
+	const left = point.x - subscriptWidth(ctx, base, sub, fonts) / 2;
 
-function sunDifferenceWidth(ctx) {
-	return subscriptWidth(ctx, 's', '⊙') + SUN_DIFFERENCE_GAP + subscriptWidth(ctx, 'π', '⊙');
+	ctx.fillStyle = textColor(color);
+	ctx.textAlign = 'left';
+	ctx.textBaseline = 'middle';
+	ctx.font = fonts.symbol;
+	canvasText(ctx, base, left, point.y);
+	ctx.font = fonts.sub;
+	canvasText(ctx, sub, left + baseWidth, point.y + 5);
+}
+
+/* The width of "s_sun − pi_sun" as sunDifferenceLabel draws it. */
+function sunDifferenceWidth(ctx, fonts = SHADOW_FONTS) {
+	return subscriptWidth(ctx, 's', '⊙', fonts) + fonts.gap + subscriptWidth(ctx, 'π', '⊙', fonts);
 }
 
 /* "s_sun − pi_sun" from the canvas point 'left' to the right, in the
    Sun's text colour. */
-function sunDifferenceLabel(ctx, left) {
-	const first = subscriptWidth(ctx, 's', '⊙');
-	const second = subscriptWidth(ctx, 'π', '⊙');
+function sunDifferenceLabel(ctx, left, fonts = SHADOW_FONTS) {
+	const first = subscriptWidth(ctx, 's', '⊙', fonts);
+	const second = subscriptWidth(ctx, 'π', '⊙', fonts);
 
-	subscriptLabel(ctx, 's', '⊙', { x: left.x + first / 2, y: left.y }, COL.sun);
-	putLabel(ctx, '−', { x: left.x + first + SUN_DIFFERENCE_GAP / 2, y: left.y }, COL.sun);
-	subscriptLabel(ctx, 'π', '⊙', { x: left.x + first + SUN_DIFFERENCE_GAP + second / 2, y: left.y }, COL.sun);
+	fontSubscript(ctx, 's', '⊙', { x: left.x + first / 2, y: left.y }, COL.sun, fonts);
+	fontLabel(ctx, '−', { x: left.x + first + fonts.gap / 2, y: left.y }, COL.sun, fonts, 'symbol');
+	fontSubscript(ctx, 'π', '⊙', { x: left.x + first + fonts.gap + second / 2, y: left.y }, COL.sun, fonts);
 }
 
 /* ---------- (a) The Earth's shadow at the Moon's distance ---------- */
+
+/* The drawing of panel (a): the Sun's radius in Earth radii, and the
+   distance from the Sun's center to the Earth's, far from scale so that
+   s_sun, pi_sun and their difference can be seen. */
+const SUN_TO_EARTH = 1.9;
+const SUN_EARTH = 4;
+
+/* Under this width (px) panel (a) takes its smaller labels. */
+const SHADOW_NARROW = 480;
 
 /* The umbra is drawn darker than the penumbra of panel (b). */
 const UMBRA_ALPHA = 0.3;
@@ -676,33 +727,47 @@ const shadowFigure = {
 		this.draw();
 	},
 
-	/* The layout for the canvas' size: the Earth's center O and radius;
-	   the tip of the umbra near the right edge; the Moon's distance half
-	   way, where the umbra has half the Earth's radius; the angle 'half'
-	   (deg) of the grazing ray to the axis; and the Sun, which the same
-	   ray grazes, its edge just inside the canvas. */
+	/* The layout for the canvas' size. The Sun, center S, on the left, its
+	   radius SUN_TO_EARTH times the Earth's; the Earth, center O, a distance
+	   SUN_EARTH Earth radii from S; the ray that grazes both on the same
+	   side meets the axis at the tip of the umbra, near the right edge; the
+	   Moon's circle half way from O to the tip. All of it in Earth radii,
+	   scaled to the width, and the five angles (deg): s_sun and pi_sun,
+	   their difference 'half' at the tip, pi and u at O. */
 	layout() {
 		const w = this.width;
-		const axisY = 0.5 * this.height;
-		const radius = 0.2 * this.height;
-		const O = { x: 0.3 * w, y: axisY };
-		const tip = { x: w - 12, y: axisY };
-		const half = asin(radius / (tip.x - O.x));
-		const sunX = (0.085 * w - tip.x * sin(half)) / (1 - sin(half));
+		const axisY = 0.54 * this.height;
+		const sunRadius = SUN_TO_EARTH;
+		const half = asin((sunRadius - 1) / SUN_EARTH);
+		const toTip = 1 / sin(half);
+		const span = sunRadius + SUN_EARTH + toTip;
+		const radius = Math.min((w - 22) / span, 0.19 * this.height);
+		const S = { x: 10 + sunRadius * radius, y: axisY };
+		const O = { x: S.x + SUN_EARTH * radius, y: axisY };
+		const tip = { x: O.x + toTip * radius, y: axisY };
 		const moonX = (O.x + tip.x) / 2;
 		const rayHeight = x => (tip.x - x) * tan(half);
 
 		return {
 			axisY,
 			radius,
+			S,
+			sunRadius: sunRadius * radius,
 			O,
 			tip,
 			half,
-			sun: { x: sunX, y: axisY, r: (tip.x - sunX) * sin(half) },
+			sSun: asin(sunRadius / SUN_EARTH),
+			piSun: asin(1 / SUN_EARTH),
+			pi: atan2d(radius, moonX - O.x),
+			u: atan2d(rayHeight(moonX), moonX - O.x),
 			moonX,
 			rayHeight,
-			tipArc: 0.35 * (tip.x - moonX), // the radius of the arc at the tip
-			A: { x: moonX, y: axisY }, // on the axis, at the Moon's distance
+			tipArc: 0.35 * (tip.x - moonX),
+			// the radii of the arcs of u and pi at O: farther apart at phone
+			// width, where the drawing is small, to leave room for u
+			uArc: (w < SHADOW_NARROW ? 1.25 : 1.3) * radius,
+			piArc: (w < SHADOW_NARROW ? 1.9 : 1.7) * radius,
+			A: { x: moonX, y: axisY }, // on the axis, on the Moon's circle
 			U: { x: moonX, y: axisY - rayHeight(moonX) }, // the umbra's edge there
 			E: { x: moonX, y: axisY - radius } // the Earth's radius carried there
 		};
@@ -713,9 +778,10 @@ const shadowFigure = {
 		const w = this.width;
 		const h = this.height;
 		const at = this.layout();
-		const { axisY, radius, O, tip, half, sun, moonX, A, U, E, tipArc } = at;
-		// where the ray touches a circle, above ('side' 1) or below (-1)
-		// the axis: its radius there is square to the ray
+		const { axisY, radius, S, sunRadius, O, tip, half, sSun, piSun, pi, u, moonX, A, U, E, tipArc, uArc, piArc } =
+			at;
+		// where the grazing ray touches a circle, above ('side' 1) or below
+		// (-1) the axis: its radius there is square to the ray
 		const touch = (center, r, side) => ({ x: center.x + r * sin(half), y: center.y - side * r * cos(half) });
 
 		ctx.clearRect(0, 0, w, h);
@@ -739,24 +805,36 @@ const shadowFigure = {
 		ctx.fill();
 
 		// the Sun, the grazing rays above and below, and the Earth
-		disc(ctx, sun, sun.r, withAlpha(COL.sun, 0.35), COL.sun);
-		segment(ctx, touch(sun, sun.r, 1), tip, { color: COL.sun, width: 1.5 });
-		segment(ctx, touch(sun, sun.r, -1), tip, { color: COL.sun, width: 1.5 });
+		disc(ctx, S, sunRadius, withAlpha(COL.sun, 0.35), COL.sun);
+		segment(ctx, touch(S, sunRadius, 1), tip, { color: COL.sun, width: 1.5 });
+		segment(ctx, touch(S, sunRadius, -1), tip, { color: COL.sun, width: 1.5 });
 		disc(ctx, O, radius, COL.card, COL.earth);
 
-		// seen from O: the Earth's radius carried to the Moon's distance
-		// (pi), and the umbra's radius there (u)
+		// s_sun at O, above the axis: the Sun's radius seen from O; pi_sun
+		// at S, below it: the Earth's radius seen from S
+		segment(ctx, O, towards(O, 180 - sSun, Math.sqrt((O.x - S.x) ** 2 - sunRadius ** 2)), {
+			color: COL.sun,
+			width: 1
+		});
+		segment(ctx, S, towards(S, -piSun, Math.sqrt((O.x - S.x) ** 2 - radius ** 2)), { color: COL.earth, width: 1 });
+		screenArc(ctx, O, 1.45 * radius, 180 - sSun, 180, { color: COL.sun, width: 1.5 });
+		screenArc(ctx, S, sunRadius + 0.45 * radius, -piSun, 0, { color: COL.sun, width: 1.5 });
+
+		// seen from O: the Earth's radius carried to the Moon's circle (pi),
+		// and the umbra's radius there (u); between them, s_sun - pi_sun
 		segment(ctx, { x: O.x, y: axisY - radius }, E, { color: COL.earth, width: 1, dash: [3, 3] });
 		segment(ctx, O, E, { color: COL.earth, width: 1.2 });
 		segment(ctx, O, U, { color: COL.ink, width: 1.2 });
-
-		// on the Moon's circle: u, then the part the cone has narrowed by
 		segment(ctx, A, U, { color: COL.ink, width: 4 });
 		segment(ctx, U, E, { color: COL.sun, width: 4 });
+		screenArc(ctx, O, uArc, 0, u, { color: COL.ink, width: 1.5 });
+		screenArc(ctx, O, piArc, 0, pi, { color: COL.earth, width: 1.5 });
+		screenArc(ctx, O, piArc + 5, u, pi, { color: COL.sun, width: 3 });
 
-		// the angle of the ray to the axis, at the tip of the cone
+		// the same angle at the tip of the cone
 		screenArc(ctx, tip, tipArc, 180, 180 + half, { color: COL.sun, width: 1.5 });
 
+		drawDot(ctx, S.x, S.y, 3.5, COL.sun);
 		drawDot(ctx, O.x, O.y, 3.5, COL.earth);
 		drawDot(ctx, U.x, U.y, 3.5, COL.ink);
 		drawDot(ctx, E.x, E.y, 3.5, COL.earth);
@@ -764,35 +842,39 @@ const shadowFigure = {
 		this.drawLabels(at);
 	},
 
-	/* The labels of a static drawing: they never move. The angles are
-	   named on the Moon's circle, where their lines are farthest apart:
-	   u and s_sun - pi_sun beside their parts, pi beside a bracket that
-	   spans both. */
+	/* The labels of a static drawing: they never move. Each angle is named
+	   beside its arc, in the middle of the angle. At phone width the
+	   labels are smaller, and the Earth's name stands above the Earth,
+	   where the angles at O leave room. */
 	drawLabels(at) {
 		const ctx = this.ctx;
-		const { axisY, radius, O, tip, moonX, rayHeight, U, E, tipArc } = at;
-		const beside = moonX + 9;
-		const bracketX = beside + sunDifferenceWidth(ctx) + 8;
+		const { axisY, radius, S, sunRadius, O, tip, sSun, piSun, pi, u, moonX, rayHeight, tipArc, uArc, piArc } = at;
+		const narrow = this.width < SHADOW_NARROW;
+		const fonts = narrow ? SHADOW_FONTS_SMALL : SHADOW_FONTS;
+		const name = (text, point, color) => fontLabel(ctx, text, point, color, fonts, 'name');
+		const symbol = (text, point, color) => fontLabel(ctx, text, point, color, fonts, 'symbol');
+		const earthName = narrow
+			? { x: O.x, y: axisY - radius - 12 }
+			: { x: O.x + 0.1 * radius, y: axisY + 0.6 * radius };
 
-		putLabel(ctx, 'O', { x: O.x - 13, y: O.y - 12 }, COL.earth);
-		putLabel(ctx, tr('Earth', 'Terra'), { x: O.x, y: axisY + 0.56 * radius }, COL.earth);
-		putLabel(ctx, tr('Sun', 'Sole'), { x: 8, y: axisY - rayHeight(40) - 15 }, COL.sun, 'left');
-		putLabel(ctx, tr("Moon's circle", 'cerchio della Luna'), { x: moonX, y: this.height - 12 }, COL.muted);
+		symbol('O', { x: O.x - 6, y: O.y + (narrow ? 11 : 14) }, COL.earth);
+		name(tr('Earth', 'Terra'), earthName, COL.earth);
+		name(tr('Sun', 'Sole'), { x: S.x, y: axisY + sunRadius + 12 }, COL.sun);
+		name(tr("Moon's circle", 'cerchio della Luna'), { x: moonX, y: this.height - 12 }, COL.muted);
 
-		putLabel(ctx, 'u', { x: beside, y: (axisY + U.y) / 2 }, COL.ink, 'left');
-		sunDifferenceLabel(ctx, { x: beside, y: (U.y + E.y) / 2 });
+		fontSubscript(ctx, 's', '⊙', towards(O, 180 - sSun / 2, 1.45 * radius + 14), COL.sun, fonts);
+		fontSubscript(ctx, 'π', '⊙', towards(S, -piSun / 2, sunRadius + 0.45 * radius + 16), COL.sun, fonts);
+		symbol('u', towards(O, u / 2, uArc + 10), COL.ink);
+		symbol('π', towards(O, pi + (narrow ? 10 : 6), piArc + 4), COL.earth);
 
-		// pi: a bracket from the axis up to the Earth's radius
-		segment(ctx, { x: bracketX, y: axisY }, { x: bracketX, y: E.y }, { color: COL.earth, width: 1.5 });
-		segment(ctx, { x: bracketX - 4, y: axisY }, { x: bracketX + 4, y: axisY }, { color: COL.earth, width: 1.5 });
-		segment(ctx, { x: bracketX - 4, y: E.y }, { x: bracketX + 4, y: E.y }, { color: COL.earth, width: 1.5 });
-		putLabel(ctx, 'π', { x: bracketX + 7, y: axisY - 0.62 * radius }, COL.earth, 'left');
-
-		// the same angle at the tip, named just under its arc, below the
-		// lower ray
+		// s_sun - pi_sun at the tip, just under its arc, below the lower ray
 		const arcX = tip.x - tipArc;
 
-		sunDifferenceLabel(ctx, { x: arcX - sunDifferenceWidth(ctx) / 2, y: axisY + rayHeight(arcX) + 16 });
+		sunDifferenceLabel(
+			ctx,
+			{ x: arcX - sunDifferenceWidth(ctx, fonts) / 2, y: axisY + rayHeight(arcX) + 15 },
+			fonts
+		);
 	}
 };
 

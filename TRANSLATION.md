@@ -202,6 +202,7 @@ page in English first, then its Italian translation in the same commit.
 | opposition, conjunction | opposizione, congiunzione |
 | retrograde motion, station | moto retrogrado, stazione |
 | loop (retrograde) | cappio |
+| retrograde arc | arco retrogrado (in quotations; otherwise "di quanto torna indietro") |
 | umbra, penumbra | ombra, penombra |
 | eclipse limits | limiti delle eclissi |
 | eclipse year, eclipse season | anno delle eclissi, stagione delle eclissi |

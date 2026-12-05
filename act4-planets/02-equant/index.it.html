@@ -304,20 +304,20 @@
 		</p>
 
 		<p>
-			<strong>Direzione:</strong><br> Q si trova sulla linea da O verso A, fra i
-			due, quindi visto da Q la Terra è dalla parte opposta all'apogeo.
-			Nel triangolo OQK l'angolo in Q è quindi $180^\circ - M$.
-			L'angolo in K è la differenza fra le direzioni di QK e OK,
-			$\bar\lambda$ e $\bar\lambda + q$, quindi è $-q$. Dal teorema dei seni applicato
-			al triangolo OQK otteniamo
+			Per trovare la direzione di K, notiamo che Q si trova fra O e
+			l'apogeo A, sulla retta che li unisce. Visto da Q, quindi, la Terra è
+			dalla parte opposta all'apogeo, e nel triangolo OQK l'angolo in Q è
+			$180^\circ - M$. L'angolo in K è la differenza fra le direzioni di QK e
+			OK, $\bar\lambda$ e $\bar\lambda + q$, quindi è $-q$. Dal teorema dei
+			seni applicato al triangolo OQK otteniamo
 		</p>
 
 		$$\sin(-q) = \frac{\text{OQ}\,\sin(180^\circ - M)}{\rho} = \frac{\text{OQ}\,\sin M}{\rho}.$$
 
 		<p>
 			Il secondo membro è già proporzionale a OQ, quindi al primo ordine $\rho$
-			si può prendere uguale a 1 e $\sin(-q)$ uguale a $-q$, in radianti: $q
-			\approx -\text{OQ}\sin M$. Mentre K gira, $M$ cresce con velocità $n$,
+			si può prendere uguale a 1 e $\sin(-q)$ uguale a $-q$, in radianti, e
+			si ottiene $q \approx -\text{OQ}\sin M$. Mentre K gira, $M$ cresce con velocità $n$,
 			quindi la direzione di K, $\bar\lambda + q$, cambia con
 		</p>
 
@@ -332,14 +332,14 @@
 		</p>
 
 		<p>
-			<strong>Distanza:</strong><br> Tracciamo la perpendicolare da C sulla
+			Per trovare la distanza di K, tracciamo la perpendicolare da C sulla
 			retta QK e chiamiamo H il suo piede. Visto da Q, C è dalla parte opposta
 			all'apogeo, alla distanza CQ = OQ − OC, quindi il segmento QC forma
-			l'angolo $180^\circ - M$ con QK. Ha quindi la lunghezza
-			$\text{CQ}\sin M$ trasversalmente alla retta, la perpendicolare CH, e
-			$-\text{CQ}\cos M$ lungo di essa, da Q verso K: H si trova a
-			$-\text{CQ}\cos M$ da Q, e $\text{HK} = \text{QK} + \text{CQ}\cos M$. La
-			Figura 3(a) disegna il triangolo rettangolo CHK.
+			l'angolo $180^\circ - M$ con QK. La sua proiezione perpendicolare alla
+			retta è il segmento CH, lungo $\text{CQ}\sin M$, e la sua proiezione
+			lungo la retta, da Q verso K, vale $-\text{CQ}\cos M$. Quindi H si trova
+			a $-\text{CQ}\cos M$ da Q, e $\text{HK} = \text{QK} + \text{CQ}\cos
+			M$. La Figura 3(a) disegna il triangolo rettangolo CHK.
 		</p>
 
 		<!-- Figure 3: the perpendiculars onto QK, the two right triangles (static) -->
@@ -347,11 +347,11 @@
 			<div class="frame">
 				<div class="panels">
 					<div>
-						<p class="panel-title">(a) il triangolo CHK: QK</p>
+						<p class="panel-title">(a) il triangolo CHK, per trovare QK</p>
 						<canvas id="perp-center"></canvas>
 					</div>
 					<div>
-						<p class="panel-title">(b) il triangolo OGK: la distanza ρ</p>
+						<p class="panel-title">(b) il triangolo OGK, per trovare la distanza ρ</p>
 						<canvas id="perp-earth"></canvas>
 					</div>
 				</div>
@@ -367,9 +367,9 @@
 
 		<p>
 			CHK è un triangolo rettangolo la cui ipotenusa CK è il raggio, 1, e il cui
-			cateto corto CH è $\text{CQ}\sin M$. Dal teorema di Pitagora otteniamo il cateto lungo HK, e
-			poiché $\text{QK} = \text{HK} - \text{CQ}\cos M$, anche QK, entrambi
-			esattamente:
+			cateto corto CH è $\text{CQ}\sin M$. Dal teorema di Pitagora otteniamo
+			esattamente il cateto lungo HK e, poiché $\text{QK} = \text{HK} -
+			\text{CQ}\cos M$, anche QK
 		</p>
 
 		$$\text{HK} = \sqrt{1 - \text{CQ}^2\sin^2 M}, \qquad \text{QK} = \sqrt{1 - \text{CQ}^2\sin^2 M} - \text{CQ}\cos M.$$

@@ -414,7 +414,10 @@ const SITE_MAP = (function () {
 		},
 		calendars: {
 			title: tr('calendars', 'calendari'),
-			sentence: tr('reconciling the day, the month and the year', "accordare il giorno, il mese e l'anno"),
+			sentence: tr(
+				'reconciling the day, the month and the year',
+				"far quadrare giorni, mesi e anni, che non sono multipli l'uno dell'altro"
+			),
 			path: null,
 			ready: false
 		},

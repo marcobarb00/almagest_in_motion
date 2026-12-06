@@ -303,9 +303,37 @@
 			3.2.
 		</p>
 
+		<!-- Figure 3: the triangle OQK and the perpendiculars onto QK (static) -->
+		<figure class="fig">
+			<div class="frame">
+				<div class="panels">
+					<div class="panel-full">
+						<p class="panel-title">(a) il triangolo OQK, per trovare la direzione di K</p>
+						<canvas id="perp-direction"></canvas>
+					</div>
+					<div>
+						<p class="panel-title">(b) il triangolo CHK, per trovare QK</p>
+						<canvas id="perp-center"></canvas>
+					</div>
+					<div>
+						<p class="panel-title">(c) il triangolo OGK, per trovare la distanza ρ</p>
+						<canvas id="perp-earth"></canvas>
+					</div>
+				</div>
+			</div>
+			<figcaption>
+				In (a), trova i due angoli che usa il teorema dei seni, $180^\circ - M$
+				in Q e $-q$ in K. Poi confronta i triangoli rettangoli ombreggiati di
+				(b) e (c). In ciascuno, il cateto corto è uno scostamento per $\sin M$,
+				e il cateto lungo giace sulla retta QK, più lungo di QK dello
+				scostamento per $\cos M$, perché il piede cade dietro Q. I triangoli
+				sono disegnati con scostamenti tre volte quelli di Marte e $M$ = 60°.
+			</figcaption>
+		</figure>
+
 		<p>
 			Per trovare la direzione di K usiamo il triangolo OQK della Figura
-			3(b). Q si trova fra O e l'apogeo A, sulla retta che li unisce. Visto da Q, quindi, la Terra è
+			3(a). Q si trova fra O e l'apogeo A, sulla retta che li unisce. Visto da Q, quindi, la Terra è
 			dalla parte opposta all'apogeo, e nel triangolo OQK l'angolo in Q è
 			$180^\circ - M$. L'angolo in K è la differenza fra le direzioni di QK e
 			OK, $\bar\lambda$ e $\bar\lambda + q$, quindi è $-q$. Dal teorema dei
@@ -339,31 +367,8 @@
 			retta è il segmento CH, lungo $\text{CQ}\sin M$, e la sua proiezione
 			lungo la retta, da Q verso K, vale $-\text{CQ}\cos M$. Quindi H si trova
 			a $-\text{CQ}\cos M$ da Q, e $\text{HK} = \text{QK} + \text{CQ}\cos
-			M$. La Figura 3(a) disegna il triangolo rettangolo CHK.
+			M$. La Figura 3(b) disegna il triangolo rettangolo CHK.
 		</p>
-
-		<!-- Figure 3: the perpendiculars onto QK, the two right triangles (static) -->
-		<figure class="fig">
-			<div class="frame">
-				<div class="panels">
-					<div>
-						<p class="panel-title">(a) il triangolo CHK, per trovare QK</p>
-						<canvas id="perp-center"></canvas>
-					</div>
-					<div>
-						<p class="panel-title">(b) il triangolo OGK, per trovare la distanza ρ</p>
-						<canvas id="perp-earth"></canvas>
-					</div>
-				</div>
-			</div>
-			<figcaption>
-				Confronta i due triangoli rettangoli ombreggiati. In ciascuno, il cateto
-				corto è uno scostamento per $\sin M$, e il cateto lungo giace sulla retta
-				QK, più lungo di QK dello scostamento per $\cos M$, perché il piede cade
-				dietro Q. I triangoli sono disegnati con scostamenti tre volte quelli di
-				Marte e $M$ = 60°.
-			</figcaption>
-		</figure>
 
 		<p>
 			CHK è un triangolo rettangolo la cui ipotenusa CK è il raggio, 1, e il cui
@@ -395,7 +400,7 @@
 			retta di C, alla distanza OQ da Q, quindi la sua perpendicolare OG su QK
 			ha lunghezza $\text{OQ}\sin M$, e il suo piede G si trova a
 			$-\text{OQ}\cos M$ da Q, così che $\text{GK} = \text{QK} + \text{OQ}\cos
-			M$. Nel triangolo rettangolo OGK della Figura 3(b) l'ipotenusa è OK,
+			M$. Nel triangolo rettangolo OGK della Figura 3(c) l'ipotenusa è OK,
 			e dal teorema di Pitagora otteniamo, esattamente,
 		</p>
 
@@ -442,7 +447,7 @@
 
 		<p>
 			Quindi OC = $e$, OQ = $2e$ e CQ = $e$. Dai due triangoli rettangoli della
-			Figura 3 otteniamo tutto esattamente, senza trascurare nulla. Dal primo si ricava QK, con
+			Figura 3(b) e (c) otteniamo tutto esattamente, senza trascurare nulla. Dal primo si ricava QK, con
 			la stessa forma della distanza della manovella della pagina 3.2. Nel
 			secondo, con ipotenusa OK, l'angolo in K è $-q$, fra il cateto
 			$2e\sin M$ e il cateto $\text{QK} + 2e\cos M$:
@@ -512,7 +517,6 @@
 			della pagina 2.3. La Figura 4 disegna l'intero modello, con l'epiciclo,
 			sugli anni dell'adattamento.
 		</p>
-
 
 		<!-- Figure 4: the whole model, deferent, equant and epicycle; date, two views -->
 		<figure class="fig">
@@ -994,7 +998,7 @@
 					-\arctan\big(2e\sin M/(\text{QK} + 2e\cos M)\big)$ con $\text{QK} +
 					2e\cos M \approx 1 + e\cos M$ dà $q \approx -2e\sin M\,(1 - e\cos M) =
 					-2e\sin M + e^2\sin 2M$. Per la distanza, dal triangolo rettangolo OGK
-					della Figura 3 otteniamo $\rho^2 = 4e^2\sin^2 M + (\text{QK} + 2e\cos M)^2$, e
+					della Figura 3(c) otteniamo $\rho^2 = 4e^2\sin^2 M + (\text{QK} + 2e\cos M)^2$, e
 					al secondo ordine $\text{QK} + 2e\cos M \approx 1 + e\cos M - \tfrac12
 					e^2\sin^2 M$, quindi $\rho^2 \approx (1 + e\cos M)^2 + 3e^2\sin^2 M$, la
 					cui radice è $1 + e\cos M + \tfrac32 e^2\sin^2 M$.

@@ -294,8 +294,36 @@
 			two, which are about ten times smaller again, as on page 3.2.
 		</p>
 
+		<!-- Figure 3: the triangle OQK and the perpendiculars onto QK (static) -->
+		<figure class="fig">
+			<div class="frame">
+				<div class="panels">
+					<div class="panel-full">
+						<p class="panel-title">(a) the triangle OQK, for the direction of K</p>
+						<canvas id="perp-direction"></canvas>
+					</div>
+					<div>
+						<p class="panel-title">(b) the triangle CHK, for QK</p>
+						<canvas id="perp-center"></canvas>
+					</div>
+					<div>
+						<p class="panel-title">(c) the triangle OGK, for the distance ρ</p>
+						<canvas id="perp-earth"></canvas>
+					</div>
+				</div>
+			</div>
+			<figcaption>
+				In (a), find the two angles that the law of sines uses, $180^\circ -
+				M$ at Q and $-q$ at K. Then compare the shaded right triangles of (b)
+				and (c). In each, the short leg is an offset times $\sin M$, and the
+				long leg lies along the line QK, longer than QK by the offset times
+				$\cos M$, since the foot falls behind Q. Drawn with offsets three
+				times Mars' and $M$ = 60°.
+			</figcaption>
+		</figure>
+
 		<p>
-			To find the direction of K we use the triangle OQK of Figure 3(b). Q
+			To find the direction of K we use the triangle OQK of Figure 3(a). Q
 			lies between O and the apogee A, on the line that joins them. Seen from Q the Earth therefore lies
 			opposite the apogee, and in the triangle OQK the angle at Q is $180^\circ
 			- M$. The angle at K is the difference between the directions of QK
@@ -329,31 +357,9 @@
 			M$ with QK. Its projection across the line is the perpendicular CH,
 			of length $\text{CQ}\sin M$, and its projection along the line, from
 			Q towards K, is $-\text{CQ}\cos M$. So H lies at $-\text{CQ}\cos M$
-			from Q, and $\text{HK} = \text{QK} + \text{CQ}\cos M$. Figure 3(a)
+			from Q, and $\text{HK} = \text{QK} + \text{CQ}\cos M$. Figure 3(b)
 			draws the right triangle CHK.
 		</p>
-
-		<!-- Figure 3: the perpendiculars onto QK, the two right triangles (static) -->
-		<figure class="fig">
-			<div class="frame">
-				<div class="panels">
-					<div>
-						<p class="panel-title">(a) the triangle CHK, for QK</p>
-						<canvas id="perp-center"></canvas>
-					</div>
-					<div>
-						<p class="panel-title">(b) the triangle OGK, for the distance ρ</p>
-						<canvas id="perp-earth"></canvas>
-					</div>
-				</div>
-			</div>
-			<figcaption>
-				Compare the two shaded right triangles. In each, the short leg is an
-				offset times $\sin M$, and the long leg lies along the line QK, longer
-				than QK by the offset times $\cos M$, since the foot falls behind Q.
-				Drawn with offsets three times Mars' and $M$ = 60°.
-			</figcaption>
-		</figure>
 
 		<p>
 			CHK is a right triangle whose hypotenuse CK is the radius, 1, and whose
@@ -386,7 +392,7 @@
 			QK has the length $\text{OQ}\sin M$, and its foot G lies at
 			$-\text{OQ}\cos M$ from Q, so that $\text{GK} = \text{QK} + \text{OQ}\cos
 			M$. In the right
-			triangle OGK of Figure 3(b) the hypotenuse is OK, and Pythagoras gives,
+			triangle OGK of Figure 3(c) the hypotenuse is OK, and Pythagoras gives,
 			exactly,
 		</p>
 
@@ -432,7 +438,7 @@
 		</div>
 
 		<p>
-			So OC = $e$, OQ = $2e$ and CQ = $e$. The two right triangles of Figure 3
+			So OC = $e$, OQ = $2e$ and CQ = $e$. The two right triangles of Figure 3(b) and (c)
 			give everything exactly, without dropping anything. The first gives QK,
 			of the same form as the distance of the crank on page 3.2. In the
 			second, with hypotenuse OK, the angle at K is $-q$, between the leg
@@ -503,7 +509,6 @@
 			2.3. Figure 4 draws the whole model, with the epicycle, over the years
 			of the fit.
 		</p>
-
 
 		<!-- Figure 4: the whole model, deferent, equant and epicycle; date, two views -->
 		<figure class="fig">
@@ -979,7 +984,7 @@
 					$q = -\arctan\big(2e\sin M/(\text{QK} + 2e\cos M)\big)$ with
 					$\text{QK} + 2e\cos M \approx 1 + e\cos M$ gives $q \approx -2e\sin
 					M\,(1 - e\cos M) = -2e\sin M + e^2\sin 2M$. For the distance, the
-					right triangle OGK of Figure 3 gives $\rho^2 = 4e^2\sin^2 M +
+					right triangle OGK of Figure 3(c) gives $\rho^2 = 4e^2\sin^2 M +
 					(\text{QK} + 2e\cos M)^2$, and to second order $\text{QK} + 2e\cos M
 					\approx 1 + e\cos M - \tfrac12 e^2\sin^2 M$, so $\rho^2 \approx (1 +
 					e\cos M)^2 + 3e^2\sin^2 M$, whose root is $1 + e\cos M + \tfrac32

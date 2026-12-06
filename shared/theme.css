@@ -475,11 +475,8 @@ h1 {
 	line-height: 1.5;
 }
 
-/* The first paragraph of a page opens with a drop cap, three lines tall. */
-.lead {
-	font-size: 20px;
-}
-
+/* The first paragraph of a page opens with a drop cap, three lines tall;
+   its text has the size of the rest of the page (STYLE.md §3). */
 .lead::first-letter {
 	float: left;
 	padding: 6px 10px 0 0;
@@ -2346,10 +2343,6 @@ a.topic-title {
 	.page-head {
 		margin: 24px 0 28px;
 		padding-bottom: 28px;
-	}
-
-	.lead {
-		font-size: 18px;
 	}
 
 	h2 {

@@ -89,7 +89,8 @@ Rules:
   or `--ink` for the table of contents.
 - The page subtitle is Cormorant Garamond italic, 24 px, `--muted`.
 - The first paragraph of a page opens with a **drop cap** (Cormorant Garamond
-  600, about 74 px, `--accent`, three lines tall).
+  600, about 74 px, `--accent`, three lines tall). Its text has the size of
+  the rest of the page, not a larger one (Marco, 2026-12-06).
 - Numbers in readouts and controls use tabular figures.
 - Controls (sliders, buttons, readouts) use Spectral, 15–16 px.
 

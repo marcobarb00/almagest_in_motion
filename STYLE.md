@@ -209,7 +209,9 @@ styled by `shared/theme.css`.
    middle: the blue plate of tonight's sky (§7, `hub.js`); the timeline of
    the astronomers, each with the numbers of his pages as small framed
    links (`Site.renderTimeline`, a list on a phone); the story; the acts
-   as chapters (`Site.renderHub`).
+   as chapters (`Site.renderHub`); after the chapters, a small-caps label
+   and a sentence on the companion site *Instrumentarium*, with a button
+   outlined like the simulator's (`.companion`).
 4. A chapter is a small-caps act label and its title over a 1 px `--ink`
    rule, then one row per page: a small drawing of the page's main
    construction (`shared/thumbs.js`, the figure colours of §2, a letter

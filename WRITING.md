@@ -93,6 +93,9 @@ give it where it's needed.
   separator: $B = 13997.5 / 34$. The same holds for labels, buttons and
   read-outs ("2000 years"); the scripts in `tools/numbers/` may print
   what they like.
+- **The decimal point, in both languages**: 0.5°, also on the Italian
+  pages (TRANSLATION.md). Quotation marks are the straight "…" and the
+  apostrophe the straight ', in both languages.
 
 ## 5. Sources and history
 
@@ -106,6 +109,20 @@ give it where it's needed.
 |---|---|
 | "Copernicus lists the other customs: the day began at sunrise for the Babylonians, at sunset for the Athenians, at midnight for the Romans and at noon for the Egyptians (*De Revolutionibus* III 26)." | "Noon was not an obvious choice. Every people started its day somewhere else: the Babylonians at sunrise, the Athenians at sunset, the Romans at midnight, as Copernicus recalls (*De Revolutionibus* III 26). Astronomers chose noon for Ptolemy's reason, and the Julian Date still does." (Or cut it.) |
 
+- **"Equation" always with its full name** in our own text: the
+  equation of center, of anomaly, of the epicycle, the zodiacal equation,
+  or $q$ and $q_\text{max}$ once they are defined; "the greatest value
+  of the equation of center", not "the greatest equation". The bare
+  "equation" and "the greatest equation" are Ptolemy's and Neugebauer's
+  words, kept only where the text reports their own values ("Ptolemy
+  takes 7⅔° as the greatest equation at the quarters") or quotes them.
+- **A page shows; we find.** A page or a section may show, give,
+  explain, list or take up something, as a book does ("Page 1.2 shows how
+  to choose them", "page 3.1 ended with an epicycle…"). The work itself is
+  ours: "on page 2.1 we saw", "the value we found on page 1.3", "as we
+  fitted the eccentric on page 2.1", not "page 2.1 noted", "page 1.3
+  found", "page 2.1 fitted" (Marco, 2026-12-03). Use the "we" form where
+  it reads better, not everywhere.
 - **Cross-references sparingly.** "(page 1.2)" after every term makes the
   text read like an index. Refer back when the reader genuinely needs to
   look something up, and then say what they'll find: "the conversion

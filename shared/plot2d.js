@@ -60,7 +60,7 @@ const PLOT_TICK_SPACING = { x: 90, y: 45 };
 class Plot2D {
 	/* options: x, y ([min, max]), xLabel, yLabel, xFormat, yFormat,
 	   xTicks, yTicks (function (min, max, count) -> [{ value, label, words }],
-	   words: true for a label drawn as it is, without a decimal comma),
+	   words: true for a label that is not a number, drawn as it is),
 	   aspect (height / width), minHeight, maxHeight, onDraw(plot),
 	   onHover(xValue or null) to enable the hover cursor. */
 	constructor(canvas, options = {}) {
@@ -312,7 +312,7 @@ class Plot2D {
 			ctx.fillStyle = COL.muted;
 
 			// a label that is not a number (page 4.5's "4.2 equant") is
-			// drawn as it is, without a decimal comma
+			// drawn as it is, not passed through localNumbers
 			if (tick.words) {
 				ctx.fillText(tick.label, box.left - 6, y);
 			} else {

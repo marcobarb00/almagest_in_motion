@@ -632,7 +632,7 @@ const parallaxFigure = {
 			y: [-PARALLAX_RANGE, PARALLAX_RANGE],
 			xTicks: tenthTicksX,
 			yTicks: tenthTicksY,
-			xLabel: tr('along the ecliptic, east to the left (″)', 'lungo l’eclittica, est a sinistra (″)'),
+			xLabel: tr('along the ecliptic, east to the left (″)', "lungo l'eclittica, est a sinistra (″)"),
 			yLabel: tr('ecliptic latitude (″)', 'latitudine eclittica (″)'),
 			aspect: 0.96,
 			maxHeight: 440,
@@ -817,7 +817,7 @@ const phaseFigure = {
 		this.plot = new Plot2D(byId('phase-plot'), {
 			x: FIT_RANGE_X,
 			y: PHASE_RANGE_K,
-			xLabel: tr('the order O☉ : OK', 'l’ordine O☉ : OK'),
+			xLabel: tr('the order O☉ : OK', "l'ordine O☉ : OK"),
 			yLabel: tr('k at greatest elongation', 'k alla massima elongazione'),
 			aspect: 0.55,
 			maxHeight: 380,

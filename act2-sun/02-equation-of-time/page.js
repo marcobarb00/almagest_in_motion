@@ -739,7 +739,7 @@ const centuriesFigure = {
 		this.plot = new Plot2D(byId('centuries-plot'), {
 			x: [0, 360],
 			y: CENTURIES_RANGE,
-			xLabel: tr('the Sun’s ecliptic longitude λ', 'longitudine eclittica del Sole λ'),
+			xLabel: tr("the Sun's ecliptic longitude λ", 'longitudine eclittica del Sole λ'),
 			yLabel: 'E (min)',
 			xTicks: longitudeTicks,
 			aspect: 0.5,

@@ -430,7 +430,7 @@ const ECCENTRIC_Q_RANGE = [-12, 12];
 const SUN_Q_RANGE = [-2.5, 2.5];
 
 const EOC_VIEWS = [
-	{ name: tr('exaggerated, e = 0.2', 'esagerato, e = 0,2'), e: 0.2, qRange: ECCENTRIC_Q_RANGE },
+	{ name: tr('exaggerated, e = 0.2', 'esagerato, e = 0.2'), e: 0.2, qRange: ECCENTRIC_Q_RANGE },
 	{
 		name: localNumbers(`${tr('the Sun', 'il Sole')}, e = ${fixed(SolarEccentric.FIT_2026.e, 4)}`),
 		e: SolarEccentric.FIT_2026.e,

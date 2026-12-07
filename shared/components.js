@@ -47,7 +47,7 @@
 	 5. Margin notes (origins, detours), exercises, figure numbers
 	 6. Previous / next navigation
 	 7. Hub
-	 8. Footer: copyright and licences
+	 8. Footer: copyright, licences and support
 	 9. Language switch: the flag of the other language
 	10. Analytics: GoatCounter on the published site
 	11. Entry point
@@ -664,22 +664,35 @@ const Site = (function () {
 	}
 
 	/* ======================================================================
-	   8. FOOTER: COPYRIGHT AND LICENCES
+	   8. FOOTER: COPYRIGHT, LICENCES AND SUPPORT
 	   One line at the foot of every page that loads this file (the
 	   articles, the hub and the templates): the copyright and the two
-	   licences, linked to their files. GitHub Pages serves .md files and
-	   LICENSE as raw text, so the links open them on GitHub, rendered.
+	   licences, linked to their files, then the Ko-fi page where readers
+	   can support the course. GitHub Pages serves .md files and LICENSE
+	   as raw text, so the links open them on GitHub, rendered. The Ko-fi
+	   link is plain text in the footer's style, not Ko-fi's button or
+	   widget (DECISIONS.md, "Look"), and opens in a new tab so the reader
+	   keeps the course open.
 	   ====================================================================== */
 
 	const REPOSITORY = 'https://github.com/marcobarb00/almagest_in_motion/blob/main/';
+
+	const KOFI = 'https://ko-fi.com/marcobarbieri';
+
+	/* The attributes of a link that leaves the site for another one. */
+	const EXTERNAL = 'target="_blank" rel="noopener"';
 
 	const FOOTER_TEXT =
 		'© 2026 Marco Barbieri. ' +
 		tr(
 			`Text and figures under <a href="${REPOSITORY}LICENSE-CONTENT.md">CC BY-NC-SA 4.0</a>, ` +
-				`code under <a href="${REPOSITORY}LICENSE">MIT</a>.`,
+				`code under <a href="${REPOSITORY}LICENSE">MIT</a>. ` +
+				`If you find the course useful, you can ` +
+				`<a href="${KOFI}" ${EXTERNAL}>support it on Ko-fi</a>.`,
 			`Testi e figure con licenza <a href="${REPOSITORY}LICENSE-CONTENT.md">CC BY-NC-SA 4.0</a>, ` +
-				`codice con licenza <a href="${REPOSITORY}LICENSE">MIT</a>.`
+				`codice con licenza <a href="${REPOSITORY}LICENSE">MIT</a>. ` +
+				`Se il corso ti è utile, puoi ` +
+				`<a href="${KOFI}" ${EXTERNAL}>sostenerlo su Ko-fi</a>.`
 		);
 
 	/* Add the footer once, at the end of the page container. */

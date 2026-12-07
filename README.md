@@ -104,6 +104,11 @@ The site counts page views with [GoatCounter](https://www.goatcounter.com),
 which sets no cookies and collects no personal data. Nothing else is
 tracked.
 
+## Support
+
+If you find the course useful, you can support it on
+[Ko-fi](https://ko-fi.com/marcobarbieri).
+
 ## Licence
 
 The text, figures, exercises and charts are © 2026 Marco Barbieri, under

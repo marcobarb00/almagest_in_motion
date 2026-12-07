@@ -420,6 +420,12 @@ section.
   collected in TRANSLATION.md with the other conventions. The flags
   keep their own colours, the one exception to the locked palette. →
   TRANSLATION.md, STYLE.md §2
+- **Support on Ko-fi: a text link in the footer of every page.** Asked
+  by Marco on 2026-12-07. The link is a sentence at the end of the
+  footer, in its muted style, opening in a new tab. Set aside: Ko-fi's
+  button, a coloured image that breaks the locked palette, and Ko-fi's
+  floating widget, which loads a third-party script on every page and
+  covers the figures. → STYLE.md §4.7, `shared/components.js` §8
 
 ## Writing
 

@@ -327,8 +327,8 @@ article {
 /* The flag of the other language (components.js, section 9), at the top
    right: on an article it shares the sticky row of the link to the hub,
    so it stays in reach down the page; on the hub it sits above the
-   title. The flags keep their own colours, the one exception to the
-   palette (STYLE.md §2). */
+   title. The flags keep their own colours, an exception to the palette
+   with Ko-fi's cup in the footer (STYLE.md §2). */
 .lang-switch {
 	display: flex;
 	align-items: center;
@@ -1370,8 +1370,8 @@ button.play {
 	color: var(--muted);
 }
 
-/* The footer of every page (components.js): copyright and licences, one
-   small muted line under a light rule. */
+/* The footer of every page (components.js): copyright, licences and the
+   Ko-fi link, one small muted line under a light rule. */
 .site-foot {
 	max-width: var(--text-width);
 	margin-top: 40px;
@@ -1388,6 +1388,16 @@ button.play {
 
 .site-foot a:hover {
 	color: var(--accent);
+}
+
+/* Ko-fi's cup after the Ko-fi link, as high as the text and sitting on
+   its baseline. Like the flags, it keeps its own colours (STYLE.md §2). */
+.site-foot .kofi-cup {
+	display: inline-block;
+	height: 1.05em;
+	width: auto;
+	margin-left: 0.3em;
+	vertical-align: -0.15em;
 }
 
 /* ==========================================================================

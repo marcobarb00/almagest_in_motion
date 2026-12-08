@@ -672,7 +672,8 @@ const Site = (function () {
 	   as raw text, so the links open them on GitHub, rendered. The Ko-fi
 	   link is plain text in the footer's style, not Ko-fi's button or
 	   widget (DECISIONS.md, "Look"), and opens in a new tab so the reader
-	   keeps the course open.
+	   keeps the course open. Ko-fi's cup follows the link, in its own
+	   colours like the flags (STYLE.md §2).
 	   ====================================================================== */
 
 	const REPOSITORY = 'https://github.com/marcobarb00/almagest_in_motion/blob/main/';
@@ -682,17 +683,24 @@ const Site = (function () {
 	/* The attributes of a link that leaves the site for another one. */
 	const EXTERNAL = 'target="_blank" rel="noopener"';
 
+	/* Ko-fi's cup, the logo in its current, rounded form, copied from
+	   storage.ko-fi.com/cdn/logomarkLogo.png (Ko-fi publishes it as an
+	   image only). Drawn at the height of the footer's text (theme.css
+	   §11), so the 161 x 130 px image stays sharp on any screen; the link
+	   already says "Ko-fi", so the image has an empty alt. */
+	const KOFI_CUP = `<img class="kofi-cup" src="${href('shared/kofi-cup.png')}" alt="" width="161" height="130">`;
+
 	const FOOTER_TEXT =
 		'© 2026 Marco Barbieri. ' +
 		tr(
 			`Text and figures under <a href="${REPOSITORY}LICENSE-CONTENT.md">CC BY-NC-SA 4.0</a>, ` +
 				`code under <a href="${REPOSITORY}LICENSE">MIT</a>. ` +
 				`If you find the course useful, you can ` +
-				`<a href="${KOFI}" ${EXTERNAL}>support it on Ko-fi</a>.`,
+				`<a href="${KOFI}" ${EXTERNAL}>support it on Ko-fi${KOFI_CUP}</a>.`,
 			`Testi e figure con licenza <a href="${REPOSITORY}LICENSE-CONTENT.md">CC BY-NC-SA 4.0</a>, ` +
 				`codice con licenza <a href="${REPOSITORY}LICENSE">MIT</a>. ` +
 				`Se il corso ti è utile, puoi ` +
-				`<a href="${KOFI}" ${EXTERNAL}>sostenerlo su Ko-fi</a>.`
+				`<a href="${KOFI}" ${EXTERNAL}>sostenerlo su Ko-fi${KOFI_CUP}</a>.`
 		);
 
 	/* Add the footer once, at the end of the page container. */
@@ -719,8 +727,8 @@ const Site = (function () {
 	   linked to the translation; a page without one (the intro, for now)
 	   gets no flag. The link keeps the section the reader is in: the ids of
 	   the headings, figures and exercises are the same in both languages.
-	   The flags keep their own colours, the one exception to the palette
-	   (STYLE.md §2, DECISIONS.md).
+	   The flags keep their own colours, an exception to the palette with
+	   Ko-fi's cup in the footer (STYLE.md §2, DECISIONS.md).
 	   ====================================================================== */
 
 	/* The two flags, drawn at 16 px of height (theme.css §3). */

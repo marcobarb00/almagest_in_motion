@@ -418,14 +418,20 @@ section.
   Marco is writing it. Technical terms follow the Italian textbooks
   (ascensione retta, not "destra"; tempo siderale but anno sidereo),
   collected in TRANSLATION.md with the other conventions. The flags
-  keep their own colours, the one exception to the locked palette. →
+  keep their own colours, an exception to the locked palette (the
+  other is Ko-fi's cup, below). →
   TRANSLATION.md, STYLE.md §2
-- **Support on Ko-fi: a text link in the footer of every page.** Asked
-  by Marco on 2026-12-07. The link is a sentence at the end of the
-  footer, in its muted style, opening in a new tab. Set aside: Ko-fi's
-  button, a coloured image that breaks the locked palette, and Ko-fi's
-  floating widget, which loads a third-party script on every page and
-  covers the figures. → STYLE.md §4.7, `shared/components.js` §8
+- **Support on Ko-fi: a text link in the footer of every page, with
+  Ko-fi's cup.** Asked by Marco on 2026-12-07. The link is a sentence at
+  the end of the footer, in its muted style, opening in a new tab. The
+  same day Marco asked for Ko-fi's small cup beside it, in its own
+  colours, so that it is recognised at a glance: it is the second
+  exception to the locked palette, after the flags. It is Ko-fi's
+  current, rounded logo, copied into `shared/` so the site loads nothing
+  from Ko-fi; Ko-fi publishes it only as an image. Set aside: Ko-fi's button, a large
+  coloured image, and Ko-fi's floating widget, which loads a third-party
+  script on every page and covers the figures. → STYLE.md §2, §4.7,
+  `shared/components.js` §8
 
 ## Writing
 

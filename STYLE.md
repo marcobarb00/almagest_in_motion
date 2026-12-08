@@ -61,14 +61,19 @@ never used for text).
 | `--plate-soft` | `#c9d5ea` | secondary labels |
 | `--plate-accent` | `#f2c96b` | the one highlighted element (e.g. a circumpolar limit) |
 
-### Language flags
+### Language flags and the Ko-fi cup
 
-The flag that links a page to its translation (top right, §4.2) is the
-only element drawn outside the palette: the Italian tricolour and the
-Union Jack in their own colours, 16 px high, with a hairline of `--line`
-round them (`shared/components.js` §9, `.lang-switch` in
-`shared/theme.css`). A flag in the palette's colours would not read as a
-flag.
+Two elements are drawn outside the palette, because in the palette's
+colours they would not be recognised:
+
+- The flag that links a page to its translation (top right, §4.2): the
+  Italian tricolour and the Union Jack in their own colours, 16 px high,
+  with a hairline of `--line` round them (`shared/components.js` §9,
+  `.lang-switch` in `shared/theme.css`).
+- Ko-fi's cup after the Ko-fi link in the footer (§4.7): Ko-fi's logo,
+  a white cup with a dark outline and an orange heart, as high as the
+  footer's text (`shared/kofi-cup.png`, `shared/components.js` §8,
+  `.kofi-cup` in `shared/theme.css`).
 
 ## 3. Type
 
@@ -184,7 +189,8 @@ One line at the foot of every page, the hub and the templates: "© 2026
 Marco Barbieri. Text and figures under CC BY-NC-SA 4.0, code under MIT. If
 you find the course useful, you can support it on Ko-fi.", linked to
 `LICENSE-CONTENT.md`, `LICENSE` and `https://ko-fi.com/marcobarbieri` (in a
-new tab). The Ko-fi link is text like the others, never Ko-fi's button. Spectral 14 px, `--muted`,
+new tab). The Ko-fi link is text like the others, followed by Ko-fi's cup
+in its own colours (§2), never Ko-fi's button. Spectral 14 px, `--muted`,
 under a 1 px `--line` rule, as wide as the text column. `shared/components.js`
 adds it to any page that loads it; a page never writes its own.
 

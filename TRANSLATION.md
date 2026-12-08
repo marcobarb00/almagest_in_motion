@@ -20,23 +20,24 @@ page in English first, then its Italian translation in the same commit.
   (common.js §9). The site map (`shared/site-map.js`) does the same for
   the titles, questions, topics and origins; a page with `italian: true`
   there is linked to its `index.it.html` from the Italian pages.
-- Numbers are computed identically in both languages. The decimal comma
-  is added where they reach the screen: read-outs (`renderTex`), slider
-  values, text on a canvas (`canvasText`). A canvas label that is not a
-  number but contains one (a page number, "4.2") is drawn with
-  `ctx.fillText` or marked `words: true` as a tick.
-- The `$...$` and `$$...$$` of the HTML are typeset as written, so an
-  Italian page writes its decimal commas there by hand (`0{,}5`).
+- Numbers are computed and written identically in both languages, with
+  the decimal point (Conventions). `localNumbers` and `localTexNumbers`
+  (common.js §9) are the one place where a language could format them
+  differently, and today return the text as it is.
 - A canvas or a column sized for English words may need more room for
   the Italian ones: `tr(100, 136)` (the row names of the error ladder).
 - HTML comments and code comments stay in English.
 
 ## Conventions
 
-- **Decimal comma** everywhere in Italian: 0,5°; 365,2422 giorni; in
-  KaTeX `0{,}5` (without braces KaTeX adds a space after the comma). The
-  raised dot between thousands stays as in English (126·007 giorni).
-- Page and section numbers keep the point: pagina 2.1, §4.2, Figura 3.
+- **Decimal point** in Italian too, so that the two languages read the
+  same: 0.5°; 365.2422 giorni; in KaTeX `0.5`. The raised dot between
+  thousands is also as in English (126·007 giorni).
+- **Quotation marks** are the straight double quotes "…", as in English,
+  never « » or “ ”; a quotation inside a quotation takes '…'.
+- **Apostrophe**: the straight ', never ’ or `&#8217;`: l'equante,
+  dell'eclittica, un'eclissi. Inside `$...$` a ' is a prime (arcminute),
+  as in English.
 - **Dates**: 21 marzo 2026, il 1º giugno; months in lower case; in the
   read-outs the short months gen, feb, mar, apr, mag, giu, lug, ago, set,
   ott, nov, dic. Eras: 585 a.C., 150 d.C.; "circa" is ca.
@@ -60,10 +61,71 @@ page in English first, then its Italian translation in the same commit.
   "precede / segue", not "corre avanti", for a body ahead of its mean
   place; "osserva", not "nota", in captions; "passa il puntatore sul grafico",
   not "punta il grafico"; "osservazione", not "avvistamento"; never
-  "disuguale" for "unequal" or "uneven" (Marco, 2026-11-24): "di durata
-  diversa", "diversi fra loro", "non uniforme", "irregolare" as the
-  sentence needs (page 2.1 is "L'anno irregolare"). "Disuguaglianza"
-  stays, as the technical term (la seconda disuguaglianza della Luna).
+  "disuguale" or "disuniforme" for "unequal" or "uneven", nor
+  "variabilità" for the unevenness of a motion (Marco, 2026-11-24 and
+  2026-12-01): "di durata diversa", "diversi fra loro", "non uniforme",
+  "irregolare", "irregolarità" as the sentence needs (page 2.1 is "L'anno
+  irregolare"). The technical terms are Ptolemy's "anomalia" for the Moon
+  (la prima e la seconda anomalia) and "la grande ineguaglianza" of
+  Jupiter and Saturn; "disuguaglianza" is only the mathematical one, with
+  < or > (Marco, 2026-12-01).
+- **"Lì" only for a place**, never as a calque of the English "there"
+  (Marco, 2026-12-03). It stays for a point in space one can look from
+  or put something at ("visto da lì", "posto lì", "da lì al perigeo").
+  Otherwise name the thing: "in questo sistema" for a frame of reference,
+  "in quel punto" for a point of a curve or a value of a variable, "in
+  quegli istanti", "allora", "ai quarti" for a time or a phase, "in quella
+  pagina", "in quell'opera" for a page or a book.
+- **"Qui" only for the text itself**: "qui sotto", "qui sopra", "anche
+  qui" for this page, "da qui in poi" (Marco, 2026-12-03). Never as a
+  calque of the English "here" for a case, a value, a figure or a
+  notation: "anche in questo caso", "pari a 12°", "come in questa foto",
+  "in questa figura", "Nella formula, $d$ è…", "che qui indichiamo con
+  K" (not "(qui K)"). "Là" is not used.
+- **"Ora" as an adverb only for a step of the reasoning**: "Ora che
+  conosciamo…", "Possiamo ora controllare…" (Marco, 2026-12-03). Never
+  as a calque of the English "now" for a new setting set against the
+  previous one: "questa volta in gradi", "questa volta con l'anomalia",
+  "è invece il deferente", "diventa la distanza", "In questo modello $M$
+  è…", or no word at all where "mentre" or the context already marks
+  the contrast.
+- **"Allora" for a time, or for the consequence of a stated hypothesis**
+  (Marco, 2026-12-03): "a quel tempo", "da allora", "ed è allora che";
+  "Sia $H$…. Allora…", "Supponiamo…. Allora…". Never as a calque of the
+  English "then" placed after the verb ("è allora", "resta allora"):
+  "quindi", "così", "in questo caso", "con questa scelta", "in quel
+  momento", or "Si ottiene" before a result. "Adesso" is only the
+  simulator's button.
+- **"Poi" only for the next step in time or in a sequence** ("Poi scegli
+  Venere", "prima K, poi il pianeta", "da allora in poi") (Marco,
+  2026-12-03). Never for the English "then" that means "with this" or
+  "in turn": "Con questi valori prevede…", "la stessa legge vale anche
+  per…", or no word.
+- **"Equazione" with its full name**, as in English (WRITING.md
+  §5): "l'equazione del centro", "l'equazione dell'anomalia", "il valore
+  massimo dell'equazione del centro", "la sua equazione dell'anomalia
+  vale +1°26′"; "la massima equazione" only for Ptolemy's and
+  Hipparchus' own values (Marco, 2026-12-03). "Dunque" for a conclusion
+  drawn from the sentence before is correct and stays.
+- **"Nella pagina 2.1 abbiamo visto"**, not "La pagina 2.1 ha notato",
+  as in English (WRITING.md §5): a page "mostra", "dà", "si è chiusa
+  con"; we "troviamo", "adattiamo", "misuriamo" (Marco, 2026-12-03).
+  "Tavola" for a historical table of astronomy (le tavole di Tolomeo, le
+  *Tavole rudolfine*) and for a plate of an atlas (le tavole blu);
+  "tabella" for a table of data (the tables of this site, NASA's).
+- **"Guadagna un giro rispetto al Sole medio"**, not "sul Sole medio"; in
+  English "gains … relative to", not "gains … on" (Marco, 2026-12-03).
+- **"Andare" + participle means "must be"**: "tre numeri vanno
+  determinati" is right, but negated it forbids, so "non va mai
+  misurata" says "must never be measured". For "is never" or "need
+  not", write "non viene mai misurata", "non è necessario"
+  (Marco, 2026-12-03).
+- **"Rispetto a" for a relation** (la posizione rispetto al Sole,
+  derivare rispetto al tempo, simmetrici rispetto al mezzogiorno, indietro
+  rispetto alle stelle), never for the English "against" of a comparison:
+  a heading "L'eccentrico a confronto con il Sole reale", not "rispetto
+  al Sole reale"; "lo confrontiamo con il cielo", not "lo verifichiamo
+  rispetto al cielo" (Marco, 2026-12-03).
 - The voice is the one of WRITING.md: "noi" for the work done together,
   "tu" for what the reader does with the page.
 - Every longitude and latitude names its kind, as in English:
@@ -126,6 +188,8 @@ page in English first, then its Italian translation in the same commit.
 | crank (Ptolemy's lunar model) | manovella |
 | prosneusis | prosneusi |
 | evection, variation, annual equation | evezione, variazione, equazione annua |
+| inequality: the Moon's second, the great one of Jupiter and Saturn | seconda anomalia, grande ineguaglianza |
+| unevenness (of a motion) | irregolarità |
 | synodic / anomalistic / draconic month | mese sinodico / anomalistico / draconitico |
 | synodic period | periodo sinodico |
 | node, ascending / descending node | nodo, nodo ascendente / discendente |
@@ -138,6 +202,7 @@ page in English first, then its Italian translation in the same commit.
 | opposition, conjunction | opposizione, congiunzione |
 | retrograde motion, station | moto retrogrado, stazione |
 | loop (retrograde) | cappio |
+| retrograde arc | arco retrogrado (in quotations; otherwise "di quanto torna indietro") |
 | umbra, penumbra | ombra, penombra |
 | eclipse limits | limiti delle eclissi |
 | eclipse year, eclipse season | anno delle eclissi, stagione delle eclissi |

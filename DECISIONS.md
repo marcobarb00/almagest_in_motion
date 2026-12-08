@@ -412,17 +412,38 @@ section.
 - **The site in Italian too: a twin page `index.it.html` beside each
   page, switched by a flag at the top right.** Asked by Marco on
   2026-11-21. The twins share the page's script, styles and images;
-  the scripts pick their words with `tr()`, and the decimal comma is
-  added where numbers reach the screen, so the computations are the
-  same in both languages. The intro (Act 0) is not translated while
+  the scripts pick their words with `tr()`, and the numbers are
+  computed and written in the same way in both languages (see
+  "Decimal point and straight quotes" under Writing). The intro (Act 0) is not translated while
   Marco is writing it. Technical terms follow the Italian textbooks
   (ascensione retta, not "destra"; tempo siderale but anno sidereo),
   collected in TRANSLATION.md with the other conventions. The flags
-  keep their own colours, the one exception to the locked palette. →
+  keep their own colours, an exception to the locked palette (the
+  other is Ko-fi's cup, below). →
   TRANSLATION.md, STYLE.md §2
+- **Support on Ko-fi: a text link in the footer of every page, with
+  Ko-fi's cup.** Asked by Marco on 2026-12-07. The link is a sentence at
+  the end of the footer, in its muted style, opening in a new tab. The
+  same day Marco asked for Ko-fi's small cup beside it, in its own
+  colours, so that it is recognised at a glance: it is the second
+  exception to the locked palette, after the flags. It is Ko-fi's
+  current, rounded logo, copied into `shared/` so the site loads nothing
+  from Ko-fi; Ko-fi publishes it only as an image. Set aside: Ko-fi's button, a large
+  coloured image, and Ko-fi's floating widget, which loads a third-party
+  script on every page and covers the figures. → STYLE.md §2, §4.7,
+  `shared/components.js` §8
 
 ## Writing
 
+- **Decimal point and straight quotes in both languages.** Asked by
+  Marco on 2026-12-03, so that the English and Italian pages read the
+  same. The Italian pages had the decimal comma (0,5°, `0{,}5` in
+  KaTeX), the guillemets « » and the typographic apostrophe ’; they now
+  write 0.5°, "…" and ', as the English pages do. The raised dot between
+  thousands (126·007) was already shared. The functions that added the
+  comma at render time (`localNumbers`, `localTexNumbers`, common.js §9)
+  stay as the one place where this choice is made. → TRANSLATION.md
+  "Conventions", WRITING.md §4
 - **Every longitude and latitude names its kind** (ecliptic, geographic,
   heliocentric), even where the context seems to make it clear. Marco
   asked for it on 2026-11-03, on page 3.3, where "the Sun's longitude"
@@ -432,6 +453,15 @@ section.
   frame of page 1.2 has "the frame's longitude". A slider label such as
   "geographic latitude φ" wraps onto two lines, in a label column widened
   to 82 px on a phone so that "geographic" fits. → CLAUDE.md "Writing"
+- **"Equation" always with its full name, except in Ptolemy's own
+  values.** "The greatest equation" and the bare "equation" for $q$ are
+  the jargon of the *Almagest* and of Neugebauer; the modern reader
+  knows the full names (equation of center, of anomaly). So our own
+  computations say "the greatest value of the equation of center", "its
+  equation of anomaly", or $q_\text{max}$, and "the greatest equation"
+  stays only where the text reports what Ptolemy or Hipparchus found
+  (Marco, 2026-12-03, pages 2.1, 3.1 and 3.2, both languages). →
+  WRITING.md §5, TRANSLATION.md
 - **The voice of a good teacher writing a careful textbook.** "We" for the
   work done together, "you" for what the reader does with the page; why
   before what; no announced plans, verdict sentences or slogans. Adopted
@@ -642,6 +672,11 @@ section.
 - **The simulator's button sits beside the hub's filled link**, above the
   plate of tonight's sky, as tall and outlined in `--accent`; it is the
   only way to the simulator (Marco, 2026-11-20). → STYLE.md §4.9, index.html
+- **The hub links to Instrumentarium after the chapters**, in a section
+  of its own above the sources: a sentence and a button outlined like the
+  simulator's (Marco, 2026-12-03). The row under the opening leads into
+  this course only, so the outside site does not compete there with the
+  first page and the simulator. → STYLE.md §4.9, index.html, theme.css §14
 - **The hub's filled link leads to the first ready page**: the intro
   (0.1) once it is published, page 1.1 until then. Marco asked for the
   intro on 2026-11-20; it was published on 2026-11-22, and index.html

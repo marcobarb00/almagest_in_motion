@@ -136,7 +136,7 @@ const equationFigure = {
 			x: [0, 360],
 			y: EQUATION_RANGE,
 			xLabel: tr('anomaly M from the apogee (°)', "anomalia M dall'apogeo (°)"),
-			yLabel: tr("the Moon's equation (°)", 'equazione della Luna (°)'),
+			yLabel: tr('equation of anomaly (°)', "equazione dell'anomalia (°)"),
 			xTicks: anomalyTicks,
 			aspect: 0.5,
 			onDraw: () => this.draw()

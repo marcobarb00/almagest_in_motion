@@ -93,10 +93,10 @@
 		</p>
 
 		<!-- ============================ 1. OBSERVATION ============================ -->
-		<h2 id="observation"><span class="step">1 · Observation</span>The Moon's equation at the quarters</h2>
+		<h2 id="observation"><span class="step">1 · Observation</span>The equation of anomaly at the quarters</h2>
 
 		<p>
-			To see the discrepancy, we take the real Moon's whole equation, its
+			To see the discrepancy, we take the real Moon's whole equation of anomaly, its
 			true ecliptic longitude minus its mean ecliptic longitude, at two
 			kinds of moments: the new and full Moons, which eclipses sample, and
 			the quarters. Figure 1 plots it for each of them from 2016 to 2025,
@@ -132,7 +132,7 @@
 			full Moon and $a = 7.68^\circ$ at the quarters. The epicycle of page 3.1
 			was fitted to eclipses, so it has the smaller amplitude at every phase.
 			At the quarters of 2025 its error is about $2.8^\circ \sin M$, which has
-			the shape of the equation itself. The model has the right sign there,
+			the shape of the equation of anomaly itself. The model has the right sign there,
 			and too small a size.
 		</p>
 
@@ -203,7 +203,7 @@
 			<strong>double elongation</strong> (V 5). It is 0° at new and full Moon ($D =
 			0^\circ$ or $180^\circ$) and 180° at the quarters ($D = 90^\circ$ or
 			$270^\circ$), so the crank goes through its whole cycle twice in a
-			synodic month. The law of cosines in the triangle OCK gives the
+			synodic month. The law of cosines in the triangle OCK of Figure 2(a) gives the
 			distance $\rho = \text{OK}$:
 		</p>
 
@@ -232,8 +232,7 @@
 			Its greatest value is $\arcsin(e/\rho)$, which grows from $\arcsin e$ at
 			new and full Moon to $\arcsin\big(e/(1 - 2c)\big)$ at the quarters. At
 			new and full Moon the model is page 3.1's epicycle, so the ratio $e$
-			found from eclipses keeps its meaning. With Ptolemy's numbers the two
-			greatest equations are 5.02° and 7.66°.
+			found from eclipses keeps its meaning. With Ptolemy's numbers the equation of anomaly reaches at most 5.02° at new and full Moon and 7.66° at the quarters.
 		</p>
 
 		<!-- Figure 2: the crank, and q over two months -->
@@ -309,8 +308,7 @@
 				anomaly is counted from a different diameter of the epicycle (V 5). Its
 				<strong>mean apogee</strong>, the point from which $M$ is counted, lies on the
 				line drawn through K from a point N, on the far side of O from C, with
-				$\text{ON} = \text{OC}$. Toomer translates Ptolemy's word for this as
-				the "direction" of the epicycle.
+				$\text{ON} = \text{OC}$.
 			</p>
 			<aside>
 				<div class="note" data-origin="hipparchus"></div>
@@ -379,7 +377,7 @@
 
 		<p>
 			In Ptolemy's own example the Moon is 333.2° from the mean apogee. It is therefore 345.2° from the true apogee, and
-			its equation is $+1^\circ 26'$ (1.43°), as Ptolemy computes, where the
+			its equation of anomaly is $+1^\circ 26'$ (1.43°), as Ptolemy computes, where the
 			crank alone gives $+2^\circ 33'$ (2.55°).
 		</p>
 
@@ -491,14 +489,14 @@
 		<p>
 			At the mean quarters the epicycle's center K is at the eccentric's
 			perigee G, nearest the Earth, so the size of the eccentric has its
-			greatest effect there. The greatest equation $q_\text{max}$ is seen
+			greatest effect there. The greatest value of the equation of anomaly, $q_\text{max}$, is seen
 			where the line from O touches the epicycle, so, as in section 2,
 		</p>
 
 		$$\sin q_\text{max} = \frac{r}{\text{OG}}.$$
 
 		<p>
-			The greatest equation at the quarters therefore gives OG, then the
+			Measured at the quarters, $q_\text{max}$ therefore gives OG, then the
 			eccentric's radius, half of OA + OG, and finally its offset OC, which is
 			$c$ where OA = 1.
 		</p>
@@ -507,19 +505,18 @@
 			The direction of the epicycle turns the anomaly by an angle that
 			vanishes at new and full Moon and at the quarters (section 2), and is
 			largest between them, near the octants. It shows most there when the
-			Moon is near the apogee or the perigee of its epicycle, where the
-			equation changes fastest with the anomaly. We keep Ptolemy's choice for
+			Moon is near the apogee or the perigee of its epicycle, where $q$ changes fastest with the anomaly. We keep Ptolemy's choice for
 			it, ON = OC, rather than fit it, so that the octants remain a fair
 			test.
 		</p>
 
 		<p>
-			We keep everything page 3.1 fitted, including its epicycle, and take the
+			We keep everything we fitted on page 3.1, including its epicycle, and take the
 			mean Sun of page 1.3 for $D$, so the only parameter left is $c$. Fitted
 			by least squares to the quarters of 2025, it comes out at 0.1769, which
-			makes the greatest equation at the quarters 7.51°, against the 7.68°
+			makes $q_\text{max}$ at the quarters 7.51°, against the 7.68°
 			the reference Moon shows there (section 1). The difference comes from
-			the epicycle of page 3.1, whose equation at new and full Moon is a
+			the epicycle of page 3.1, whose equation of anomaly at new and full Moon is a
 			little small, and the fit keeps the ratio between the two phases.
 		</p>
 
@@ -756,18 +753,21 @@
 
 		<div class="exercise" data-kind="compute">
 			<p>
-				From the epicycle of 5.25 where OA = 60 and the greatest equation of
-				7⅔° at the quarters, find Ptolemy's eccentric: OG, the radius and OC.
-				Then, with his values OG = 39.37 and OC = 10.32, find the greatest and
-				the least distance of the Moon and their ratio. Ptolemy makes OA = 59
-				Earth radii (V 13): convert the two distances. If the Moon measures
-				31⅓′ at its greatest distance (V 14), what should it measure at its
-				least? Compare with the real Moon in Figure 5.
+				(a) From the epicycle of 5.25 where OA = 60 and the greatest
+				equation of 7⅔° at the quarters, find Ptolemy's eccentric: OG, the
+				radius and OC. (b) With his values, OG = 39.37 and OC = 10.32, find
+				the greatest and the least distance of the Moon and their ratio.
+				Ptolemy makes OA = 59 Earth radii (V 13): convert the two distances.
+				(c) If the Moon measures 31⅓′ at its greatest distance (V 14), what
+				should it measure at its least? Compare with the real Moon in Figure
+				5.
 			</p>
 			<details class="hint">
 				<p>
-					The greatest distance is OA plus the epicycle's radius; the least is
-					OG minus it.
+					(a) At the quarters the center of the epicycle is at G, so $q_\text{max}$ there is $\arcsin(5.25/\text{OG})$, and A and G
+					are the two ends of a diameter of the eccentric. (b) The greatest
+					distance is OA plus the epicycle's radius; the least is OG minus
+					it.
 				</p>
 			</details>
 			<details class="answer">
@@ -846,17 +846,23 @@
 
 		<div class="exercise" data-kind="break">
 			<p>
+				Seen from the Earth's surface, the Moon is lower in the sky than it
+				would be from the Earth's center, by an angle $p$ called the
+				parallax. In the triangle of the Earth's center, the observer and
+				the Moon, the law of sines gives $\sin p = \sin z'/d$, with $z'$ the
+				measured zenith distance (90° minus the altitude) and $d$ the Moon's
+				distance in Earth radii.
+			</p>
+			<p>
 				On 1 October 135, near the first quarter, Ptolemy measured the
-				Moon's zenith distance at Alexandria as 50°55′ (50.92°), where
-				his model, with the Moon's ecliptic latitude, put its position
-				as seen from the Earth's center at 49°48′ (49.80°) (V 13). He
-				took the difference, 67′, as the Moon's parallax, $\sin p = \sin
-				z'/d$ with $z'$ the measured zenith distance and $d$ the
-				distance in Earth radii. Find $d$. His model put the Moon at
-				40.42 where OA = 60: what does OA become in Earth radii? The
-				reference Moon was then 385·409 km from the Earth's center, 60.4
-				Earth radii. What parallax should he have measured, and what
-				does his measurement say about his model?
+				Moon's zenith distance at Alexandria as 50°55′ (50.92°), where his
+				model, with the Moon's ecliptic latitude, put it at 49°48′ (49.80°)
+				as seen from the Earth's center (V 13). He took the difference, 67′,
+				as the parallax. (a) Find $d$. (b) His model put the Moon at 40.42
+				where OA = 60: what does OA become in Earth radii? (c) The reference
+				Moon was then 385·409 km from the Earth's center, 60.4 Earth radii.
+				What parallax should he have measured, and how does the distance he
+				found compare with the real one?
 			</p>
 			<details class="hint">
 				<p>

@@ -486,7 +486,7 @@ title('Exercise 3: the parallax of 61 Cygni');
 	const lon = Ephem.equatorialToEcliptic(eq.ra, eq.dec, Ephem.meanObliquity(jd)).lon;
 
 	console.log(
-		`distance 1 / ${f(PARALLAX, 5)}″ = ${f(ARCSEC_PER_RADIAN / PARALLAX, 0)} au = ${f(ARCSEC_PER_RADIAN / PARALLAX / AU_PER_LIGHT_YEAR, 2)} light years`
+		`distance 1 / ${f(PARALLAX, 6)}″ = ${f(ARCSEC_PER_RADIAN / PARALLAX, 0)} au = ${f(ARCSEC_PER_RADIAN / PARALLAX / AU_PER_LIGHT_YEAR, 2)} light years`
 	);
 	console.log(`greatest shifts along the ecliptic: east on ${sunAt(lon + 90)}, west on ${sunAt(lon - 90)}`);
 	console.log(`aberration's: on ${sunAt(lon)} and ${sunAt(lon + 180)}`);

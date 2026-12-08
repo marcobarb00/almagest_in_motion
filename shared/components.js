@@ -47,7 +47,7 @@
 	 5. Margin notes (origins, detours), exercises, figure numbers
 	 6. Previous / next navigation
 	 7. Hub
-	 8. Footer: copyright and licences
+	 8. Footer: copyright, licences and support
 	 9. Language switch: the flag of the other language
 	10. Analytics: GoatCounter on the published site
 	11. Entry point
@@ -664,22 +664,43 @@ const Site = (function () {
 	}
 
 	/* ======================================================================
-	   8. FOOTER: COPYRIGHT AND LICENCES
+	   8. FOOTER: COPYRIGHT, LICENCES AND SUPPORT
 	   One line at the foot of every page that loads this file (the
 	   articles, the hub and the templates): the copyright and the two
-	   licences, linked to their files. GitHub Pages serves .md files and
-	   LICENSE as raw text, so the links open them on GitHub, rendered.
+	   licences, linked to their files, then the Ko-fi page where readers
+	   can support the course. GitHub Pages serves .md files and LICENSE
+	   as raw text, so the links open them on GitHub, rendered. The Ko-fi
+	   link is plain text in the footer's style, not Ko-fi's button or
+	   widget (DECISIONS.md, "Look"), and opens in a new tab so the reader
+	   keeps the course open. Ko-fi's cup follows the link, in its own
+	   colours like the flags (STYLE.md §2).
 	   ====================================================================== */
 
 	const REPOSITORY = 'https://github.com/marcobarb00/almagest_in_motion/blob/main/';
+
+	const KOFI = 'https://ko-fi.com/marcobarbieri';
+
+	/* The attributes of a link that leaves the site for another one. */
+	const EXTERNAL = 'target="_blank" rel="noopener"';
+
+	/* Ko-fi's cup, the logo in its current, rounded form, copied from
+	   storage.ko-fi.com/cdn/logomarkLogo.png (Ko-fi publishes it as an
+	   image only). Drawn at the height of the footer's text (theme.css
+	   §11), so the 161 x 130 px image stays sharp on any screen; the link
+	   already says "Ko-fi", so the image has an empty alt. */
+	const KOFI_CUP = `<img class="kofi-cup" src="${href('shared/kofi-cup.png')}" alt="" width="161" height="130">`;
 
 	const FOOTER_TEXT =
 		'© 2026 Marco Barbieri. ' +
 		tr(
 			`Text and figures under <a href="${REPOSITORY}LICENSE-CONTENT.md">CC BY-NC-SA 4.0</a>, ` +
-				`code under <a href="${REPOSITORY}LICENSE">MIT</a>.`,
+				`code under <a href="${REPOSITORY}LICENSE">MIT</a>. ` +
+				`If you found the course useful, you can ` +
+				`<a href="${KOFI}" ${EXTERNAL}>support me on Ko-fi${KOFI_CUP}</a>.`,
 			`Testi e figure con licenza <a href="${REPOSITORY}LICENSE-CONTENT.md">CC BY-NC-SA 4.0</a>, ` +
-				`codice con licenza <a href="${REPOSITORY}LICENSE">MIT</a>.`
+				`codice con licenza <a href="${REPOSITORY}LICENSE">MIT</a>. ` +
+				`Se il corso ti è stato utile, puoi ` +
+				`<a href="${KOFI}" ${EXTERNAL}>sostenermi su Ko-fi${KOFI_CUP}</a>.`
 		);
 
 	/* Add the footer once, at the end of the page container. */
@@ -706,8 +727,8 @@ const Site = (function () {
 	   linked to the translation; a page without one (the intro, for now)
 	   gets no flag. The link keeps the section the reader is in: the ids of
 	   the headings, figures and exercises are the same in both languages.
-	   The flags keep their own colours, the one exception to the palette
-	   (STYLE.md §2, DECISIONS.md).
+	   The flags keep their own colours, an exception to the palette with
+	   Ko-fi's cup in the footer (STYLE.md §2, DECISIONS.md).
 	   ====================================================================== */
 
 	/* The two flags, drawn at 16 px of height (theme.css §3). */

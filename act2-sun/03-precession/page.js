@@ -607,7 +607,7 @@ const testFigure = {
 		});
 
 		stars.addModel({
-			label: tr("uniform precession, $p = 50.28''$ a year", "precessione uniforme, $p = 50{,}28''$ all'anno"),
+			label: tr("uniform precession, $p = 50.28''$ a year", "precessione uniforme, $p = 50.28''$ all'anno"),
 			short: tr('uniform precession', 'precessione uniforme'),
 			color: COL.earth,
 			fn: Precession.make(MODEL, spicaNow.lon)
@@ -632,7 +632,7 @@ const testFigure = {
 			fn: SolarEccentric.make(SolarEccentric.FIT_2026)
 		});
 		sun.addModel({
-			label: tr('moving apogee, 1.751° a century', 'apogeo in moto, 1,751° per secolo'),
+			label: tr('moving apogee, 1.751° a century', 'apogeo in moto, 1.751° per secolo'),
 			short: tr('moving apogee', 'apogeo in moto'),
 			color: COL.deferent,
 			fn: SolarEccentric.make(SolarEccentric.MOVING_2026)

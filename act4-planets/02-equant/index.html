@@ -78,7 +78,7 @@
 	<article>
 
 		<p class="lead">
-			Page 4.1 left Mars with loops of one size, where the real planet goes
+			At the end of page 4.1 Mars had loops of one size, where the real planet goes
 			back almost twice as far in one part of the zodiac as in the opposite
 			part. To follow it, the epicycle has to move unevenly round the
 			zodiac, and come nearer to the Earth in some parts than in others.
@@ -288,28 +288,27 @@
 
 		<p>
 			We call OC and OQ the <strong>offsets</strong>, the distances of the two points
-			from the Earth. They are small beside the radius of the circle, 1: about
-			0.1 and 0.2 for Mars. To first order in the offsets we keep the terms
+			from the Earth. For Mars they are about 0.1 and 0.2, small beside the
+			radius of the circle, which is 1. To first order in the offsets we keep the terms
 			proportional to one offset and drop the squares and the products of
 			two, which are about ten times smaller again, as on page 3.2.
 		</p>
 
 		<p>
-			<strong>Direction:</strong><br>
-			Q lies on the line from O towards A, between them, so seen from Q the
-			Earth lies opposite the apogee. In the triangle OQK the angle at Q is
-			therefore $180^\circ - M$.
-			The angle at K is the difference between the directions of QK and OK, $\bar\lambda$ and
-			$\bar\lambda + q$, so it is $-q$. The law of sines in the triangle OQK
-			gives
+			To find the direction of K we use the triangle OQK of Figure 3(a), below. Q
+			lies between O and the apogee A, on the line that joins them. Seen from Q the Earth therefore lies
+			opposite the apogee, and in the triangle OQK the angle at Q is $180^\circ
+			- M$. The angle at K is the difference between the directions of QK
+			and OK, $\bar\lambda$ and $\bar\lambda + q$, so it is $-q$. The law
+			of sines in the triangle OQK gives
 		</p>
 
 		$$\sin(-q) = \frac{\text{OQ}\,\sin(180^\circ - M)}{\rho} = \frac{\text{OQ}\,\sin M}{\rho}.$$
 
 		<p>
 			The right side is already proportional to OQ, so to first order $\rho$
-			can be taken as 1 and $\sin(-q)$ as $-q$, in radians: $q \approx
-			-\text{OQ}\sin M$. As K goes round, $M$ grows at the rate $n$, so the
+			can be taken as 1 and $\sin(-q)$ as $-q$, in radians, which gives $q
+			\approx -\text{OQ}\sin M$. As K goes round, $M$ grows at the rate $n$, so the
 			direction of K, $\bar\lambda + q$, changes at
 		</p>
 
@@ -323,45 +322,50 @@
 			motion seen from farther away looks slower.
 		</p>
 
-		<p>
-			<strong>Distance:</strong><br>
-			Drop a perpendicular from C onto the line QK, and
-			call its foot H. Seen from Q, C lies opposite to the apogee at the
-			distance CQ = OQ − OC, so the segment QC makes the angle $180^\circ -
-			M$ with QK. It therefore has the length $\text{CQ}\sin M$ across the
-			line, the perpendicular CH, and $-\text{CQ}\cos M$ along it, from Q
-			towards K: H lies at $-\text{CQ}\cos M$ from Q, and $\text{HK} =
-			\text{QK} + \text{CQ}\cos M$. Figure 3(a) draws the right triangle
-			CHK.
-		</p>
-
-		<!-- Figure 3: the perpendiculars onto QK, the two right triangles (static) -->
+		<!-- Figure 3: the triangle OQK and the perpendiculars onto QK (static) -->
 		<figure class="fig">
 			<div class="frame">
 				<div class="panels">
+					<div class="panel-full">
+						<p class="panel-title">(a) the triangle OQK, for the direction of K</p>
+						<canvas id="perp-direction"></canvas>
+					</div>
 					<div>
-						<p class="panel-title">(a) the triangle CHK: QK</p>
+						<p class="panel-title">(b) the triangle CHK, for QK</p>
 						<canvas id="perp-center"></canvas>
 					</div>
 					<div>
-						<p class="panel-title">(b) the triangle OGK: the distance ρ</p>
+						<p class="panel-title">(c) the triangle OGK, for the distance ρ</p>
 						<canvas id="perp-earth"></canvas>
 					</div>
 				</div>
 			</div>
 			<figcaption>
-				Compare the two shaded right triangles. In each, the short leg is an
-				offset times $\sin M$, and the long leg lies along the line QK, longer
-				than QK by the offset times $\cos M$, since the foot falls behind Q.
-				Drawn with offsets three times Mars' and $M$ = 60°.
+				In (a), find the two angles that the law of sines uses, $180^\circ -
+				M$ at Q and $-q$ at K. Then compare the shaded right triangles of (b)
+				and (c). In each, the short leg is an offset times $\sin M$, and the
+				long leg lies along the line QK, longer than QK by the offset times
+				$\cos M$, since the foot falls behind Q. Drawn with offsets three
+				times Mars' and $M$ = 60°.
 			</figcaption>
 		</figure>
 
 		<p>
+			To find the distance of K, drop a perpendicular from C onto the line
+			QK, and call its foot H. Seen from Q, C lies opposite the apogee at the
+			distance CQ = OQ − OC, so the segment QC makes the angle $180^\circ -
+			M$ with QK. Its projection across the line is the perpendicular CH,
+			of length $\text{CQ}\sin M$, and its projection along the line, from
+			Q towards K, is $-\text{CQ}\cos M$. So H lies at $-\text{CQ}\cos M$
+			from Q, and $\text{HK} = \text{QK} + \text{CQ}\cos M$. Figure 3(b)
+			draws the right triangle CHK.
+		</p>
+
+		<p>
 			CHK is a right triangle whose hypotenuse CK is the radius, 1, and whose
-			short leg CH is $\text{CQ}\sin M$. Pythagoras gives the long leg HK,
-			and since $\text{QK} = \text{HK} - \text{CQ}\cos M$, it gives QK too, both
-			exactly:
+			short leg CH is $\text{CQ}\sin M$. Pythagoras gives the long leg HK
+			exactly, and since $\text{QK} = \text{HK} - \text{CQ}\cos M$, it gives
+			QK exactly too
 		</p>
 
 		$$\text{HK} = \sqrt{1 - \text{CQ}^2\sin^2 M}, \qquad \text{QK} = \sqrt{1 - \text{CQ}^2\sin^2 M} - \text{CQ}\cos M.$$
@@ -388,7 +392,7 @@
 			QK has the length $\text{OQ}\sin M$, and its foot G lies at
 			$-\text{OQ}\cos M$ from Q, so that $\text{GK} = \text{QK} + \text{OQ}\cos
 			M$. In the right
-			triangle OGK of Figure 3(b) the hypotenuse is OK, and Pythagoras gives,
+			triangle OGK of Figure 3(c) the hypotenuse is OK, and Pythagoras gives,
 			exactly,
 		</p>
 
@@ -434,7 +438,7 @@
 		</div>
 
 		<p>
-			So OC = $e$, OQ = $2e$ and CQ = $e$. The two right triangles above
+			So OC = $e$, OQ = $2e$ and CQ = $e$. The two right triangles of Figure 3(b) and (c)
 			give everything exactly, without dropping anything. The first gives QK,
 			of the same form as the distance of the crank on page 3.2. In the
 			second, with hypotenuse OK, the angle at K is $-q$, between the leg
@@ -505,7 +509,6 @@
 			2.3. Figure 4 draws the whole model, with the epicycle, over the years
 			of the fit.
 		</p>
-
 
 		<!-- Figure 4: the whole model, deferent, equant and epicycle; date, two views -->
 		<figure class="fig">
@@ -791,8 +794,9 @@
 			<div class="row">
 				<p>
 					Ptolemy observed three oppositions of Mars "as accurately as
-					possible, using the astrolabe instruments", in AD 130, 135 and 139
-					(X 7). The oppositions show K from the Earth, while the uniform
+					possible, using the astrolabe instruments", the armillary spheres he
+					describes in V 1, in AD 130, 135 and 139 (X 7). The oppositions show K
+					from the Earth, while the uniform
 					motion is about the equant, so he first took the center of the
 					deferent to be the equant (<em>HAMA</em> p. 174), then corrected
 					the arcs between the oppositions and computed twice more. He found
@@ -940,7 +944,7 @@
 		</p>
 
 		<p>
-			So the model needs the Sun's own unevenness in the epicycle of Mars. In
+			So the model needs the Sun's non-uniform motion in the epicycle of Mars. In
 			Ptolemy's models the epicycles of Mars, Jupiter and Saturn all keep
 			step with the mean Sun, and the centers of the epicycles of Venus and
 			Mercury move with it (page 4.1). Why a planet's motion should be
@@ -952,37 +956,43 @@
 
 		<div class="exercise" data-kind="derive">
 			<p>
-				Expand the equant and Kepler's ellipse to second order in $e$ and
-				compare them term by term. For the ellipse, with $M$ and the eccentric
-				anomaly $E$ (not page 2.2's equation of time) counted from the apogee, the point is at $(e + \cos E,\
-				\sqrt{1 - e^2}\,\sin E)$ from the focus O, its distance is $1 + e\cos
-				E$, and the area law gives Kepler's equation $M = E + e\sin E$. Then
-				find the greatest differences for Mars, $e$ = 0.1005, and for the Sun,
+				Derive the rows of the equant and of Kepler's ellipse in the table
+				of section 2, the expansions of their directions and distances to
+				second order in $e$. For the ellipse, with $M$ and the eccentric
+				anomaly $E$ (not page 2.2's equation of time) counted from the
+				apogee, the point is at $(e + \cos E,\ \sqrt{1 - e^2}\,\sin E)$ from
+				the focus O, its distance is $1 + e\cos E$, and the area law gives
+				Kepler's equation $M = E + e\sin E$.
+			</p>
+			<p>
+				(a) Expand the equant. (b) Expand the ellipse. (c) Find the greatest
+				differences between the two for Mars, $e$ = 0.1005, and for the Sun,
 				$e$ = 0.0167, and compare page 2.1's eccentric.
 			</p>
 			<details class="hint">
 				<p>
-					Invert Kepler's equation to $E \approx M - e\sin M + \tfrac12
-					e^2\sin 2M$. The direction of the point from O is $E - e\sin E +
-					\tfrac14 e^2\sin 2E$ to second order (Fitzpatrick (4.21), counted
-					there from the perigee). For the equant, expand QK first, then use
-					$\arctan x \approx x$, which is enough to second order.
+					(a) Expand QK of section 2 first, with CQ = $e$, then use $\arctan x
+					\approx x$, which is enough to second order. (b) Invert Kepler's
+					equation to $E \approx M - e\sin M + \tfrac12 e^2\sin 2M$. The
+					direction of the point from O is $E - e\sin E + \tfrac14 e^2\sin
+					2E$ to second order (Fitzpatrick (4.21), counted there from the
+					perigee).
 				</p>
 			</details>
 			<details class="answer">
 				<p>
-					Equant: $\text{QK} = 1 - e\cos M - \tfrac12 e^2\sin^2 M$. Then
+					(a) Equant: $\text{QK} = 1 - e\cos M - \tfrac12 e^2\sin^2 M$. Then
 					$q = -\arctan\big(2e\sin M/(\text{QK} + 2e\cos M)\big)$ with
 					$\text{QK} + 2e\cos M \approx 1 + e\cos M$ gives $q \approx -2e\sin
 					M\,(1 - e\cos M) = -2e\sin M + e^2\sin 2M$. For the distance, the
-					right triangle OGK of Figure 3 gives $\rho^2 = 4e^2\sin^2 M +
+					right triangle OGK of Figure 3(c) gives $\rho^2 = 4e^2\sin^2 M +
 					(\text{QK} + 2e\cos M)^2$, and to second order $\text{QK} + 2e\cos M
 					\approx 1 + e\cos M - \tfrac12 e^2\sin^2 M$, so $\rho^2 \approx (1 +
 					e\cos M)^2 + 3e^2\sin^2 M$, whose root is $1 + e\cos M + \tfrac32
 					e^2\sin^2 M$.
 				</p>
 				<p>
-					Ellipse: $E \approx M - e\sin M + \tfrac12 e^2\sin 2M$. The direction
+					(b) Ellipse: $E \approx M - e\sin M + \tfrac12 e^2\sin 2M$. The direction
 					from O, $\operatorname{atan2}\big(\sqrt{1 - e^2}\sin E,\ e + \cos
 					E\big)$, is to
 					second order $E - e\sin E + \tfrac14 e^2\sin 2E$. With $\sin E
@@ -991,7 +1001,7 @@
 					distance $1 + e\cos E$ is $1 + e\cos M + e^2\sin^2 M$.
 				</p>
 				<p>
-					The equant less the ellipse is $-\tfrac14 e^2\sin 2M$ in direction
+					(c) The equant less the ellipse is $-\tfrac14 e^2\sin 2M$ in direction
 					and $\tfrac12 e^2\sin^2 M$ in distance. For Mars, $e^2/4$ is 8.7′ and
 					the exact greatest difference 10.5′; the distance differs by at most
 					0.0050. Page 2.1's eccentric, $q = -2e\sin M + 2e^2\sin 2M$, differs
@@ -1004,19 +1014,23 @@
 
 		<div class="exercise" data-kind="compute">
 			<p>
-				Redo Ptolemy's computation of X 7. His three oppositions of Mars were
-				at Gemini 21° (81°), Leo 28° 50′ (148.833°) and Sagittarius 2° 34′
-				(242.567°), and between them the mean longitude advanced 81° 44′
-				(81.733°) and 95° 28′ (95.467°). With OC = $e$ and OQ = $2e$, find $2e$
-				and the apogee, first to first order, then exactly.
+				Redo the first step of Ptolemy's computation of X 7. His three
+				oppositions of Mars were at Gemini 21° (81°), Leo 28° 50′ (148.833°)
+				and Sagittarius 2° 34′ (242.567°), and between them the mean ecliptic
+				longitude advanced 81° 44′ (81.733°) and 95° 28′ (95.467°). With OC
+				= $e$ and OQ = $2e$, find $2e$ and the apogee to first order, and compare them with Ptolemy's final
+				values, 12 where the deferent is 60 and Cancer 25° 30′ (115.5°). Why
+				does the first order miss them? With a computer at hand, you can
+				then solve the three exact equations by Newton's method.
 			</p>
 			<details class="hint">
 				<p>
 					To first order the direction of K is $\bar\lambda - X\sin\bar\lambda
 					+ Y\cos\bar\lambda$ (in radians), with $X = 2e\cos\lambda_A$ and $Y =
 					2e\sin\lambda_A$. Subtract the equations of neighbouring oppositions,
-					and put the observed longitudes in the sines and cosines. For the
-					exact solution use Newton's method on the three equations.
+					and put the observed longitudes in the sines and cosines. To see
+					why the first order misses, compare the observed longitudes with
+					the mean ones, $q$ apart.
 				</p>
 			</details>
 			<details class="answer">
@@ -1029,7 +1043,9 @@
 				<p>
 					The first order puts the observed longitudes where the mean ones
 					belong, and at Ptolemy's three oppositions the two differ by $q$, up
-					to 8.6°: too much for an eccentricity of 0.2. Newton's method on the
+					to 8.6°: too much for an eccentricity of 0.2. Ptolemy therefore
+					corrected the longitudes and repeated the computation.
+					Newton's method on the
 					three exact equations, unknowns $e$, $\lambda_A$ and $\bar\lambda$ at
 					the third opposition, converges to $2e$ = 0.20001, 12.000 where the
 					deferent is 60, and the apogee at 115.49°, Cancer 25° 30′, Ptolemy's

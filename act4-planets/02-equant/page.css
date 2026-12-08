@@ -42,11 +42,18 @@ figure.fig .ctl {
 
 #jobs-canvas,
 #planet-canvas,
+#perp-direction,
 #perp-center,
 #perp-earth,
 #kepler-canvas {
 	display: block;
 	margin: 0 auto;
+}
+
+/* Figure 3: panel (a) has the first row to itself, (b) and (c) share the
+   second. */
+.panels .panel-full {
+	grid-column: 1 / -1;
 }
 
 /* ==========================================================================

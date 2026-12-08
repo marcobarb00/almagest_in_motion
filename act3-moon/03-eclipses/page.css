@@ -41,6 +41,12 @@ button.play {
 	margin: 0 auto;
 }
 
+/* Figure 4: the two drawings one above the other, on the whole width of
+   the frame, so that each is large enough to read. */
+.panels.stacked {
+	grid-template-columns: minmax(0, 1fr);
+}
+
 /* Panel (c) runs under the two drawings and their sliders, the width of
    the frame. */
 #limits-plot {

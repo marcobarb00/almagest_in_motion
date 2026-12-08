@@ -465,14 +465,16 @@ const jobsFigure = {
 };
 
 /* ==========================================================================
-   3. FIGURE 3: THE PERPENDICULARS ONTO QK
-   Static, for the derivation of the first-order distance: two panels of
-   the same part of the deferent, at offsets three times Mars' (OC = 0.3,
-   OQ = 0.6) and M = 60°, so that the feet of the perpendiculars fall
-   clearly behind Q. (a) the right triangle C H K, hypotenuse the radius
-   CK = 1, short leg CQ sin M; (b) the right triangle O G K, hypotenuse
-   OK = rho, short leg OQ sin M. Both drawn in the frame of the apsidal
-   line, the apogee to the right.
+   3. FIGURE 3: THE TRIANGLE OQK AND THE PERPENDICULARS ONTO QK
+   Static, for the derivations of the first-order direction and distance:
+   three panels of the same part of the deferent, at offsets three times
+   Mars' (OC = 0.3, OQ = 0.6) and M = 60°, so that the angles can be seen
+   and the feet of the perpendiculars fall clearly behind Q. (a) the
+   triangle O Q K of the law of sines, with its angles 180° - M at Q and
+   -q at K; (b) the right triangle C H K, hypotenuse the radius CK = 1,
+   short leg CQ sin M; (c) the right triangle O G K, hypotenuse OK = rho,
+   short leg OQ sin M. All drawn in the frame of the apsidal line, the
+   apogee to the right.
    ========================================================================== */
 
 const PERPENDICULAR_OFFSETS = { center: 0.3, equant: 0.6 };
@@ -482,21 +484,25 @@ const PERPENDICULAR_M = 60;
    just left of the Earth to the apogee, and up to K. */
 const PERPENDICULAR_VIEW = { x0: -0.12, y0: -0.47, span: 1.5 };
 
-/* The size of the right-angle mark and the radius of the angle M (px). */
+/* The size of the right-angle mark, the radius of the angle M, and the
+   radii of the angles 180° - M at Q and -q at K in panel (a) (px). */
 const RIGHT_ANGLE_MARK = 9;
 const PERPENDICULAR_ARC = 24;
+const DIRECTION_ARC_Q = 34;
+const DIRECTION_ARC_K = 46;
 
 const perpendicularFigure = {
 	panels: [],
 
 	init() {
 		this.panels = [
+			{ id: 'perp-direction', from: 'O', direction: true, hypotenuse: 'ρ', leg: 'OQ' },
 			{ id: 'perp-center', from: 'C', foot: 'H', hypotenuse: '1', leg: tr('CQ sin M', 'CQ sen M') },
 			{ id: 'perp-earth', from: 'O', foot: 'G', hypotenuse: 'ρ', leg: tr('OQ sin M', 'OQ sen M') }
 		].map(panel => {
 			const owner = Object.assign({ labels: new LabelPlacer() }, panel);
 
-			owner.draw = () => this.drawPanel(owner);
+			owner.draw = () => (owner.direction ? this.drawDirection(owner) : this.drawPanel(owner));
 			squareCanvas(owner, byId(panel.id), 380, 10);
 			owner.draw();
 
@@ -529,6 +535,102 @@ const perpendicularFigure = {
 		};
 	},
 
+	/* The screen points of the construction for a panel, and its scale
+	   (px per unit of the deferent's radius). */
+	screenPoints(owner) {
+		const view = PERPENDICULAR_VIEW;
+		const scale = (2 * owner.R) / view.span;
+		const left = owner.cx - owner.R;
+		const top = owner.cy - owner.R;
+		const at = p => ({ x: left + scale * (p[0] - view.x0), y: top + scale * (view.y0 + view.span - p[1]) });
+		const p = this.points(owner.from);
+
+		return { at, scale, pt: Object.fromEntries(Object.entries(p).map(([name, value]) => [name, at(value)])) };
+	},
+
+	/* Panel (a): the triangle O Q K. Its sides OQ (an offset) and OK
+	   (rho), and its angles 180° - M at Q and -q at K, the two of the law
+	   of sines; the angle M at Q, as in the other panels. */
+	drawDirection(owner) {
+		const ctx = owner.ctx;
+
+		if (!ctx) {
+			return;
+		}
+
+		const view = PERPENDICULAR_VIEW;
+		const { at, scale, pt } = this.screenPoints(owner);
+		const M = PERPENDICULAR_M;
+		const screenAngle = (a, b) => atan2d(a.y - b.y, b.x - a.x); // counted anticlockwise
+		const toQ = screenAngle(pt.K, pt.Q);
+		const toO = screenAngle(pt.K, pt.O);
+
+		ctx.clearRect(0, 0, owner.width, owner.width);
+		owner.labels.begin({ x0: 0, y0: 0, x1: owner.width, y1: owner.width });
+		ctx.save();
+		ctx.beginPath();
+		ctx.rect(0, 0, owner.width, owner.width);
+		ctx.clip();
+
+		// the deferent, faint, and the line of the apsides to the apogee
+		ctx.globalAlpha = 0.45;
+		circle(ctx, pt.C, scale, { color: COL.deferent, width: 2 });
+		ctx.globalAlpha = 1;
+		segment(ctx, at([view.x0, 0]), pt.A, { color: COL.muted, width: 1, dash: [2, 4] });
+
+		// the triangle, shaded, and its three sides
+		ctx.fillStyle = withAlpha(COL.epicycle, 0.12);
+		ctx.beginPath();
+		ctx.moveTo(pt.O.x, pt.O.y);
+		ctx.lineTo(pt.Q.x, pt.Q.y);
+		ctx.lineTo(pt.K.x, pt.K.y);
+		ctx.closePath();
+		ctx.fill();
+		segment(ctx, pt.Q, pt.K, { color: COL.ink, width: 1.6 });
+		segment(ctx, pt.O, pt.Q, { color: COL.epicycle, width: 2.2 });
+		segment(ctx, pt.O, pt.K, { color: COL.planet, width: 2.2 });
+
+		// the angles: M at Q, 180° - M at Q inside the triangle, -q at K
+		screenArc(ctx, pt.Q, PERPENDICULAR_ARC, 0, M, { color: COL.ink, width: 1.5 });
+		screenArc(ctx, pt.Q, DIRECTION_ARC_Q, M, 180, { color: COL.epicycle, width: 1.5 });
+		screenArc(ctx, pt.K, DIRECTION_ARC_K, Math.min(toQ, toO), Math.max(toQ, toO), {
+			color: COL.planet,
+			width: 1.5
+		});
+
+		// C is left out: the direction needs only O, Q and K
+		['O', 'Q', 'K'].forEach(name => {
+			const color = name === 'O' ? COL.earth : COL.ink;
+
+			drawDot(ctx, pt[name].x, pt[name].y, name === 'O' ? 6 : 3.5, color);
+		});
+		drawDot(ctx, pt.A.x, pt.A.y, 3, COL.muted);
+		ctx.restore();
+
+		// the labels: the points, the sides on their outer side, the angles
+		// in the middle of their arcs
+		const middle = (a, b) => ({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 });
+
+		labelOutside(ctx, 'O', pt.O, 7, 270, COL.earth, owner.labels);
+		labelOutside(ctx, 'Q', pt.Q, 4, 290, COL.ink, owner.labels);
+		labelOutside(ctx, 'A', pt.A, 4, -40, COL.muted, owner.labels);
+		labelOutside(ctx, 'K', pt.K, 4, M, COL.ink, owner.labels);
+		centeredLabel(ctx, 'M', towards(pt.Q, M / 2, PERPENDICULAR_ARC + 10), COL.ink, owner.labels);
+		centeredLabel(ctx, '180° − M', towards(pt.Q, (M + 180) / 2, DIRECTION_ARC_Q + 24), COL.epicycle, owner.labels);
+		centeredLabel(ctx, '−q', towards(pt.K, (toQ + toO) / 2, DIRECTION_ARC_K + 12), COL.planet, owner.labels);
+		labelOutside(ctx, owner.leg, middle(pt.O, pt.Q), 12, 270, COL.epicycle, owner.labels, 'symbol');
+		labelOutside(
+			ctx,
+			owner.hypotenuse,
+			middle(pt.O, pt.K),
+			4,
+			screenAngle(pt.O, pt.K) + 90,
+			COL.planet,
+			owner.labels,
+			'symbol'
+		);
+	},
+
 	drawPanel(owner) {
 		const ctx = owner.ctx;
 
@@ -537,12 +639,7 @@ const perpendicularFigure = {
 		}
 
 		const view = PERPENDICULAR_VIEW;
-		const scale = (2 * owner.R) / view.span;
-		const left = owner.cx - owner.R;
-		const top = owner.cy - owner.R;
-		const at = p => ({ x: left + scale * (p[0] - view.x0), y: top + scale * (view.y0 + view.span - p[1]) });
-		const p = this.points(owner.from);
-		const pt = Object.fromEntries(Object.entries(p).map(([name, value]) => [name, at(value)]));
+		const { at, scale, pt } = this.screenPoints(owner);
 		const M = PERPENDICULAR_M;
 
 		ctx.clearRect(0, 0, owner.width, owner.width);
@@ -668,7 +765,7 @@ const OPPOSITION_NEAR = 2333;
    and for Mars, where O, C and Q are a few pixels apart, beyond O and the
    labels of O, C and Q, so that the arc and M stay clear of them. */
 const EQUANT_VIEWS = {
-	[tr('e = 0.2', 'e = 0,2')]: { e: 0.2, arc: 0.16 },
+	[tr('e = 0.2', 'e = 0.2')]: { e: 0.2, arc: 0.16 },
 	[bodyName('Mars')]: { e: EQUANT.e, arc: 0.4 }
 };
 
@@ -676,7 +773,7 @@ const planetFigure = {
 	state: null,
 	labels: new LabelPlacer(), // keeps the labels of one drawing inside the canvas
 
-	view: tr('e = 0.2', 'e = 0,2'),
+	view: tr('e = 0.2', 'e = 0.2'),
 	params: null,
 
 	init() {

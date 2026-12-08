@@ -107,8 +107,9 @@
 			take all of them over the last ten years of the reference sky, from
 			2016 to 2025. Of the 247, 35 are eclipses, 22 of the Sun and 13 of
 			the Moon.
-			We count a lunar eclipse only when part of the Moon enters the full
-			shadow of the Earth, the <strong>umbra</strong>; the Moon also passes, more
+			We consider as lunar eclipses only those in which part of the Moon
+			enters the full shadow of the Earth, the <strong>umbra</strong>; the
+			Moon also passes, more
 			often, through the half-shadow around it, where it only dims slightly.
 		</p>
 
@@ -145,10 +146,7 @@
 			<p>
 				The eclipses are those of the reference sky, found by the criteria of
 				section 2 at each of its new and full Moons. They agree with NASA's
-				list of the same ten years: the same 35 eclipses, each of the same
-				kind (the hybrid eclipse of 20 April 2023, total along most of its
-				path, counted as total), with its middle within two minutes of
-				NASA's.
+				list of the same ten years.
 			</p>
 			<aside>
 				<div class="note" data-origin="modern"></div>
@@ -184,8 +182,9 @@
 		</figure>
 
 		<p>
-			What decides which new and full Moons are eclipses is the Moon's ecliptic latitude. The Moon does not move along the ecliptic, as the Sun does,
-			but on a path tilted against it, which takes it about 5° north of the
+			What decides which new and full Moons are eclipses is the Moon's
+			ecliptic latitude. The Sun moves along the ecliptic, and the Moon moves
+			on a path tilted against it, which takes it about 5° north of the
 			ecliptic and 5° south each month: from 4.98° to 5.30° at the greatest,
 			over 2016–2025. Twice a month it crosses the ecliptic, at the
 			<strong>nodes</strong>. They are not fixed: they move westward along the
@@ -297,7 +296,7 @@
 		$$\lambda - \Omega = F - \operatorname{atan2}(e\sin 2F,\ 1 + e\cos 2F) \approx F - e\sin 2F, \qquad e = \tan^2\frac{i}{2}.$$
 
 		<details class="fold">
-			<summary>The derivation of the difference</summary>
+			<summary>Derivation of the difference</summary>
 			<p>
 				Take the tangent of $\lambda - \Omega - F$, with $\tan(\lambda -
 				\Omega) = \cos i\tan F$, and multiply its numerator and denominator
@@ -325,10 +324,14 @@
 
 		<div class="row">
 			<p>
-				Along its circle the Moon moves as it does in ecliptic longitude on page 3.1:
-				a uniform mean motion, corrected by the equation of anomaly. Its mean
+				The model neglects this difference, as Ptolemy does: it takes the
+				Moon's angular distance from the node along the ecliptic to be the same
+				as along its own circle, $\lambda - \Omega = F$. The Moon then moves
+				along its circle as it does in ecliptic longitude on page 3.1. Its mean
 				argument of latitude is $\bar F = \bar\lambda - \Omega$, and its true
-				argument of latitude is $F = \bar F + q$, with the same $q$ as the ecliptic longitude. Ptolemy computes it in the same way (IV 9).
+				argument of latitude is $F = \bar F + q$, with the same equation of
+				anomaly $q$ as the ecliptic longitude $\lambda = \bar\lambda + q$.
+				Ptolemy computes it in the same way (IV 9).
 			</p>
 			<aside>
 				<div class="note" data-origin="ptolemy"></div>
@@ -336,29 +339,18 @@
 		</div>
 
 		<p>
+			The model's ecliptic longitude is therefore off by up to 6.55′, little
+			beside the epicycle's own error of 40′ at new and full Moon. The
+			difference vanishes at the nodes, so it is smaller still where eclipses
+			happen: within about 18° of a node, it stays under 4′.
+		</p>
+
+		<p>
 			The mean argument of latitude grows by $n_F$ a day: the Moon's mean
 			motion $n$, plus the motion of the node, which moves westward, towards
 			the Moon, by 0.053° a day. The Moon therefore comes back to the same
-			node a little sooner than to the same ecliptic longitude: after 27.21 days, the
-			draconitic month of page 3.1, instead of 27.32.
-		</p>
-
-		<p>
-			The model of this page computes the Moon's ecliptic longitude as on page 3.1,
-			$\lambda = \bar\lambda + q$, as if the Moon moved along the ecliptic
-			itself. Subtracting $\Omega$ gives $\lambda - \Omega = \bar F + q = F$:
-			the model takes the Moon's angular distance from the node measured
-			along the ecliptic to be the same as its angular distance measured
-			along its own circle.
-			That is the difference derived above, which the model neglects, as
-			Ptolemy does.
-		</p>
-
-		<p>
-			The model's ecliptic longitude is therefore off by up to 6.55′, little beside
-			the epicycle's own error of 40′ at new and full Moon. The difference
-			vanishes at the nodes, so it is smaller still where eclipses happen:
-			within about 18° of a node, it stays under 4′.
+			node a little sooner than to the same ecliptic longitude: after 27.21
+			days, the draconitic month of page 3.1, instead of 27.32.
 		</p>
 
 		<!-- Figure 3: the Moon's inclined circle (3D, date; a month, a year, the nodes' turn) -->
@@ -464,22 +456,24 @@
 		<h3>The shadow and the parallax</h3>
 
 		<p>
-			How close to a node the Sun must be depends on the sizes involved, as
-			seen from the Earth's center: the apparent radii $s$ of the Moon and
-			$s_\odot$ of the Sun, and the horizontal parallaxes $\pi$ of the Moon
-			and $\pi_\odot$ of the Sun, the angles under which the Earth's radius
-			is seen from each. At its mean distance the Moon has $s = 15.5'$ and
-			$\pi = 57.0'$; the Sun has $s_\odot = 16.0'$ and $\pi_\odot = 8.8''$.
+			How close to a node the Sun must be depends on four angles. The
+			<strong>apparent radius</strong> of the Moon, $s$, and that of the Sun,
+			$s_\odot$, are their radii as seen from the Earth's center, measured
+			as angles. The <strong>horizontal parallax</strong> of the Moon, $\pi$,
+			is the Earth's radius as seen from the Moon, and that of the Sun,
+			$\pi_\odot$, the Earth's radius as seen from the Sun. At its mean
+			distance the Moon has $s = 15.5'$ and $\pi = 57.0'$; the Sun has
+			$s_\odot = 16.0'$ and $\pi_\odot = 8.8''$.
 		</p>
 
 		<!-- Figure 4: the two shadows (static, not to scale) -->
 		<figure class="fig">
 			<div class="frame">
-				<div class="panels">
+				<div class="panels stacked">
 					<div>
-						<p class="panel-title">(a) the Earth's shadow at the Moon's distance</p>
+						<p class="panel-title">(a) the Earth's shadow on the Moon's circle</p>
 						<canvas id="shadow-canvas" role="img"
-							aria-label="The Sun, the Earth with center O and the cone of its shadow; at the Moon's distance the Earth's radius, marked pi, is divided into the shadow's radius u and the rest."></canvas>
+							aria-label="The Sun with its center, the Earth with center O and the cone of its shadow. At O, the angle s-sun towards the Sun's edge, and the angles pi and u towards the Earth's radius and the shadow's radius on the Moon's circle; at the Sun's center, the angle pi-sun towards the Earth's edge; at the tip of the cone, the angle s-sun minus pi-sun."></canvas>
 					</div>
 					<div>
 						<p class="panel-title">(b) the Moon's shadow on the Earth</p>
@@ -490,9 +484,10 @@
 			</div>
 			<figcaption>
 				In (a), follow the ray that grazes the Sun and the Earth on the same
-				side to the tip of the shadow: at the Moon's distance it divides the
-				bracket $\pi$, the Earth's radius placed there and seen from O, into
-				the umbra's radius $u$ and the part $s_\odot - \pi_\odot$. In (b), follow the
+				side to the tip of the shadow. Seen from O, it divides the angle $\pi$,
+				the Earth's radius placed on the Moon's circle, into the umbra's radius
+				$u$ and the part $s_\odot - \pi_\odot$, the angle the ray makes with the
+				axis at the tip. In (b), follow the
 				shadow's axis from the Moon to the plane through O, which it meets
 				$\gamma$ Earth radii north of O. Neither drawing is to scale.
 			</figcaption>
@@ -505,7 +500,7 @@
 						<dt>light grey</dt>
 						<dd>(b) the penumbra</dd>
 						<dt class="c-muted">dashed</dt>
-						<dd>(b) the plane through O, square to the direction of the Sun</dd>
+						<dd>(b) the plane through O, perpendicular to the direction of the Sun</dd>
 						<dt class="c-planet">$\beta$</dt>
 						<dd>(b) at the new Moon, the Moon's angle from the Sun seen from O</dd>
 					</dl>
@@ -522,14 +517,14 @@
 		</p>
 
 		<details class="fold">
-			<summary>The derivation of the umbra's radius</summary>
+			<summary>Derivation of the umbra's radius</summary>
 			<p>
 				Let $R$ and $R_\odot$ be the radii of the Earth and the Sun, and
 				$d$ and $d_\odot$ the distances of the Moon and the Sun from O. The
-				Moon's horizontal parallax $\pi$ is the angle at the Moon M under
-				which the Earth's radius is seen. The line from M that grazes the
-				Earth touches it at T, where it is square to the radius OT, so the
-				right angle of the triangle OTM is at T, on the Earth's surface:
+				Moon's horizontal parallax $\pi$ is the Earth's radius as seen from
+				the Moon M. The line from M that grazes the
+				Earth touches it at T, where it is perpendicular to the radius OT, so
+				the right angle of the triangle OTM is at T, on the Earth's surface:
 			</p>
 
 			<div class="frame">
@@ -596,22 +591,39 @@
 		</p>
 
 		<p>
-			Parallax gives their place and size. Take an observer $\gamma$ Earth
-			radii north of the Earth's center, measured square to the line of
-			sight ($\gamma$ is negative to the south). Seen from there, the Moon is
-			shifted south by $\gamma\pi$ and the Sun by $\gamma\pi_\odot$, so the
-			Moon comes closer to the Sun by $\gamma(\pi - \pi_\odot)$, and the
-			angular distance between their centers is
+			To understand where the shadow falls we analyze the parallax. At the
+			new Moon, the Moon and the Sun have the same ecliptic longitude, so
+			from the Earth's center O they are apart only in ecliptic latitude, by
+			$\beta$. An observer elsewhere on the Earth sees them shifted, and only
+			the observer's offset across the line of sight to the Sun matters: call
+			it $\gamma$, in Earth radii, positive to the north and negative to the
+			south. In Figure 4b it is measured along the dashed plane through O.
+		</p>
+
+		<p>
+			Moving the observer $\gamma$ Earth radii north turns the line of sight
+			to a body at the distance $d$ by the angle $\gamma R/d$, with $R$ the
+			Earth's radius, and the body appears that much further south. For the
+			Moon $R/d$ is the horizontal parallax $\pi$, so the Moon appears
+			$\gamma\pi$ further south, and the Sun $\gamma\pi_\odot$. The Moon
+			therefore comes closer to the Sun by $\gamma(\pi - \pi_\odot)$, and the
+			observer sees their centers at the angular distance
 		</p>
 
 		$$\left|\beta - \gamma(\pi - \pi_\odot)\right|.$$
 
 		<p>
-			It is zero, and the observer sees the Moon's center on the Sun's,
-			standing on the shadow's axis, at
+			This distance vanishes for a single observer, the one for whom $\beta
+			= \gamma(\pi - \pi_\odot)$:
 		</p>
 
 		$$\gamma = \frac{\beta}{\pi - \pi_\odot}.$$
+
+		<p>
+			Seen from there the Moon's center lies on the Sun's, so that observer
+			stands on the axis of the Moon's shadow, where it meets the dashed plane
+			of Figure 4b.
+		</p>
 
 		<p>
 			Each Earth radius away from the axis adds $\pi - \pi_\odot$ to the
@@ -804,13 +816,13 @@
 		<h3>The motion in latitude</h3>
 
 		<p>
-			A rate is fixed best by two observations far apart, since the error of
-			each is divided by the time between them, once an approximate rate has
-			given the number of whole turns in between. Eclipses are such
-			observations: each gives, through its magnitude, the Moon's distance
-			from a node at a recorded moment. One year is far too short for this, so
-			we take $n_F$ from the reference Moon (Meeus 47), as page 3.1 took its
-			mean motions.
+			A rate is fixed best by observations far apart, since the error of
+			each is divided by the time between them. As for the mean motions of
+			page 3.1, we therefore use a century of observations. We fit $n_F$,
+			together with $i$ and the argument of latitude at J2000.0, by least
+			squares to the reference Moon's ecliptic latitude at the 2473 new and
+			full Moons of 1926 to 2025. The fit gives $n_F = 13.229350^\circ$ a
+			day, within 0.02° a century, and a draconitic month of 27.21222 days.
 		</p>
 
 		<h3>The inclination and the node</h3>
@@ -826,11 +838,9 @@
 
 		<p>
 			We therefore fit $i$ and the argument of latitude at J2000.0 by least
-			squares to the reference Moon's ecliptic latitude at the last 25
-			documented new and full Moons, from 5 November 2025 to 26 October
-			2026. The motion in latitude $n_F$ comes from the same kind of fit over
-			the 2473 new and full Moons of 1926 to 2025, which fixes it to 0.02° a
-			century. The fit gives $i = 5.00^\circ$, and puts the ascending node at
+			squares, with $n_F$ held at that value, to the reference Moon's
+			ecliptic latitude at the last 25 documented new and full Moons, from 5
+			November 2025 to 26 October 2026. The fit gives $i = 5.00^\circ$, and puts the ascending node at
 			the ecliptic longitude 125.05° at J2000.0, where Meeus' mean node is at
 			125.04°.
 		</p>
@@ -941,8 +951,7 @@
 		<p>
 			The table follows the four eclipses of 2026 one by one. The magnitudes
 			of the two lunar eclipses test the ecliptic latitude and the shadow's
-			size together. Their times test little, since page 3.1 fitted its
-			epicycle to three eclipses, these two among them.
+			size together. Their times test little, since on page 3.1 we fitted the epicycle to three eclipses, these two among them.
 		</p>
 
 		<div class="table-scroll">
@@ -1019,8 +1028,7 @@
 			An eclipse whose middle is predicted an hour and a half off is still the
 			same eclipse, but a lunar eclipse can then be predicted for a time when
 			the Moon is below the observer's horizon. These errors come from the
-			Moon's ecliptic longitude at new and full Moon, which page 3.2 traced
-			mostly to the epicycle's anomaly, fitted to only three eclipses and
+			Moon's ecliptic longitude at new and full Moon, which on page 3.2 we traced mostly to the epicycle's anomaly, fitted to only three eclipses and
 			slightly out of phase.
 		</p>
 
@@ -1072,10 +1080,18 @@
 			<p>
 				At the model's new Moon of 12 August 2026, at 17:28 TT, the Moon's
 				argument of latitude is $F = 169.7^\circ$; the model puts the Moon at
-				367·195 km and the Sun at 1.027 au. With $i = 5.00^\circ$, find the Moon's ecliptic latitude. Is a solar eclipse seen somewhere on the Earth? Is it
-				central, and if so total or annular? Do the same for the next new Moon,
-				11 September, where $F = 199.7^\circ$ and the solar limit is 89.0′.
-				Check the first in Figure 5, with the Sun at +10.3°: the same angular distance from a node, with the Moon north of the ecliptic as on 12 August.
+				367·195 km and the Sun at 1.027 au. Take $i = 5.00^\circ$.
+			</p>
+			<p>
+				(a) Find the Moon's ecliptic latitude. (b) Is a solar eclipse seen
+				somewhere on the Earth? Is it central, and if so total or annular?
+				(c) Answer the same questions for the next new Moon, 11 September,
+				where $F = 199.7^\circ$ and the solar limit is 89.0′.
+			</p>
+			<p>
+				To check (b) in Figure 5, put the Sun at +10.3° from ☊ and the Moon
+				at 367·200 km: the Moon is then north of the ecliptic and 10.3° from
+				a node, as on 12 August.
 			</p>
 			<details class="hint">
 				<p>
@@ -1083,16 +1099,18 @@
 					at $d$ km; the Sun's $s_\odot$ is 959.63″ and $\pi_\odot$ 8.794″ at 1
 					au, inversely proportional to its distance. The shadow's axis passes
 					$\gamma = |\beta|/(\pi - \pi_\odot)$ Earth radii from the Earth's
-					center.
+					center, and meets the Earth's surface $6378\sqrt{1 - \gamma^2}$ km
+					nearer the Moon than the center: compare the Moon's radius seen
+					from there with the Sun's.
 				</p>
 			</details>
 			<details class="answer">
 				<p>
-					$\beta \approx 5.00^\circ \times \sin 169.7^\circ = 0.894^\circ =
+					(a) $\beta \approx 5.00^\circ \times \sin 169.7^\circ = 0.894^\circ =
 					53.6'$, north of the ecliptic, 10.3° before the descending node.
 				</p>
 				<p>
-					At 367·195 km the Moon has $s = 16.3'$ and $\pi = 59.7'$; at 1.027 au
+					(b) At 367·195 km the Moon has $s = 16.3'$ and $\pi = 59.7'$; at 1.027 au
 					the Sun has $s_\odot = 15.6'$ and $\pi_\odot = 8.6''$. The solar
 					limit is $\pi - \pi_\odot + s + s_\odot = 91.4'$, more than 53.6′, so
 					the eclipse is seen somewhere; the central limit $\pi - \pi_\odot =
@@ -1106,7 +1124,7 @@
 				</p>
 				<p>
 					It was: NASA puts its greatest eclipse at 17:47 TT, 19 minutes
-					after the model's new Moon. On 11 September, 19.7° past the node,
+					after the model's new Moon. (c) On 11 September, 19.7° past the node,
 					$\beta = -101.0'$, beyond the limit of 89.0′, and there is no eclipse.
 				</p>
 			</details>
@@ -1116,27 +1134,31 @@
 			<p>
 				An eclipse repeats when a whole number of synodic months, which
 				brings back the phase, is also a whole number of draconitic months,
-				which brings back the Moon's place relative to the node. From $P_s =
-				29.530586$ days and $P_d = 27.212221$ days, find the shortest such
-				periods with the continued fraction of $P_s/P_d$. Show that 223
-				synodic months are also very nearly a whole number of anomalistic
-				months ($P_a = 27.554562$ days) and of eclipse years, and say what
-				each agreement does to the repeated eclipse. Why did the ancient
-				astronomers triple the period? How long does a series of repeated
-				eclipses last? Hipparchus' relation of 5458 synodic months to 5923
-				returns in latitude (IV 2) is not among the convergents: how is it
-				built from them?
+				which brings back the Moon's place relative to the node. Take $P_s =
+				29.530586$ days and $P_d = 27.212221$ days.
+			</p>
+			<p>
+				(a) Find the shortest such periods with the continued fraction of
+				$P_s/P_d$. (b) Show that 223 synodic months are also very nearly a
+				whole number of anomalistic months ($P_a = 27.554562$ days) and of
+				eclipse years, and say what each agreement does to the repeated
+				eclipse. Why did the ancient astronomers triple the period? (c) How
+				long does a series of repeated eclipses last? (d) Hipparchus'
+				relation of 5458 synodic months to 5923 returns in latitude (IV 2)
+				is not among the convergents: how is it built from them?
 			</p>
 			<details class="hint">
 				<p>
-					$P_s/P_d = 1.0851958$. For the series, find how much $F$ changes in
-					one period, and compare with the solar limit at the mean distances,
-					17.2°.
+					(a) $P_s/P_d = 1.0851958$. (b) Look also at the fraction of a day
+					left over in 223 synodic months. (c) Find how much $F$ changes in
+					one period, and compare with the solar limit at the mean
+					distances, 17.2° on either side of the node. (d) Try sums of small
+					multiples of the last two convergents.
 				</p>
 			</details>
 			<details class="answer">
 				<p>
-					$P_s/P_d = 1.0851958 = [1; 11, 1, 2, 1, 4, 3, \dots]$, whose
+					(a) $P_s/P_d = 1.0851958 = [1; 11, 1, 2, 1, 4, 3, \dots]$, whose
 					convergents are 12/11, 13/12, 38/35, 51/47, 242/223, 777/716. The
 					fraction $p/q$ means $q$ synodic months against $p$ draconitic
 					months: 47 synodic months, 1387.94 days, miss 51 draconitic months by
@@ -1144,7 +1166,7 @@
 					draconitic months by only 0.88 hours.
 				</p>
 				<p>
-					The same 6585.321 days hold 238.992 anomalistic months, 5.3 hours
+					(b) The same 6585.321 days hold 238.992 anomalistic months, 5.3 hours
 					short of 239, so the Moon is back at the same distance and the
 					eclipse has nearly the same size and kind. They hold 18.999 eclipse
 					years, so the Sun is back near the same node, and the eclipse falls
@@ -1157,14 +1179,14 @@
 					2), after which an eclipse also comes back to nearly the same geographic longitude.
 				</p>
 				<p>
-					Over one period $F$ changes by $-0.485^\circ$, so the Sun's place at
+					(c) Over one period $F$ changes by $-0.485^\circ$, so the Sun's place at
 					the eclipse moves slowly across the limits. A series runs for about
 					$2 \times 17.2 / 0.485 = 71$ periods, some 1300 years: the total
 					eclipses of 1 August 2008 and 12 August 2026 and 23 August 2044
 					belong to one, and its eclipse of 3 September 2062 is only partial.
 				</p>
 				<p>
-					Hipparchus' 5458 months are $7 \times 716 + 2 \times 223$, and his
+					(d) Hipparchus' 5458 months are $7 \times 716 + 2 \times 223$, and his
 					5923 returns $7 \times 777 + 2 \times 242$: a combination of the last
 					two convergents, which misses by about an hour, as the Periodic
 					does. Which of the two is closer depends on fractions of a second in
@@ -1194,8 +1216,8 @@
 				<p>
 					With UT = TT, 23:17 plus 119.7 minutes of geographic longitude is 01:17 local
 					mean time, and with the equation of time 01:30 apparent time, an hour
-					and a half after midnight: two and a half hours later than Ptolemy
-					saw it.
+					and a half after midnight: two and a half hours later than
+					Ptolemy's time.
 				</p>
 				<p>
 					Backwards from Ptolemy's 23:00 apparent time, local mean time is

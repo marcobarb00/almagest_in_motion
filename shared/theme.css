@@ -327,8 +327,8 @@ article {
 /* The flag of the other language (components.js, section 9), at the top
    right: on an article it shares the sticky row of the link to the hub,
    so it stays in reach down the page; on the hub it sits above the
-   title. The flags keep their own colours, the one exception to the
-   palette (STYLE.md §2). */
+   title. The flags keep their own colours, an exception to the palette
+   with Ko-fi's cup in the footer (STYLE.md §2). */
 .lang-switch {
 	display: flex;
 	align-items: center;
@@ -475,11 +475,8 @@ h1 {
 	line-height: 1.5;
 }
 
-/* The first paragraph of a page opens with a drop cap, three lines tall. */
-.lead {
-	font-size: 20px;
-}
-
+/* The first paragraph of a page opens with a drop cap, three lines tall;
+   its text has the size of the rest of the page (STYLE.md §3). */
 .lead::first-letter {
 	float: left;
 	padding: 6px 10px 0 0;
@@ -1373,8 +1370,8 @@ button.play {
 	color: var(--muted);
 }
 
-/* The footer of every page (components.js): copyright and licences, one
-   small muted line under a light rule. */
+/* The footer of every page (components.js): copyright, licences and the
+   Ko-fi link, one small muted line under a light rule. */
 .site-foot {
 	max-width: var(--text-width);
 	margin-top: 40px;
@@ -1391,6 +1388,16 @@ button.play {
 
 .site-foot a:hover {
 	color: var(--accent);
+}
+
+/* Ko-fi's cup after the Ko-fi link, as high as the text and sitting on
+   its baseline. Like the flags, it keeps its own colours (STYLE.md §2). */
+.site-foot .kofi-cup {
+	display: inline-block;
+	height: 1.05em;
+	width: auto;
+	margin-left: 0.3em;
+	vertical-align: -0.15em;
 }
 
 /* ==========================================================================
@@ -1806,6 +1813,29 @@ a.simulator-link {
 }
 
 a.simulator-link:hover {
+	background: var(--card);
+}
+
+/* The companion site (Instrumentarium), after the chapters: a sentence,
+   then a button outlined like the simulator's (STYLE.md §4.9). */
+.companion {
+	max-width: var(--text-width);
+}
+
+a.companion-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	min-height: 44px;
+	margin-top: 4px;
+	padding: 7px 21px;
+	border: 1px solid var(--accent);
+	color: var(--accent);
+	font: 17px/1.2 var(--font-text);
+	text-decoration: none;
+}
+
+a.companion-link:hover {
 	background: var(--card);
 }
 
@@ -2323,10 +2353,6 @@ a.topic-title {
 	.page-head {
 		margin: 24px 0 28px;
 		padding-bottom: 28px;
-	}
-
-	.lead {
-		font-size: 18px;
 	}
 
 	h2 {

@@ -419,7 +419,7 @@
 			the precession and set beside its distances. For Venus, Mars,
 			Jupiter and Saturn the distance agrees within 0.3% with the one the
 			law gives, so $P^2/a^3$ is 1 within 1%. Mercury's distance is 1.9%
-			short, the error page 4.3 found for its elongated path.
+			short, the error we found on page 4.3 for its elongated path.
 		</p>
 
 		<div class="table-scroll">
@@ -473,14 +473,13 @@
 			aphelion $\lambda_A$, the eccentricity $e$ and the semi-major axis
 			$a$. The Earth's comes first, since every sighting of Mars is made
 			from it. Seen from the Earth it is the Sun's ellipse, its apogee
-			opposite the Earth's aphelion, and we fit it in that form, as page
-			2.1 fitted the eccentric.
+			opposite the Earth's aphelion, and we fit it in that form, as we fitted the eccentric on page 2.1.
 		</p>
 
 		<h3>The Sun's ellipse from the seasons</h3>
 
 		<p>
-			Page 2.1 fitted the eccentric to the lengths of spring and summer,
+			On page 2.1 we fitted the eccentric to the lengths of spring and summer,
 			Hipparchus' method, and the same two lengths fix the ellipse. Only
 			the law of the motion changes.
 		</p>
@@ -557,7 +556,7 @@
 		<p>
 			For the size we use the third law. Page 4.1's mean motion, less the
 			precession, is one turn among the stars in 686.981 days, 1.88082
-			sidereal years, so $a$ = 1.5237 au, where page 4.3 found 1.5197 au
+			sidereal years, so $a$ = 1.5237 au, where on page 4.3 we found 1.5197 au
 			from the loops. No observation of distance enters this fit, so every
 			distance the model gives is a prediction.
 		</p>
@@ -759,7 +758,7 @@
 		</div>
 
 		<!-- ============================= 5. RESIDUAL ============================= -->
-		<h2 id="residual"><span class="step">5 · Residual</span>What the ellipses leave</h2>
+		<h2 id="residual"><span class="step">5 · Residual</span>What the ellipses leave out</h2>
 
 		<div class="row">
 			<p>
@@ -810,11 +809,11 @@
 		<p>
 			An ellipse is also the first term of the Moon's motion, the 6.29° of
 			page 3.1. The Sun, though, pulls on the Moon far more than the
-			planets pull on one another, and the ellipse leaves large terms. The
+			planets pull on one another, and the ellipse leaves out large terms. The
 			two largest are the evection of page 3.2, 1.27°, and the variation,
 			0.66°. Smaller ones follow, and the perigee and the nodes turn round,
 			in 8.85 and 18.61 years. All of them come from the Sun's pull, which
-			is Newton's subject, not Kepler's.
+			Kepler's laws leave out.
 		</p>
 
 		<!-- ============================== EXERCISES ============================== -->
@@ -822,39 +821,43 @@
 
 		<div class="exercise" data-kind="compute">
 			<p>
-				Solve Kepler's equation for Mars, $e$ = 0.0934, at $M = 30^\circ$,
-				first by repeating $E \leftarrow M - e\sin E$, then by Newton's
-				method, both from $E = M$, and count the steps until $E$ changes by
-				less than $10^{-8}$ degrees. Find the true anomaly $M + q$ and $r$.
-				Then do the same for the view $e$ = 0.6 of Figure 3 at $M =
-				90^\circ$, checking $E$ in the read-out, and for Halley's comet, $e$
-				= 0.967, at $M = 30^\circ$. Why does the first method slow down?
+				(a) Solve Kepler's equation for Mars, $e$ = 0.0934, at $M =
+				30^\circ$, first by repeating $E \leftarrow M - e\sin E$, then by
+				Newton's method, both from $E = M$, and count the steps until $E$
+				changes by less than $10^{-8}$ degrees. Find the true anomaly $M +
+				q$ and $r$.
+			</p>
+			<p>
+				(b) With a few lines of code or a spreadsheet, do the same for
+				Halley's comet, $e$ = 0.967, at $M = 30^\circ$. Why does the first
+				method slow down?
 			</p>
 			<details class="hint">
 				<p>
 					Keep $e\sin E$ in radians, multiplied by $180^\circ/\pi$, when $E$ is
-					in degrees. For the first method, compare the error before and after
-					a step: $E_{k+1} - E = -e(\sin E_k - \sin E)$.
+					in degrees. Newton's step for $f(E) = E + e\sin E - M$ is $E
+					\leftarrow E - f(E)/(1 + e\cos E)$, with $E$ in radians. For the
+					first method, compare the error before and after a step: $E_{k+1} -
+					E = -e(\sin E_k - \sin E)$.
 				</p>
 			</details>
 			<details class="answer">
 				<p>
-					For Mars, $E$ = 27.526769°: the first method takes 9 steps
+					(a) For Mars, $E$ = 27.526769°: the first method takes 9 steps
 					(27.3243°, 27.5436°, 27.5254°, 27.5269°, …), Newton's 3 (27.52452063°,
 					27.52676909°, 27.52676909°). The point is at $(e + \cos E,\
 					\sqrt{1 - e^2}\sin E)$ = (0.9802, 0.4601) in units of $a$, so $M + q$
 					= 25.1472°, $q$ = −4.8528°, and $r = 1 + e\cos E$ = 1.08283 $a$.
 				</p>
 				<p>
-					For $e$ = 0.6 at $M = 90^\circ$, $E$ = 60.175677°: 19 steps against
-					Newton's 5. For Halley's comet, $E$ = 15.341451°: the first method
+					(b) For Halley's comet, $E$ = 15.341451°: the first method
 					jumps between 2.30°, 27.78°, 4.18°, 25.96°, … and takes 312 steps,
 					Newton's method 4.
 				</p>
 				<p>
 					Near the root, $E_{k+1} - E \approx -e\cos E\,(E_k - E)$: each step
-					multiplies the error by $e|\cos E|$, 0.083 for Mars, 0.298 for $e$ =
-					0.6 and 0.933 for the comet. Newton's method squares the error at each
+					multiplies the error by $e|\cos E|$, 0.083 for Mars and 0.933 for
+					the comet. Newton's method squares the error at each
 					step, once it is small: for Mars the errors are $2.2 \times 10^{-3}$
 					degrees, then $1.8 \times 10^{-9}$.
 				</p>
@@ -867,7 +870,8 @@
 				Earth's): Mercury 88 and 388, Venus 225 and 724, the Earth 365 and
 				1000, Mars 687 and 1524, Jupiter 4333 and 5200, Saturn 10·759 and
 				9510 (Voelkel ch. 4). Compute $P/a$ and $P^2/a^3$, in years and
-				astronomical units, for each. Then find Mars' distance from page
+				astronomical units, for the nearest and the farthest, Mercury and
+				Saturn. Then find Mars' distance from page
 				4.1's sidereal period of 686.981 days and the sidereal year of
 				365.2564 days, and compare it with the fit.
 			</p>
@@ -878,9 +882,10 @@
 			</details>
 			<details class="answer">
 				<p>
-					$P/a$ runs from 0.621 (Mercury) to 3.100 (Saturn): the period grows
-					faster than the distance. $P^2/a^3$ is 0.995, 1.001, 1.000, 1.001,
-					1.002 and 1.010 from Mercury to Saturn, the same within 1%.
+					$P/a$ is 0.621 for Mercury and 3.100 for Saturn: the period grows
+					faster than the distance. $P^2/a^3$ is 0.995 and 1.010, the same
+					within 1%, and the four planets between give 1.001, 1.000, 1.001
+					and 1.002.
 				</p>
 				<p>
 					Mars: $P$ = 686.981/365.2564 = 1.88082 years, and $a = P^{2/3}$ =
@@ -933,7 +938,7 @@
 
 		<ul class="sources">
 			<li>J. R. Voelkel, <em>Johannes Kepler and the New Astronomy</em> (1999),
-				ch. 3 (Mars, the Sun's actual position, the Earth's uneven motion, the
+				ch. 3 (Mars, the Sun's actual position, the Earth's non-uniform motion, the
 				area law, the sausage, the ellipse), ch. 4 (the third law and Kepler's
 				periods and distances), ch. 6 (the <em>Rudolphine Tables</em> and their
 				frontispiece), ch. 7 (the transit of Mercury of 1631).</li>

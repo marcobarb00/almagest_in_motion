@@ -61,14 +61,19 @@ never used for text).
 | `--plate-soft` | `#c9d5ea` | secondary labels |
 | `--plate-accent` | `#f2c96b` | the one highlighted element (e.g. a circumpolar limit) |
 
-### Language flags
+### Language flags and the Ko-fi cup
 
-The flag that links a page to its translation (top right, §4.2) is the
-only element drawn outside the palette: the Italian tricolour and the
-Union Jack in their own colours, 16 px high, with a hairline of `--line`
-round them (`shared/components.js` §9, `.lang-switch` in
-`shared/theme.css`). A flag in the palette's colours would not read as a
-flag.
+Two elements are drawn outside the palette, because in the palette's
+colours they would not be recognised:
+
+- The flag that links a page to its translation (top right, §4.2): the
+  Italian tricolour and the Union Jack in their own colours, 16 px high,
+  with a hairline of `--line` round them (`shared/components.js` §9,
+  `.lang-switch` in `shared/theme.css`).
+- Ko-fi's cup after the Ko-fi link in the footer (§4.7): Ko-fi's logo,
+  a white cup with a dark outline and an orange heart, as high as the
+  footer's text (`shared/kofi-cup.png`, `shared/components.js` §8,
+  `.kofi-cup` in `shared/theme.css`).
 
 ## 3. Type
 
@@ -89,7 +94,8 @@ Rules:
   or `--ink` for the table of contents.
 - The page subtitle is Cormorant Garamond italic, 24 px, `--muted`.
 - The first paragraph of a page opens with a **drop cap** (Cormorant Garamond
-  600, about 74 px, `--accent`, three lines tall).
+  600, about 74 px, `--accent`, three lines tall). Its text has the size of
+  the rest of the page, not a larger one (Marco, 2026-12-06).
 - Numbers in readouts and controls use tabular figures.
 - Controls (sliders, buttons, readouts) use Spectral, 15–16 px.
 
@@ -180,8 +186,11 @@ column.
 ### 4.7 Footer
 
 One line at the foot of every page, the hub and the templates: "© 2026
-Marco Barbieri. Text and figures under CC BY-NC-SA 4.0, code under MIT.",
-linked to `LICENSE-CONTENT.md` and `LICENSE`. Spectral 14 px, `--muted`,
+Marco Barbieri. Text and figures under CC BY-NC-SA 4.0, code under MIT. If
+you found the course useful, you can support me on Ko-fi.", linked to
+`LICENSE-CONTENT.md`, `LICENSE` and `https://ko-fi.com/marcobarbieri` (in a
+new tab). The Ko-fi link is text like the others, followed by Ko-fi's cup
+in its own colours (§2), never Ko-fi's button. Spectral 14 px, `--muted`,
 under a 1 px `--line` rule, as wide as the text column. `shared/components.js`
 adds it to any page that loads it; a page never writes its own.
 
@@ -209,7 +218,9 @@ styled by `shared/theme.css`.
    middle: the blue plate of tonight's sky (§7, `hub.js`); the timeline of
    the astronomers, each with the numbers of his pages as small framed
    links (`Site.renderTimeline`, a list on a phone); the story; the acts
-   as chapters (`Site.renderHub`).
+   as chapters (`Site.renderHub`); after the chapters, a small-caps label
+   and a sentence on the companion site *Instrumentarium*, with a button
+   outlined like the simulator's (`.companion`).
 4. A chapter is a small-caps act label and its title over a 1 px `--ink`
    rule, then one row per page: a small drawing of the page's main
    construction (`shared/thumbs.js`, the figure colours of §2, a letter

@@ -187,7 +187,7 @@ column.
 
 One line at the foot of every page, the hub and the templates: "© 2026
 Marco Barbieri. Text and figures under CC BY-NC-SA 4.0, code under MIT. If
-you find the course useful, you can support it on Ko-fi.", linked to
+you found the course useful, you can support me on Ko-fi.", linked to
 `LICENSE-CONTENT.md`, `LICENSE` and `https://ko-fi.com/marcobarbieri` (in a
 new tab). The Ko-fi link is text like the others, followed by Ko-fi's cup
 in its own colours (§2), never Ko-fi's button. Spectral 14 px, `--muted`,

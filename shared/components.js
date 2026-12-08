@@ -695,12 +695,12 @@ const Site = (function () {
 		tr(
 			`Text and figures under <a href="${REPOSITORY}LICENSE-CONTENT.md">CC BY-NC-SA 4.0</a>, ` +
 				`code under <a href="${REPOSITORY}LICENSE">MIT</a>. ` +
-				`If you find the course useful, you can ` +
-				`<a href="${KOFI}" ${EXTERNAL}>support it on Ko-fi${KOFI_CUP}</a>.`,
+				`If you found the course useful, you can ` +
+				`<a href="${KOFI}" ${EXTERNAL}>support me on Ko-fi${KOFI_CUP}</a>.`,
 			`Testi e figure con licenza <a href="${REPOSITORY}LICENSE-CONTENT.md">CC BY-NC-SA 4.0</a>, ` +
 				`codice con licenza <a href="${REPOSITORY}LICENSE">MIT</a>. ` +
-				`Se il corso ti è utile, puoi ` +
-				`<a href="${KOFI}" ${EXTERNAL}>sostenerlo su Ko-fi${KOFI_CUP}</a>.`
+				`Se il corso ti è stato utile, puoi ` +
+				`<a href="${KOFI}" ${EXTERNAL}>sostenermi su Ko-fi${KOFI_CUP}</a>.`
 		);
 
 	/* Add the footer once, at the end of the page container. */

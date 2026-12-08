@@ -699,8 +699,8 @@ const Site = (function () {
 				`<a href="${KOFI}" ${EXTERNAL}>support me on Ko-fi${KOFI_CUP}</a>.`,
 			`Testi e figure con licenza <a href="${REPOSITORY}LICENSE-CONTENT.md">CC BY-NC-SA 4.0</a>, ` +
 				`codice con licenza <a href="${REPOSITORY}LICENSE">MIT</a>. ` +
-				`Se il corso ti è stato utile, puoi ` +
-				`<a href="${KOFI}" ${EXTERNAL}>sostenermi su Ko-fi${KOFI_CUP}</a>.`
+				`Se il corso ti è stato utile, ` +
+				`<a href="${KOFI}" ${EXTERNAL}>supportami su Ko-fi${KOFI_CUP}</a>.`
 		);
 
 	/* Add the footer once, at the end of the page container. */
